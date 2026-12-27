@@ -71,6 +71,13 @@ const cars = [];
 const now = new Date().toISOString();
 const pad = (n) => String(n).padStart(2, '0');
 
+/** Borra las fotos numeradas del auto; el recorte sin fondo se conserva. */
+async function removePhotos(out) {
+  if (!existsSync(out)) return;
+  const numbered = (await readdir(out)).filter((file) => /-\d{2}-(1400|700)\.webp$/.test(file));
+  await Promise.all(numbered.map((file) => rm(join(out, file))));
+}
+
 /** Fotos del auto: las nuevas si hay carpeta descargada; si no, las que ya tenía. */
 async function photosFor(code, plate, before) {
   const ofItem = folders.filter((folder) => folder.code === code);
@@ -91,7 +98,7 @@ async function photosFor(code, plate, before) {
     report.push(`${code}: faltan ${absent.length} foto(s) revisadas; se deja como estaba`);
     return before?.photos ?? [];
   }
-  await rm(out, { recursive: true, force: true });
+  await removePhotos(out);
   if (list.length === 0) return [];
   await mkdir(out, { recursive: true });
   const photos = [];
@@ -117,7 +124,9 @@ for (const { plate, data } of rows) {
   if (!car) continue;
   const photos = await photosFor(code, plate, before);
   if (photos.length === 0) report.push(`${code}: sin fotos utilizables`);
-  cars.push(carSchema.parse({ ...car, slug: carSlug(car), photos }));
+  // El recorte y los informes no vienen de la hoja: se conservan mientras su archivo siga ahí.
+  const cutout = before?.cutout && existsSync(join(root, 'public', before.cutout.url)) ? before.cutout : undefined;
+  cars.push(carSchema.parse({ ...car, slug: carSlug(car), photos, cutout, reports: before?.reports }));
 }
 
 for (const code of previous.keys()) {

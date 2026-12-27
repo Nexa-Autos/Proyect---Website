@@ -48,13 +48,13 @@
     "photos": [
       {
         "url": "autos/na1651/na1651-01-1400.webp",
-        "alt": "Audi Q3 gris visto de frente en tres cuartos, con barras de techo",
+        "alt": "Audi Q3 gris visto de frente en tres cuartos, lado del piloto, con barras de techo",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1651/na1651-02-1400.webp",
-        "alt": "Frente y lado izquierdo del Audi Q3",
+        "alt": "Audi Q3 gris visto de frente en tres cuartos, lado del copiloto, con barras de techo",
         "width": 1400,
         "height": 1750
       },
@@ -95,6 +95,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1651/na1651-sin-fondo.webp",
+      "alt": "Audi Q3 gris visto de frente en tres cuartos, lado del piloto, con barras de techo",
+      "width": 1306,
+      "height": 741
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -130,7 +136,7 @@
     "photos": [
       {
         "url": "autos/na1650/na1650-01-1400.webp",
-        "alt": "Subaru Impreza negro visto de frente en tres cuartos",
+        "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -147,6 +153,12 @@
         "height": 1350
       }
     ],
+    "cutout": {
+      "url": "autos/na1650/na1650-sin-fondo.webp",
+      "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del copiloto",
+      "width": 1309,
+      "height": 641
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -190,7 +202,7 @@
     "photos": [
       {
         "url": "autos/na1649/na1649-01-1400.webp",
-        "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos",
+        "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -213,6 +225,12 @@
         "height": 1350
       }
     ],
+    "cutout": {
+      "url": "autos/na1649/na1649-sin-fondo.webp",
+      "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto",
+      "width": 1303,
+      "height": 725
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -250,7 +268,7 @@
     "photos": [
       {
         "url": "autos/na1648/na1648-01-1400.webp",
-        "alt": "Subaru XV gris oscuro visto de frente en tres cuartos",
+        "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -267,6 +285,12 @@
         "height": 1350
       }
     ],
+    "cutout": {
+      "url": "autos/na1648/na1648-sin-fondo.webp",
+      "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del copiloto",
+      "width": 1275,
+      "height": 707
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -311,7 +335,7 @@
     "photos": [
       {
         "url": "autos/na1647/na1647-01-1400.webp",
-        "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos",
+        "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -328,6 +352,12 @@
         "height": 1350
       }
     ],
+    "cutout": {
+      "url": "autos/na1647/na1647-sin-fondo.webp",
+      "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del copiloto",
+      "width": 1246,
+      "height": 656
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -374,7 +404,7 @@
     "photos": [
       {
         "url": "autos/na1646/na1646-01-1400.webp",
-        "alt": "BMW X6 gris visto de frente en tres cuartos",
+        "alt": "BMW X6 gris visto de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
@@ -397,6 +427,12 @@
         "height": 1350
       }
     ],
+    "cutout": {
+      "url": "autos/na1646/na1646-sin-fondo.webp",
+      "alt": "BMW X6 gris visto de frente en tres cuartos, lado del piloto",
+      "width": 1306,
+      "height": 668
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -451,7 +487,7 @@
     "photos": [
       {
         "url": "autos/na1645/na1645-01-1400.webp",
-        "alt": "Chevrolet Traverse gris oscuro visto de frente en tres cuartos, en la calle",
+        "alt": "Chevrolet Traverse gris oscuro visto de frente en tres cuartos, lado del piloto, en la calle",
         "width": 1400,
         "height": 1750
       },
@@ -498,6 +534,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1645/na1645-sin-fondo.webp",
+      "alt": "Chevrolet Traverse gris oscuro visto de frente en tres cuartos, lado del piloto, en la calle",
+      "width": 1309,
+      "height": 687
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -540,7 +582,7 @@
     "photos": [
       {
         "url": "autos/na1644/na1644-01-1400.webp",
-        "alt": "Hyundai H1 verde mate vista de frente en tres cuartos",
+        "alt": "Hyundai H1 verde mate vista de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
@@ -557,6 +599,12 @@
         "height": 1350
       }
     ],
+    "cutout": {
+      "url": "autos/na1644/na1644-sin-fondo.webp",
+      "alt": "Hyundai H1 verde mate vista de frente en tres cuartos, lado del piloto",
+      "width": 1263,
+      "height": 752
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -610,7 +658,7 @@
     "photos": [
       {
         "url": "autos/na1642/na1642-01-1400.webp",
-        "alt": "Chevrolet Traverse rojo visto de frente en tres cuartos",
+        "alt": "Chevrolet Traverse rojo visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -651,6 +699,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1642/na1642-sin-fondo.webp",
+      "alt": "Chevrolet Traverse rojo visto de frente en tres cuartos, lado del copiloto",
+      "width": 1327,
+      "height": 670
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -694,7 +748,7 @@
     "photos": [
       {
         "url": "autos/na1641/na1641-01-1400.webp",
-        "alt": "Porsche Cayenne plateada vista de frente en tres cuartos",
+        "alt": "Porsche Cayenne plateada vista de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
@@ -717,6 +771,12 @@
         "height": 1350
       }
     ],
+    "cutout": {
+      "url": "autos/na1641/na1641-sin-fondo.webp",
+      "alt": "Porsche Cayenne plateada vista de frente en tres cuartos, lado del piloto",
+      "width": 1297,
+      "height": 612
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -756,7 +816,7 @@
     "photos": [
       {
         "url": "autos/na1640/na1640-01-1400.webp",
-        "alt": "Volkswagen Jetta GLI blanco visto de frente en tres cuartos",
+        "alt": "Volkswagen Jetta GLI blanco visto de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
@@ -773,6 +833,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1640/na1640-sin-fondo.webp",
+      "alt": "Volkswagen Jetta GLI blanco visto de frente en tres cuartos, lado del piloto",
+      "width": 1308,
+      "height": 638
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -814,7 +880,7 @@
     "photos": [
       {
         "url": "autos/na1639/na1639-01-1400.webp",
-        "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos",
+        "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -861,6 +927,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1639/na1639-sin-fondo.webp",
+      "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto",
+      "width": 1313,
+      "height": 688
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -898,7 +970,7 @@
     "photos": [
       {
         "url": "autos/na1635/na1635-01-1400.webp",
-        "alt": "Hyundai i10 azul visto de frente en tres cuartos",
+        "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -921,6 +993,12 @@
         "height": 1350
       }
     ],
+    "cutout": {
+      "url": "autos/na1635/na1635-sin-fondo.webp",
+      "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del copiloto",
+      "width": 1308,
+      "height": 721
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -965,7 +1043,7 @@
     "photos": [
       {
         "url": "autos/na1634/na1634-01-1400.webp",
-        "alt": "Mercedes-Benz GLA 180 gris visto de frente en tres cuartos",
+        "alt": "Mercedes-Benz GLA 180 gris visto de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
@@ -982,6 +1060,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1634/na1634-sin-fondo.webp",
+      "alt": "Mercedes-Benz GLA 180 gris visto de frente en tres cuartos, lado del piloto",
+      "width": 1320,
+      "height": 651
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -1026,7 +1110,7 @@
     "photos": [
       {
         "url": "autos/na1633/na1633-01-1400.webp",
-        "alt": "Porsche Macan azul oscuro visto de frente en tres cuartos, con aros negros",
+        "alt": "Porsche Macan azul oscuro visto de frente en tres cuartos, lado del piloto, con aros negros",
         "width": 1400,
         "height": 1750
       },
@@ -1073,6 +1157,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1633/na1633-sin-fondo.webp",
+      "alt": "Porsche Macan azul oscuro visto de frente en tres cuartos, lado del piloto, con aros negros",
+      "width": 1283,
+      "height": 653
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -1112,7 +1202,7 @@
     "photos": [
       {
         "url": "autos/na1629/na1629-01-1400.webp",
-        "alt": "Toyota Hilux blanca vista de frente en tres cuartos",
+        "alt": "Toyota Hilux blanca vista de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -1141,6 +1231,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1629/na1629-sin-fondo.webp",
+      "alt": "Toyota Hilux blanca vista de frente en tres cuartos, lado del copiloto",
+      "width": 1324,
+      "height": 688
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -1184,13 +1280,13 @@
     "photos": [
       {
         "url": "autos/na1627/na1627-01-1400.webp",
-        "alt": "Toyota Sequoia plateada vista de frente en tres cuartos",
+        "alt": "Toyota Sequoia plateada vista de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1627/na1627-02-1400.webp",
-        "alt": "Frente y lado izquierdo de la Toyota Sequoia",
+        "alt": "Toyota Sequoia plateada vista de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -1225,6 +1321,12 @@
         "height": 1120
       }
     ],
+    "cutout": {
+      "url": "autos/na1627/na1627-sin-fondo.webp",
+      "alt": "Toyota Sequoia plateada vista de frente en tres cuartos, lado del piloto",
+      "width": 1370,
+      "height": 717
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -1263,13 +1365,13 @@
     "photos": [
       {
         "url": "autos/na1625/na1625-01-1400.webp",
-        "alt": "Suzuki Jimny verde oscuro visto de frente en tres cuartos",
+        "alt": "Suzuki Jimny verde oscuro visto de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1625/na1625-02-1400.webp",
-        "alt": "Frente y lado izquierdo del Suzuki Jimny",
+        "alt": "Suzuki Jimny verde oscuro visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -1304,6 +1406,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1625/na1625-sin-fondo.webp",
+      "alt": "Suzuki Jimny verde oscuro visto de frente en tres cuartos, lado del piloto",
+      "width": 1265,
+      "height": 816
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -1348,13 +1456,13 @@
     "photos": [
       {
         "url": "autos/na1612/na1612-01-1400.webp",
-        "alt": "BMW X5 gris visto de frente en tres cuartos, con barras de techo",
+        "alt": "BMW X5 gris visto de frente en tres cuartos, lado del piloto, con barras de techo",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1612/na1612-02-1400.webp",
-        "alt": "Frente y lado izquierdo del BMW X5",
+        "alt": "BMW X5 gris visto de frente en tres cuartos, lado del copiloto, con barras de techo",
         "width": 1400,
         "height": 1750
       },
@@ -1428,13 +1536,13 @@
     "photos": [
       {
         "url": "autos/na1591/na1591-01-1400.webp",
-        "alt": "Suzuki Grand Nomade marrón visto de frente en tres cuartos",
+        "alt": "Suzuki Grand Nomade marrón visto de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1591/na1591-02-1400.webp",
-        "alt": "Frente y lado derecho del Suzuki Grand Nomade",
+        "alt": "Suzuki Grand Nomade marrón visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
@@ -1475,6 +1583,12 @@
         "height": 1750
       }
     ],
+    "cutout": {
+      "url": "autos/na1591/na1591-sin-fondo.webp",
+      "alt": "Suzuki Grand Nomade marrón visto de frente en tres cuartos, lado del piloto",
+      "width": 1311,
+      "height": 672
+    },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   }
