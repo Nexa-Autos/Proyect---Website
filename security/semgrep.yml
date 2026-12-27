@@ -1,0 +1,18 @@
+# Reglas propias; se usan cuando CodeQL no está disponible (repositorio privado).
+rules:
+  - id: nexa-html-sin-tratar
+    languages: [typescript, javascript]
+    severity: ERROR
+    message: No se inserta HTML sin tratar; los artículos son bloques de datos.
+    pattern-either:
+      - pattern: <$EL dangerouslySetInnerHTML={...} />
+      - pattern: $X.innerHTML = $Y
+      - pattern: $X.outerHTML = $Y
+      - pattern: document.write(...)
+  - id: nexa-eval
+    languages: [typescript, javascript]
+    severity: ERROR
+    message: No se ejecuta texto como código.
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: new Function(...)
