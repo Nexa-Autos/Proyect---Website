@@ -1,10 +1,10 @@
-import { carSchema } from '@nexa/shared';
+import { carSchema, carSlug } from '@nexa/shared';
 import { describe, expect, it } from 'vitest';
 import carsJson from '../content/cars.json';
 import { filterCars, similarCars, sortCars } from '../src/lib/catalog.ts';
 import { recommendedService, sellPath } from '../src/lib/params.ts';
+import { cars } from './fixtures.ts';
 
-const cars = carSchema.array().parse(carsJson);
 const filter = (query: string) => filterCars(cars, new URLSearchParams(query));
 
 describe('catálogo', () => {
@@ -23,6 +23,11 @@ describe('catálogo', () => {
     expect(filter('modelo=X5')).toHaveLength(cars.length);
   });
 
+  it('"Más recientes" pone el item mayor primero', () => {
+    const shuffled = [cars[5]!, cars[0]!, cars[2]!];
+    expect(sortCars(shuffled, 'recientes').map((car) => car.code)).toEqual(['NA1004', 'NA1002', 'NA999']);
+  });
+
   it('ordena por precio', () => {
     const prices = sortCars(cars, 'precio-asc').map((car) => car.priceUsd);
     expect(prices).toEqual([...prices].sort((a, b) => a - b));
@@ -32,6 +37,15 @@ describe('catálogo', () => {
     const similar = similarCars(cars, cars[0]!);
     expect(similar).toHaveLength(3);
     expect(similar.every((car) => car.status === 'available' && car.bodyType === 'suv')).toBe(true);
+  });
+});
+
+describe('catálogo publicado', () => {
+  it('cumple el contrato, sin autos de ejemplo', () => {
+    for (const car of carSchema.array().parse(carsJson)) {
+      expect(car.sample).toBe(false);
+      expect(car.slug).toBe(carSlug(car));
+    }
   });
 });
 

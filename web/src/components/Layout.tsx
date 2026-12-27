@@ -16,7 +16,7 @@ export function Layout() {
       <a className="skip" href="#contenido">
         Saltar al contenido
       </a>
-      {IS_TEST && <p className="test-strip">TEST: sitio de prueba con datos de ejemplo</p>}
+      {IS_TEST && <p className="test-strip">TEST: sitio de prueba. Los formularios no envían nada.</p>}
       <ScrollManager />
       <Header />
       <main id="contenido" tabIndex={-1}>

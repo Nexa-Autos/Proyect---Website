@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { carCodeSchema, kmSchema, usdSchema, yearSchema } from './car.js';
+import { carCodeSchema, FUELS, kmSchema, usdSchema, yearSchema } from './car.js';
 import { consentSchema, contactSchema } from './contact.js';
 
 export const SERVICES = ['brokerage', 'quick_sale'] as const;
@@ -7,8 +7,7 @@ export const TERMS = ['asap', 'month', 'no_rush'] as const;
 export const CONDITIONS = ['excellent', 'very_good', 'good', 'needs_work'] as const;
 export const YES_NO_UNKNOWN = ['yes', 'no', 'unknown'] as const;
 export const MAINTENANCE = ['yes', 'no', 'some'] as const;
-/** El auto que ofrece un cliente puede usar GLP/GNV, además de los combustibles del catálogo. */
-export const SELL_FUELS = ['gasoline', 'diesel', 'hybrid', 'electric', 'lpg_cng'] as const;
+export const SELL_FUELS = FUELS;
 export const APPOINTMENT_REASONS = ['buy', 'brokerage', 'quick_sale', 'advice'] as const;
 export const SLOTS = ['morning', 'afternoon'] as const;
 export const INQUIRY_KINDS = ['interested', 'notify_available', 'videos_notify'] as const;

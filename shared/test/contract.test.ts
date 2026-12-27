@@ -100,6 +100,8 @@ describe('consultas, slugs y fechas', () => {
     });
     expect(slug).toBe('mercedes-benz-c-200-avantgarde-2021-nx-0004');
     expect(codeFromSlug(slug)).toBe('NX-0004');
+    expect(codeFromSlug('toyota-hilux-2022-na1629')).toBe('NA1629');
+    expect(codeFromSlug('toyota-hilux-2022')).toBeNull();
   });
 
   it('ofrece días sin hoy ni domingos, en hora de Lima', () => {

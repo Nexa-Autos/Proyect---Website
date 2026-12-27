@@ -1,4 +1,4 @@
-import type { BodyType, Car, Service, Term } from '@nexa/shared';
+import { BODY_TYPES, type BodyType, type Car, type Service, type Term } from '@nexa/shared';
 import { useRef, useState, type PointerEvent } from 'react';
 import { Link } from 'react-router';
 import { copy } from '../../content.copy.ts';
@@ -10,7 +10,6 @@ import { CarImage } from '../CarImage.tsx';
 import { NextIcon, PrevIcon } from '../icons.tsx';
 import { Odometer } from '../Odometer.tsx';
 
-const TYPES: (BodyType | 'all')[] = ['all', 'suv', 'sedan', 'pickup'];
 const TERMS: Term[] = ['no_rush', 'month', 'asap'];
 const BUDGET_STEP = 5000;
 
@@ -39,6 +38,11 @@ function Buy({ cars }: { cars: Car[] }) {
   const [budget, setBudget] = useState<number | null>(null);
   const [index, setIndex] = useState(0);
   const stage = useRef<HTMLDivElement>(null);
+  // Solo los tipos que hay en el catálogo.
+  const types: (BodyType | 'all')[] = [
+    'all',
+    ...BODY_TYPES.filter((value) => cars.some((car) => car.bodyType === value)),
+  ];
 
   const limit = budget ?? max;
   const matches = cars.filter(
@@ -73,7 +77,7 @@ function Buy({ cars }: { cars: Car[] }) {
         <h1 className="h1">Tu próximo auto ya está en sala.</h1>
         <div className="finder">
           <div className="chips" role="group" aria-label="Tipo de auto">
-            {TYPES.map((value) => (
+            {types.map((value) => (
               <button
                 key={value}
                 type="button"
@@ -119,7 +123,7 @@ function Buy({ cars }: { cars: Car[] }) {
               {current.model.split(' ').slice(-1)[0]?.toUpperCase()}
             </div>
             <div className="shot" key={current.code}>
-              <CarImage photo={current.photos[0]} lazy={false} className="stage-photo" />
+              <CarImage photo={current.photos[0]} lazy={false} className="stage-photo" sizes="(max-width: 800px) 100vw, 760px" />
             </div>
             {count > 1 && (
               <>

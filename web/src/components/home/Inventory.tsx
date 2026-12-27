@@ -1,7 +1,6 @@
 import type { Car } from '@nexa/shared';
 import { useState } from 'react';
 import { Link } from 'react-router';
-import { IS_TEST } from '../../env.ts';
 import { BODY_LABELS, TRANSMISSION_LABELS, carName, km, usd } from '../../lib/format.ts';
 import { CarImage } from '../CarImage.tsx';
 
@@ -42,7 +41,7 @@ export function Inventory({ cars }: { cars: Car[] }) {
             </div>
             <div className="peek">
               <div className="frame">
-                <CarImage key={current.code} photo={current.photos[0]} className="peek-photo" />
+                <CarImage key={current.code} photo={current.photos[0]} className="peek-photo" sizes="(max-width: 800px) 100vw, 520px" />
               </div>
               <div className="peek-foot">
                 <span>
@@ -58,7 +57,6 @@ export function Inventory({ cars }: { cars: Car[] }) {
         ) : (
           <p className="lead">Pronto publicaremos nuevos autos.</p>
         )}
-        {IS_TEST && <p className="note">Autos, precios y kilometrajes de ejemplo.</p>}
       </div>
     </section>
   );

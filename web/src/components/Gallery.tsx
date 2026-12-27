@@ -8,6 +8,7 @@ export function Gallery({ photos }: { photos: Photo[] }) {
   const [index, setIndex] = useState(0);
   const start = useRef<number | null>(null);
   const count = photos.length;
+  const tall = photos.some((photo) => photo.height > photo.width);
   const go = (step: number) => setIndex((value) => (value + step + count) % count);
 
   const onKey = (event: KeyboardEvent) => {
@@ -26,12 +27,12 @@ export function Gallery({ photos }: { photos: Photo[] }) {
   return (
     <div role="group" aria-label="Fotos del auto" onKeyDown={onKey}>
       <div
-        className="gallery-main"
+        className={tall ? 'gallery-main tall' : 'gallery-main'}
         tabIndex={0}
         onPointerDown={(event) => (start.current = event.clientX)}
         onPointerUp={onUp}
       >
-        <CarImage photo={photos[index]} lazy={false} />
+        <CarImage photo={photos[index]} lazy={false} sizes="(max-width: 900px) 100vw, 760px" />
         {count > 1 && (
           <>
             <button type="button" className="round prev" onClick={() => go(-1)} aria-label="Foto anterior">
@@ -53,7 +54,7 @@ export function Gallery({ photos }: { photos: Photo[] }) {
               aria-label={`Ver foto ${position + 1} de ${count}`}
               onClick={() => setIndex(position)}
             >
-              <CarImage photo={photo} />
+              <CarImage photo={photo} sizes="120px" />
             </button>
           ))}
         </div>

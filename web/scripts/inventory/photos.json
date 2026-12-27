@@ -1,0 +1,22 @@
+{
+  "NA1645": [
+    { "file": "traver-23.jpg", "alt": "Chevrolet Traverse gris oscuro visto de frente en tres cuartos, en la calle" },
+    { "file": "traver-24.jpg", "alt": "Frente y lado derecho del Chevrolet Traverse" },
+    { "file": "traver-29.jpg", "alt": "Parte trasera y lado izquierdo del Chevrolet Traverse", "cover": [[0.954, 0.51, 0.036, 0.022]] },
+    { "file": "traver-30.jpg", "alt": "Parte trasera y lado derecho del Chevrolet Traverse" },
+    { "file": "traver-02.jpg", "alt": "Timón con mandos y parte del tablero" },
+    { "file": "traver-15.jpg", "alt": "Asientos delanteros de cuero negro y palanca de cambios" },
+    { "file": "traver-12.jpg", "alt": "Segunda fila con dos asientos individuales y apoyabrazos" },
+    { "file": "traver-11.jpg", "alt": "Tercera fila de asientos" }
+  ],
+  "NA1651": [
+    { "file": "Q3-15.jpg", "alt": "Audi Q3 gris visto de frente en tres cuartos, con barras de techo", "cover": [[0.749, 0.438, 0.038, 0.018]] },
+    { "file": "Q3-16.jpg", "alt": "Frente y lado izquierdo del Audi Q3", "cover": [[0.012, 0.535, 0.034, 0.024]] },
+    { "file": "Q3-06.jpg", "alt": "Parte trasera y lado izquierdo del Audi Q3" },
+    { "file": "Q3-07.jpg", "alt": "Parte trasera y lado derecho del Audi Q3", "cover": [[0.98, 0.528, 0.02, 0.016]] },
+    { "file": "Q3-05.jpg", "alt": "Timón y tablero digital" },
+    { "file": "Q3-10.jpg", "alt": "Asientos delanteros de cuero" },
+    { "file": "Q3-09.jpg", "alt": "Asientos posteriores de cuero" },
+    { "file": "Q3-48.jpg", "alt": "Aro de aleación y neumático" }
+  ]
+}

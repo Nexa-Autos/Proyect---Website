@@ -1,4 +1,4 @@
-import type { Car } from '@nexa/shared';
+import { itemOfCode, type Car } from '@nexa/shared';
 
 export const PAGE_SIZE = 12;
 
@@ -56,9 +56,9 @@ export function filterCars(cars: Car[], params: URLSearchParams): Car[] {
   );
 }
 
-/** En empate gana el más reciente. */
+/** "Más recientes" es el item mayor primero; también desempata los otros órdenes. */
 export function sortCars(cars: Car[], order: string): Car[] {
-  const recent = (a: Car, b: Car) => b.publishedAt.localeCompare(a.publishedAt);
+  const recent = (a: Car, b: Car) => itemOfCode(b.code) - itemOfCode(a.code);
   const by: Record<string, (a: Car, b: Car) => number> = {
     'precio-asc': (a, b) => a.priceUsd - b.priceUsd,
     'precio-desc': (a, b) => b.priceUsd - a.priceUsd,

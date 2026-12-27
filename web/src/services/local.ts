@@ -4,6 +4,7 @@ import {
   carSchema,
   codeFromSlug,
   inquirySchema,
+  itemOfCode,
   sellRequestSchema,
   videoSchema,
 } from '@nexa/shared';
@@ -19,7 +20,8 @@ const publishable = <T extends { sample: boolean }>(items: T[]): T[] =>
 const newestFirst = <T extends { publishedAt: string }>(a: T, b: T): number =>
   b.publishedAt.localeCompare(a.publishedAt);
 
-const cars = () => publishable(carSchema.array().parse(carsJson)).sort(newestFirst);
+const cars = () =>
+  publishable(carSchema.array().parse(carsJson)).sort((a, b) => itemOfCode(b.code) - itemOfCode(a.code));
 const articles = () => publishable(articleSchema.array().parse(articlesJson)).sort(newestFirst);
 const videos = () => publishable(videoSchema.array().parse(videosJson)).sort(newestFirst);
 

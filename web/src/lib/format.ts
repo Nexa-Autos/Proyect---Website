@@ -29,6 +29,22 @@ export const FUEL_LABELS: Record<Fuel, string> = {
   diesel: 'Diésel',
   hybrid: 'Híbrido',
   electric: 'Eléctrico',
+  lpg_cng: 'Gasolina / GLP',
+};
+
+/** "Automático, 8 vel." o "Automático CVT". */
+export const transmissionDetail = ({ transmission, gears }: Pick<Car, 'transmission' | 'gears'>): string => {
+  const label = TRANSMISSION_LABELS[transmission];
+  if (gears === undefined) return label;
+  return gears === 'cvt' ? `${label} CVT` : `${label}, ${gears} vel.`;
+};
+
+export const tractionDetail = ({
+  drivetrain,
+  drivenWheels,
+}: Pick<Car, 'drivetrain' | 'drivenWheels'>): string | undefined => {
+  if (drivenWheels) return drivenWheels === 'fwd' ? 'Delantera (4x2)' : 'Posterior (4x2)';
+  return drivetrain && DRIVETRAIN_LABELS[drivetrain];
 };
 
 export const date = (iso: string): string =>

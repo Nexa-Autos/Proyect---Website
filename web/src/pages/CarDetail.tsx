@@ -11,12 +11,13 @@ import { IS_TEST } from '../env.ts';
 import { similarCars } from '../lib/catalog.ts';
 import {
   BODY_LABELS,
-  DRIVETRAIN_LABELS,
   FUEL_LABELS,
   TRANSMISSION_LABELS,
   carName,
   km,
   usd,
+  tractionDetail,
+  transmissionDetail,
 } from '../lib/format.ts';
 import { useData } from '../lib/useData.ts';
 import { usePageTitle } from '../lib/usePageTitle.ts';
@@ -29,11 +30,12 @@ const STATUS_LABELS = { available: 'Disponible', reserved: 'Reservado', sold: 'V
 /** Un dato vacío no se muestra. */
 const specs = (car: Car): [string, string | number | undefined][] => [
   ['Año modelo', car.year],
+  ['Año de fabricación', car.yearBuilt],
   ['Kilometraje', km(car.km)],
   ['Motor', car.engine],
   ['Potencia', car.powerHp && `${car.powerHp} HP`],
-  ['Transmisión', TRANSMISSION_LABELS[car.transmission]],
-  ['Tracción', car.drivetrain && DRIVETRAIN_LABELS[car.drivetrain]],
+  ['Transmisión', transmissionDetail(car)],
+  ['Tracción', tractionDetail(car)],
   ['Combustible', FUEL_LABELS[car.fuel]],
   ['Carrocería', BODY_LABELS[car.bodyType]],
   ['Color exterior', car.colorExterior],

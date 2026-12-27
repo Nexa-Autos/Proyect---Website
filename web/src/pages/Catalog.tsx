@@ -4,7 +4,6 @@ import { Link, useSearchParams } from 'react-router';
 import { CarCard } from '../components/CarCard.tsx';
 import { SelectField, TextField, type Option } from '../components/form/Fields.tsx';
 import { LoadError, Loading } from '../components/Status.tsx';
-import { IS_TEST } from '../env.ts';
 import {
   FILTER_KEYS,
   ORDERS,
@@ -219,7 +218,6 @@ export function Catalog() {
             <div className="toolbar">
               <span aria-live="polite">
                 {matches.length === 1 ? '1 auto' : `${matches.length} autos`}
-                {IS_TEST && ' de ejemplo'}
               </span>
               <SelectField
                 name="orden"

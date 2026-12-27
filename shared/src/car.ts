@@ -3,7 +3,9 @@ import { z } from 'zod';
 export const BODY_TYPES = ['suv', 'sedan', 'pickup', 'hatchback', 'coupe', 'van'] as const;
 export const TRANSMISSIONS = ['automatic', 'manual'] as const;
 export const DRIVETRAINS = ['4x2', '4x4', 'awd'] as const;
-export const FUELS = ['gasoline', 'diesel', 'hybrid', 'electric'] as const;
+/** 'lpg_cng' es el bicombustible gasolina y gas (GLP o GNV). */
+export const FUELS = ['gasoline', 'diesel', 'hybrid', 'electric', 'lpg_cng'] as const;
+export const DRIVEN_WHEELS = ['fwd', 'rwd'] as const;
 export const CAR_STATUSES = ['available', 'reserved', 'sold'] as const;
 
 export const MIN_YEAR = 1990;
@@ -25,7 +27,8 @@ export const usdSchema = z
   .int('Escribe el monto en dólares.')
   .positive('Escribe el monto en dólares.');
 
-export const carCodeSchema = z.string().regex(/^NX-\d{4}$/);
+/** 'NA' más el item del inventario. 'NX-0000' queda solo para datos de prueba. */
+export const carCodeSchema = z.string().regex(/^(NA\d{3,6}|NX-\d{4})$/);
 
 export const photoSchema = z.strictObject({
   url: z.string().min(1),
@@ -41,11 +44,18 @@ export const carSchema = z.strictObject({
   model: z.string().min(1),
   version: z.string().optional(),
   bodyType: z.enum(BODY_TYPES),
+  /** Año modelo. */
   year: yearSchema,
+  /** Año de fabricación. */
+  yearBuilt: yearSchema.optional(),
   km: kmSchema,
   priceUsd: usdSchema,
   transmission: z.enum(TRANSMISSIONS),
+  /** Número de marchas, o 'cvt'. */
+  gears: z.union([z.int().min(3).max(12), z.literal('cvt')]).optional(),
   drivetrain: z.enum(DRIVETRAINS).optional(),
+  /** Detalle de un 4x2: tracción delantera o posterior. */
+  drivenWheels: z.enum(DRIVEN_WHEELS).optional(),
   fuel: z.enum(FUELS),
   engine: z.string().optional(),
   powerHp: z.int().positive().optional(),
@@ -84,8 +94,11 @@ export const carSlug = (car: Pick<Car, 'brand' | 'model' | 'version' | 'year' | 
     .filter(Boolean)
     .join('-');
 
-/** Código (NX-0001) al final de un slug, o null. */
+/** Código (NA1591) al final de un slug, o null. */
 export const codeFromSlug = (slug: string): string | null => {
-  const match = /(?:^|-)nx-(\d{4})$/i.exec(slug);
-  return match ? `NX-${match[1]}` : null;
+  const match = /(?:^|-)(na\d{3,6}|nx-\d{4})$/i.exec(slug);
+  return match?.[1]?.toUpperCase() ?? null;
 };
+
+/** Número de item del código; sirve para ordenar "Más recientes". */
+export const itemOfCode = (code: string): number => Number(code.replace(/\D/g, ''));
