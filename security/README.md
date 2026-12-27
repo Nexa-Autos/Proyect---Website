@@ -14,6 +14,24 @@ Corre al subir a `test`, en cada PR a `main`, cada semana y a mano.
 
 `site.mjs` corre además dentro de `pages.yml` antes de publicar.
 
+## Privacidad del catálogo
+
+`site.mjs` no deja publicar (`checks/catalog.mjs`):
+
+- campos de autos fuera del contrato de `shared/`, o columnas internas del inventario;
+- posibles placas o DNI, y celulares que no estén en `web/src/site.config.ts`;
+- enlaces o identificadores de Drive;
+- fotos con metadatos, o con un nombre distinto de `na1591-01-1400.webp` / `-700.webp`.
+
+`repo.mjs` rechaza además identificadores de Drive en el código.
+
+Como el repositorio es público, lo que se sube ya está publicado: revisa **antes** de subir, en local.
+La lista de placas y nombres reales (un valor por línea) queda fuera del repositorio:
+
+```sh
+node security/checks/site.mjs --test web/dist --deny-list /ruta/fuera/del/repo/lista.txt --detail
+```
+
 ## Reglas
 
 - Gravedad alta o crítica bloquea el paso a LIVE. Media y baja se informan.

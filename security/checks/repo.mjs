@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { hasDriveReference } from './catalog.mjs';
 import { option, report } from './lib.mjs';
 
 const SENSITIVE = /(^|\/)(\.env(\.(?!example$|sample$)[\w.-]+)?|[\w.-]*service[-_]?account[\w.-]*\.json|client_secret[\w.-]*\.json|id_rsa|id_ed25519|[\w.-]+\.(pem|p12|pfx|key|tfstate|tfstate\.backup))$/i;
@@ -36,6 +37,14 @@ export function checkWorkflow(name, text) {
   return findings;
 }
 
+const SOURCE = /\.(m?[jt]sx?|json|md|ya?ml|sh|py|html|css|txt|toml|env\.example)$/i;
+
+/** El inventario y sus carpetas de Drive no se nombran en un repositorio público. */
+export function checkDrive(path, text) {
+  if (!SOURCE.test(path) || /(^|\/)package-lock\.json$/.test(path) || !hasDriveReference(text)) return [];
+  return [{ severity: 'high', check: 'identificador-de-drive', key: path }];
+}
+
 export function checkFiles(paths) {
   const findings = [];
   for (const path of paths) {
@@ -49,6 +58,10 @@ function main() {
   const root = option('--root') ?? '.';
   const tracked = execFileSync('git', ['-C', root, 'ls-files', '-z'], { encoding: 'utf8' }).split('\0').filter(Boolean);
   const findings = checkFiles(tracked);
+  for (const path of tracked) {
+    const file = join(root, path);
+    if (existsSync(file)) findings.push(...checkDrive(path, readFileSync(file, 'utf8')));
+  }
   const dir = join(root, '.github', 'workflows');
   if (existsSync(dir)) {
     for (const file of readdirSync(dir)) {

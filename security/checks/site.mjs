@@ -1,8 +1,10 @@
 // Pruebas propias sobre los sitios ya compilados.
 // Uso: node security/checks/site.mjs [--live DIR] [--test DIR] [--content web/content] [--detail]
+// Antes de subir fotos o catálogo, en local: añade --deny-list <archivo con placas y nombres>.
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { extname, join, relative, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { checkContent, checkDenyList, checkPublished, loadPhones, loadShared } from './catalog.mjs';
 import { option, report, walk } from './lib.mjs';
 
 const TEXT = new Set(['.html', '.js', '.mjs', '.css', '.json', '.txt', '.xml', '.map', '.svg', '.webmanifest']);
@@ -22,6 +24,7 @@ const posix = (p) => p.split(sep).join('/');
 
 function read(dir) {
   return walk(dir).map((path) => ({
+    full: path,
     path: posix(relative(dir, path)),
     text: TEXT.has(extname(path).toLowerCase()) ? readFileSync(path, 'utf8') : null,
   }));
@@ -84,7 +87,7 @@ function collectSamples(contentDir) {
   return [...found];
 }
 
-export function checkSite(env, dir, { samples = [], otherApiUrl } = {}) {
+export function checkSite(env, dir, { samples = [], otherApiUrl, phones } = {}) {
   const findings = [];
   const add = (severity, check, key) => findings.push({ severity, check: `${env}:${check}`, key });
   const files = read(dir);
@@ -124,14 +127,15 @@ export function checkSite(env, dir, { samples = [], otherApiUrl } = {}) {
   if (env === 'test' && files.some((f) => f.text?.includes('nexa:live:') && !f.text.includes('nexa:test:'))) {
     add('medium', 'prefijo-del-otro-entorno', 'almacenamiento');
   }
+  for (const f of checkPublished(files, { phones })) findings.push({ ...f, check: `${env}:${f.check}` });
   return findings;
 }
 
-function main() {
+async function main() {
   const live = option('--live');
   const test = option('--test');
   if (!live && !test) {
-    console.error('Uso: site.mjs [--live DIR] [--test DIR] [--content DIR] [--detail]');
+    console.error('Uso: site.mjs [--live DIR] [--test DIR] [--content DIR] [--deny-list ARCHIVO] [--detail]');
     process.exit(2);
   }
   for (const dir of [live, test].filter(Boolean)) {
@@ -144,11 +148,27 @@ function main() {
   let samples = [];
   if (live && existsSync(content)) samples = collectSamples(content);
   else if (live) console.log('Aviso: no se encontró la carpeta de contenido; solo se busca la marca "sample".');
+  const phones = loadPhones(content);
 
   const findings = [];
-  if (live) findings.push(...checkSite('live', live, { samples, otherApiUrl: process.env.TEST_API_URL }));
-  if (test) findings.push(...checkSite('test', test, { otherApiUrl: process.env.LIVE_API_URL }));
+  if (live) findings.push(...checkSite('live', live, { samples, phones, otherApiUrl: process.env.TEST_API_URL }));
+  if (test) findings.push(...checkSite('test', test, { phones, otherApiUrl: process.env.LIVE_API_URL }));
+
+  if (existsSync(content)) {
+    const { shared, missing } = await loadShared(content);
+    // Sin contrato compilado no se puede asegurar qué campos salen: no se publica.
+    if (missing) findings.push({ severity: 'high', check: 'contrato-sin-compilar', key: 'shared/dist' });
+    findings.push(...checkContent(content, { shared, phones }));
+  } else {
+    console.log('Aviso: sin carpeta de contenido no se revisa el catálogo de origen.');
+  }
+
+  const denyList = option('--deny-list');
+  if (denyList) {
+    const roots = [live, test, existsSync(content) ? content : undefined].filter(Boolean);
+    findings.push(...checkDenyList(denyList, roots.flatMap(read)));
+  }
   process.exit(report('sitio', findings));
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
