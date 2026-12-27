@@ -37,3 +37,17 @@ export const sellPath = (service: Service, km?: number, term?: Term): string => 
   if (term) params.set('plazo', TERM_PARAM[term]);
   return `/vender/solicitud?${params}`;
 };
+
+/** Informes de Autodetect; ?informe= dice cuál se está pidiendo. */
+export const REPORT_PARAM = {
+  inspection: 'inspeccion',
+  plateAnalysis: 'analisis-de-placa',
+} as const;
+export type ReportKind = keyof typeof REPORT_PARAM;
+export const REPORT_LABELS: Record<ReportKind, string> = {
+  inspection: 'Inspección Autodetect',
+  plateAnalysis: 'Análisis de placa Autodetect',
+};
+
+export const reportPath = (carCode: string, kind: ReportKind): string =>
+  `/cita?${new URLSearchParams({ motivo: REASON_PARAM.buy, auto: carCode, informe: REPORT_PARAM[kind] })}`;

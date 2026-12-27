@@ -14,6 +14,12 @@ describe('catálogo', () => {
     expect(result.map((car) => car.model)).toEqual(['X5']);
   });
 
+  it('filtra por filas de asientos con coincidencia exacta', () => {
+    const rows = cars.map((car, index) => ({ ...car, seatRows: index < 2 ? 3 : 2 }));
+    expect(filterCars(rows, new URLSearchParams('filas=3'))).toHaveLength(2);
+    expect(filterCars(cars, new URLSearchParams('filas=3'))).toHaveLength(0);
+  });
+
   it('intercambia mínimo y máximo', () => {
     expect(filter('precio_min=40000&precio_max=30000')).toEqual(
       filter('precio_min=30000&precio_max=40000'),

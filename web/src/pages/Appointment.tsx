@@ -14,7 +14,7 @@ import { useSubmit } from '../components/form/useSubmit.ts';
 import { CheckIcon } from '../components/icons.tsx';
 import { Pending } from '../components/Pending.tsx';
 import { capitalize, carName, dayLabel } from '../lib/format.ts';
-import { REASON_PARAM, fromParam } from '../lib/params.ts';
+import { REASON_PARAM, REPORT_LABELS, REPORT_PARAM, fromParam } from '../lib/params.ts';
 import { useData } from '../lib/useData.ts';
 import { usePageTitle } from '../lib/usePageTitle.ts';
 import { data, submitMode } from '../services/index.ts';
@@ -62,6 +62,8 @@ export function Appointment() {
   const when = () =>
     `${dayLabel(values.date)} ${slots.find((slot) => slot.id === values.slot)?.label.toLowerCase()}`;
   const autoText = car ? `${carName(car)} ${car.year} (${car.code})` : values.autoText.trim();
+  const kind = car && fromParam(REPORT_PARAM, params.get('informe'));
+  const report = kind ? `Pide el informe: ${REPORT_LABELS[kind]}` : '';
 
   if (submitMode === 'hidden')
     return (
@@ -101,7 +103,7 @@ export function Appointment() {
         if (!form.validateAll()) return;
         void submit({
           message: () =>
-            `Hola, soy ${values.name}. Quiero una cita (${REASON_LABELS[values.reason as AppointmentReason].toLowerCase()}) el ${when()}.${autoText ? ` Auto: ${autoText}.` : ''}`,
+            `Hola, soy ${values.name}. Quiero una cita (${REASON_LABELS[values.reason as AppointmentReason].toLowerCase()}) el ${when()}.${autoText ? ` Auto: ${autoText}.` : ''}${report && ` ${report}.`}`,
           send: (requestId) => {
             const appointment: AppointmentInput = {
               requestId,
@@ -109,6 +111,8 @@ export function Appointment() {
               date: values.date,
               slot: values.slot as Slot,
               ...(car ? { carCode: car.code } : autoText && { autoText }),
+              // El pedido de informe viaja como texto junto al código del auto.
+              ...(report && { autoText: report }),
               contact: { name: values.name, phone: values.phone },
               consent: newConsent(),
             };
@@ -160,6 +164,7 @@ export function Appointment() {
       {car ? (
         <p>
           Auto: <strong>{autoText}</strong>
+          {report && <span className="report-ask">{report}</span>}
         </p>
       ) : (
         <TextField

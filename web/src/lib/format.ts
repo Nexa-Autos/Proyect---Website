@@ -32,6 +32,8 @@ export const FUEL_LABELS: Record<Fuel, string> = {
   lpg_cng: 'Gasolina / GLP',
 };
 
+export const seatRowsLabel = (rows: number): string => (rows === 1 ? '1 fila' : `${rows} filas`);
+
 /** "Automático, 8 vel." o "Automático CVT". */
 export const transmissionDetail = ({ transmission, gears }: Pick<Car, 'transmission' | 'gears'>): string => {
   const label = TRANSMISSION_LABELS[transmission];

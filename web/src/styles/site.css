@@ -88,9 +88,8 @@ html{scroll-behavior:smooth}
 
 /* Catálogo y ficha */
 .nx .state{padding-top:96px;padding-bottom:96px;text-align:center}
-.nx .filter-toggle{width:100%;margin-bottom:16px}
-.nx .filter-panel{flex-direction:column;margin-bottom:24px}
-.nx .filter-panel .filters h2{display:none}
+.nx .filter-bar{position:sticky;top:84px;z-index:10;padding:8px 0;margin-bottom:8px;background:#fff}
+.nx .filter-toggle{width:100%}
 .nx .toolbar .field{min-width:230px}
 .nx .detail{padding-top:28px;padding-bottom:96px}
 .nx .detail h1{margin:6px 0 10px}
@@ -100,7 +99,51 @@ html{scroll-behavior:smooth}
 .nx .gallery-main:focus-visible{outline:2px solid #2f7de1;outline-offset:3px}
 .nx .gallery-main img{object-fit:contain;user-select:none;-webkit-user-drag:none}
 .nx .no-photo{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:13px;color:#46567a}
-@media (min-width:901px){.nx .filter-toggle.mob,.nx .filter-panel.mob{display:none}}
+/* Los filtros acompañan el desplazamiento; si no caben, se desplazan por dentro. */
+@media (min-width:901px){
+  .nx .filter-bar.mob{display:none}
+  .nx .cat>aside{position:sticky;top:100px;max-height:calc(100vh - 116px);overflow-y:auto;overscroll-behavior:contain;padding:4px 8px 8px 4px;margin:-4px -8px -8px -4px}
+}
+/* Ventanas: informes y panel de filtros del celular. */
+body:has(dialog:modal){overflow:hidden}
+.nx .modal,.nx .sheet{box-sizing:border-box;border:0;padding:24px;color:#0d1424;background:#fff}
+.nx dialog::backdrop{background:rgba(4,18,48,.62)}
+.nx .modal{width:min(440px,calc(100vw - 32px));max-height:calc(100dvh - 32px);border-radius:24px}
+.nx .modal[open]{display:flex;flex-direction:column;align-items:flex-start;gap:16px;animation:swap .25s ease both}
+.nx .modal.viewer{width:min(960px,calc(100vw - 32px));height:calc(100dvh - 32px)}
+.nx .modal iframe{width:100%;flex:1;border:0;border-radius:12px;background:#edf1f7}
+.nx .modal p{margin:0;line-height:1.6}
+.nx .modal-head{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%}
+.nx .modal-head h2{margin:0;font-size:22px}
+.nx .modal-close{display:flex;flex:none;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:50%;background:#edf1f7;color:#0a3a7a;cursor:pointer}
+.nx .sheet{width:100%;max-width:100%;height:100dvh;max-height:100dvh;margin:0;padding:16px 20px}
+.nx .sheet[open]{display:flex;flex-direction:column;gap:12px}
+.nx .sheet-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:4px}
+.nx .sheet .filters h2{display:none}
+.nx .sheet>.btn{flex:none}
+.nx .reports{margin-top:16px}
+.nx .report-ask{display:block;margin-top:6px;color:#0a3a7a;font-weight:600}
+/* Vista rápida de una tarjeta del catálogo. */
+.nx .card-wrap{display:flex;flex-direction:column}
+.nx .card-wrap>.card{flex:1}
+.nx .quick{position:fixed;left:0;top:0;z-index:18;display:flex;flex-direction:column;overflow:hidden;border-radius:22px;background:#fff;color:#0d1424;text-decoration:none;box-shadow:0 24px 64px rgba(4,18,48,.34);animation:quick .18s ease both}
+@keyframes quick{from{opacity:0;transform:scale(.95)}}
+.nx .quick-photo{position:relative;flex:0 1 auto;min-height:0;aspect-ratio:4/3;background:#d6deea}
+.nx .quick-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.nx .quick-photo>.no-photo{position:absolute;inset:0}
+.nx .quick-marks{position:absolute;left:14px;right:14px;bottom:10px;display:flex;gap:6px}
+.nx .quick-marks i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.55);box-shadow:0 1px 3px rgba(4,18,48,.5)}
+.nx .quick-marks i[data-on]{background:#fff;height:4px}
+.nx .quick-body{display:flex;flex:none;flex-direction:column;gap:8px;padding:16px 20px 20px}
+.nx .quick-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:18px}
+.nx .quick-title .price{white-space:nowrap}
+.nx .quick-facts{display:flex;flex-wrap:wrap;gap:6px}
+.nx .quick-facts span{padding:4px 10px;border-radius:999px;background:#edf1f7;font-size:12px;font-weight:600;color:#38435c}
+/* Auto sin fondo en la escena del Inicio, apoyado sobre su sombra. */
+.nx .cutout{position:relative;display:flex;align-items:flex-end;justify-content:center;width:100%;height:100%;box-sizing:border-box;padding:0 72px 16px}
+.nx .cutout::after{content:'';position:absolute;left:50%;bottom:2px;width:min(640px,72%);height:34px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(0,0,0,.65),transparent)}
+.nx .cutout img{position:relative;z-index:1;min-width:0;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 8px 10px rgba(0,0,0,.4))}
+@media (max-width:900px){.nx .cutout{padding:0 4px 12px}}
 
 /* Vender, solicitud y cita */
 .nx .intro{margin-top:16px}

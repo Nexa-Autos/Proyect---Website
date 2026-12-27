@@ -22,6 +22,7 @@ export const FILTER_KEYS = [
   'transmision',
   'combustible',
   'traccion',
+  'filas',
 ] as const;
 
 export type FilterKey = (typeof FILTER_KEYS)[number];
@@ -41,6 +42,7 @@ export function filterCars(cars: Car[], params: URLSearchParams): Car[] {
     [text('transmision'), (car) => car.transmission],
     [text('combustible'), (car) => car.fuel],
     [text('traccion'), (car) => car.drivetrain],
+    [text('filas'), (car) => car.seatRows?.toString()],
   ];
   const range = (car: number, min?: number, max?: number) => {
     // Si el mínimo supera al máximo, se intercambian.

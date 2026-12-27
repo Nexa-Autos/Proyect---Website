@@ -4,6 +4,7 @@ import { Link, useNavigate, useParams } from 'react-router';
 import { CarCard } from '../components/CarCard.tsx';
 import { Gallery } from '../components/Gallery.tsx';
 import { InquiryForm } from '../components/InquiryForm.tsx';
+import { Reports } from '../components/Reports.tsx';
 import { SellBand } from '../components/SellBand.tsx';
 import { LoadError, Loading } from '../components/Status.tsx';
 import { WhatsAppButton } from '../components/WhatsAppButton.tsx';
@@ -15,6 +16,7 @@ import {
   TRANSMISSION_LABELS,
   carName,
   km,
+  seatRowsLabel,
   usd,
   tractionDetail,
   transmissionDetail,
@@ -38,6 +40,7 @@ const specs = (car: Car): [string, string | number | undefined][] => [
   ['Tracción', tractionDetail(car)],
   ['Combustible', FUEL_LABELS[car.fuel]],
   ['Carrocería', BODY_LABELS[car.bodyType]],
+  ['Filas de asientos', car.seatRows && seatRowsLabel(car.seatRows)],
   ['Color exterior', car.colorExterior],
   ['Color interior', car.colorInterior],
   ['Ubicación', car.city],
@@ -145,6 +148,7 @@ export function CarDetail() {
             .join(', ')}
         </p>
         {IS_TEST && car.sample && <p className="note">Auto, datos e imágenes de ejemplo.</p>}
+        <Reports car={car} />
         <div className="gv">
           <div>
             <Gallery key={car.code} photos={car.photos} />

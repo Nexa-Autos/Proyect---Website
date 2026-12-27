@@ -1,8 +1,10 @@
 import type { Car } from '@nexa/shared';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { CarCard } from '../components/CarCard.tsx';
+import { Dialog } from '../components/Dialog.tsx';
 import { SelectField, TextField, type Option } from '../components/form/Fields.tsx';
+import { CloseIcon } from '../components/icons.tsx';
+import { QuickCard } from '../components/QuickCard.tsx';
 import { LoadError, Loading } from '../components/Status.tsx';
 import {
   FILTER_KEYS,
@@ -18,6 +20,7 @@ import {
   FUEL_LABELS,
   TRANSMISSION_LABELS,
   km,
+  seatRowsLabel,
 } from '../lib/format.ts';
 import { useData } from '../lib/useData.ts';
 import { usePageTitle } from '../lib/usePageTitle.ts';
@@ -72,7 +75,10 @@ function Filters({
   params,
   change,
   clear,
+  prefix = '',
 }: {
+  /** Distingue los campos del panel móvil de los de escritorio. */
+  prefix?: string;
   cars: Car[];
   params: URLSearchParams;
   change: (key: FilterKey, value: string) => void;
@@ -83,9 +89,10 @@ function Filters({
   const models = unique(cars.filter((car) => car.brand === brand).map((car) => car.model));
   const maxKm = Math.ceil(Math.max(0, ...cars.map((car) => car.km)) / 10000);
   const kmSteps = Array.from({ length: maxKm }, (_, index) => (index + 1) * 10000);
+  const rows = unique(cars.map((car) => car.seatRows));
   const select = (key: FilterKey, label: string, list: Option[], disabled = false) => (
     <SelectField
-      name={key}
+      name={prefix + key}
       label={label}
       value={value(key)}
       options={list}
@@ -95,7 +102,7 @@ function Filters({
   );
   const range = (key: FilterKey, label: string, placeholder: string) => (
     <RangeInput
-      name={key}
+      name={prefix + key}
       label={label}
       placeholder={placeholder}
       value={value(key)}
@@ -139,6 +146,11 @@ function Filters({
         'Tracción',
         options('Todas', unique(cars.map((car) => car.drivetrain)), DRIVETRAIN_LABELS),
       )}
+      {rows.length > 0 &&
+        select('filas', 'Filas de asientos', [
+          ['', 'Todas'],
+          ...rows.map((count) => [String(count), seatRowsLabel(count)] as Option),
+        ])}
       <button type="button" className="btn line" onClick={clear}>
         Limpiar filtros
       </button>
@@ -151,6 +163,13 @@ export function Catalog() {
   const { data: cars, failed } = useData(load);
   const [params, setParams] = useSearchParams();
   const [open, setOpen] = useState(false);
+  // El panel es solo del celular: si la pantalla se ensancha, se cierra.
+  useEffect(() => {
+    const desktop = window.matchMedia('(min-width: 901px)');
+    const onChange = () => desktop.matches && setOpen(false);
+    desktop.addEventListener('change', onChange);
+    return () => desktop.removeEventListener('change', onChange);
+  }, []);
   const order = params.get('orden') ?? 'recientes';
   const pages = Math.max(1, Number(params.get('pag')) || 1);
 
@@ -202,18 +221,31 @@ export function Catalog() {
             <Filters cars={cars} params={params} change={change} clear={clear} />
           </aside>
           <div>
-            <button
-              type="button"
-              className="mob btn line filter-toggle"
-              aria-expanded={open}
-              onClick={() => setOpen((value) => !value)}
-            >
-              {open ? 'Ocultar filtros' : `Filtrar${active ? ` (${active})` : ''}`}
-            </button>
+            <div className="mob filter-bar">
+              <button
+                type="button"
+                className="btn line filter-toggle"
+                aria-haspopup="dialog"
+                onClick={() => setOpen(true)}
+              >
+                {`Filtrar${active ? ` (${active})` : ''}`}
+              </button>
+            </div>
             {open && (
-              <div className="mob filter-panel">
-                <Filters cars={cars} params={params} change={change} clear={clear} />
-              </div>
+              <Dialog label="Filtros" className="sheet" onClose={() => setOpen(false)}>
+                <div className="modal-head">
+                  <h2>Filtrar</h2>
+                  <button type="button" className="modal-close" onClick={() => setOpen(false)} aria-label="Cerrar">
+                    <CloseIcon />
+                  </button>
+                </div>
+                <div className="sheet-body">
+                  <Filters cars={cars} params={params} change={change} clear={clear} prefix="m-" />
+                </div>
+                <button type="button" className="btn primary" onClick={() => setOpen(false)}>
+                  {matches.length === 1 ? 'Ver 1 auto' : `Ver ${matches.length} autos`}
+                </button>
+              </Dialog>
             )}
             <div className="toolbar">
               <span aria-live="polite">
@@ -230,7 +262,7 @@ export function Catalog() {
             {shown.length > 0 ? (
               <div className="cars">
                 {shown.map((car) => (
-                  <CarCard key={car.code} car={car} />
+                  <QuickCard key={car.code} car={car} />
                 ))}
               </div>
             ) : (

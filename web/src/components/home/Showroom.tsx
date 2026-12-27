@@ -2,6 +2,7 @@ import { BODY_TYPES, type BodyType, type Car, type Service, type Term } from '@n
 import { useRef, useState, type PointerEvent } from 'react';
 import { Link } from 'react-router';
 import { copy } from '../../content.copy.ts';
+import { asset } from '../../env.ts';
 import { gsap, useGSAP } from '../../lib/gsap.ts';
 import { BODY_LABELS, carName, km as formatKm, number, usd } from '../../lib/format.ts';
 import { reducedMotion } from '../../lib/motion.ts';
@@ -74,7 +75,7 @@ function Buy({ cars }: { cars: Car[] }) {
   return (
     <>
       <div className="headrow">
-        <h1 className="h1">Tu próximo auto ya está en sala.</h1>
+        <h1 className="h1">Tu próximo auto te está esperando.</h1>
         <div className="finder">
           <div className="chips" role="group" aria-label="Tipo de auto">
             {types.map((value) => (
@@ -123,7 +124,18 @@ function Buy({ cars }: { cars: Car[] }) {
               {current.model.split(' ').slice(-1)[0]?.toUpperCase()}
             </div>
             <div className="shot" key={current.code}>
-              <CarImage photo={current.photos[0]} lazy={false} className="stage-photo" sizes="(max-width: 800px) 100vw, 760px" />
+              {current.cutout ? (
+                <span className="cutout">
+                  <img
+                    src={asset(current.cutout.url)}
+                    alt={current.cutout.alt}
+                    width={current.cutout.width}
+                    height={current.cutout.height}
+                  />
+                </span>
+              ) : (
+                <CarImage photo={current.photos[0]} lazy={false} className="stage-photo" sizes="(max-width: 800px) 100vw, 760px" />
+              )}
             </div>
             {count > 1 && (
               <>
