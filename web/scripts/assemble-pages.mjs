@@ -14,6 +14,7 @@ const { values } = parseArgs({
   },
 });
 if (!values.test || !values.out || !values.base) throw new Error('Faltan --test, --out o --base');
+if (!/^\/(?:[\w.-]+\/)*$/.test(values.base)) throw new Error('--base debe ser una ruta como /Repo/');
 
 const web = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.resolve(values.out);

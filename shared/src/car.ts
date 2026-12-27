@@ -75,7 +75,7 @@ const slugPart = (value: string): string =>
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '');
+    .replace(/^-|-$/g, '');
 
 /** marca-modelo-versión-año-código */
 export const carSlug = (car: Pick<Car, 'brand' | 'model' | 'version' | 'year' | 'code'>): string =>
