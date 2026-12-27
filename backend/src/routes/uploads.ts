@@ -1,5 +1,5 @@
 import { randomUUID } from 'node:crypto';
-import { API_PREFIX, uploadRequestSchema } from '@nexa/shared';
+import { API_PREFIX, HONEYPOT_FIELD, uploadRequestSchema } from '@nexa/shared';
 import type { FastifyInstance } from 'fastify';
 import type { Deps } from '../app';
 import { ApiError } from '../http/errors';
@@ -10,8 +10,12 @@ export function registerUploads(app: FastifyInstance, { config, store, storage, 
   const options = { config: { rateLimit: { max: config.RATE_LIMIT_UPLOADS, timeWindow: '1 minute' } } };
 
   app.post(`${API_PREFIX}/uploads`, options, async (request, reply) => {
-    const parsed = uploadRequestSchema.safeParse(request.body);
-    if (!parsed.success) throw new ApiError(400, 'invalid', 'Solo se aceptan fotos JPG o PNG de hasta 10 MB');
+    // La web envía el campo trampa en todos sus POST.
+    const { [HONEYPOT_FIELD]: trap, ...body } = (request.body ?? {}) as Record<string, unknown>;
+    const parsed = uploadRequestSchema.safeParse(body);
+    if (!parsed.success || (trap !== undefined && trap !== '')) {
+      throw new ApiError(400, 'invalid', 'Solo se aceptan fotos JPG o PNG de hasta 10 MB');
+    }
     const { contentType, size } = parsed.data;
     const photoId = randomUUID();
 

@@ -146,6 +146,13 @@ describe('fotos', () => {
     }
   });
 
+  it('acepta el campo trampa vacío que envía la web y rechaza el lleno', async () => {
+    const { app } = await testApp();
+    const body = { contentType: 'image/jpeg', size: 10 };
+    expect((await post(app, 'uploads', { ...body, website: '' })).statusCode).toBe(201);
+    expect((await post(app, 'uploads', { ...body, website: 'spam' })).statusCode).toBe(400);
+  });
+
   it('guarda una copia sin metadatos y borra la original', async () => {
     const context = await testApp();
     const photoId = await upload(context, await photo());
