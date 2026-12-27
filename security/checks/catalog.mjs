@@ -13,7 +13,8 @@ const PHONE = /(?<![\w.])(?:(?:\+|00)?51[\s-]?)?(9\d{2})([\s-]?)(\d{3})\2(\d{3})
 const PLATE = /(?<![A-Za-z0-9])[A-Z][A-Z0-9]{2}-?\d{3}(?![A-Za-z0-9])/;
 const DNI_LABEL = /\bDNI\b[\s:#.°º"'-]{0,6}\d{8}(?!\d)/i;
 const EIGHT_DIGITS = /(?<![\d.])\d{8}(?![\d.])/;
-const DRIVE_LINK = /\b(drive|docs|drive\.usercontent)\.google\.com\/(file|drive|spreadsheets|document|uc|open|thumbnail|download)|\blh\d\.googleusercontent\.com\/d\//i;
+const LINK = /(?:https?:)?\/\/[^\s"'`<>()\\]+/g;
+const DRIVE_HOSTS = new Set(['drive.google.com', 'docs.google.com', 'drive.usercontent.google.com']);
 const DRIVE_ID = /(?<![\w+/=-])1[A-Za-z0-9_-]{32,43}(?![\w+/=-])/g;
 const PHOTO_URL = /^(?:(?:[a-z]+|na\d+)\/)*na\d+-\d{2}-(?:1400|700)\.webp$/;
 const SAMPLE_URL = /^samples\/[\w-]+\.svg$/;
@@ -23,7 +24,14 @@ const NOT_FREE_TEXT = new Set(['code', 'slug', 'url', 'publishedAt', 'youtubeId'
 const hasDriveId = (text) =>
   (text.match(DRIVE_ID) ?? []).some((id) => /[A-Z]/.test(id) && /[a-z]/.test(id) && /\d/.test(id));
 
-export const hasDriveReference = (text) => DRIVE_LINK.test(text) || hasDriveId(text);
+/** Cada enlace se interpreta como URL: cuenta el host real, no un parecido dentro del texto. */
+function isDriveLink(link) {
+  const url = URL.parse(link, 'https://base.invalid');
+  if (!url) return false;
+  return DRIVE_HOSTS.has(url.hostname) || (/^lh\d\.googleusercontent\.com$/.test(url.hostname) && url.pathname.startsWith('/d/'));
+}
+
+export const hasDriveReference = (text) => (text.match(LINK) ?? []).some(isDriveLink) || hasDriveId(text);
 
 /** Celulares de Perú presentes en el texto que no son los de site.config.ts. */
 export function foreignPhones(text, allowed = new Set()) {

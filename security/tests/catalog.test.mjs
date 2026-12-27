@@ -66,7 +66,7 @@ test('solo admite los teléfonos de site.config.ts', () => {
 
 test('reconoce enlaces e identificadores de Drive sin confundir otras cadenas', () => {
   assert.ok(hasDriveReference(`folder="${DRIVE_ID}"`));
-  assert.ok(hasDriveReference('https://drive.google.com/' + 'drive/folders/x'));
+  assert.ok(hasDriveReference('https://drive.google' + '.com/drive/folders/x'));
   assert.ok(!hasDriveReference(`sha512-${DRIVE_ID}== y ${'1'.repeat(40)}`));
   assert.equal(checkDrive('web/scripts/sync.mjs', `const id = '${DRIVE_ID}';`).length, 1);
   assert.equal(checkDrive('package-lock.json', DRIVE_ID).length, 0);
