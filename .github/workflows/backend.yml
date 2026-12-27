@@ -1,0 +1,91 @@
+name: Backend
+
+on:
+  push:
+    branches: [test, main]
+    paths:
+      - "backend/**"
+      - "infra/**"
+      - "shared/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/backend.yml"
+  pull_request:
+    branches: [test, main]
+    paths:
+      - "backend/**"
+      - "infra/**"
+      - "shared/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/backend.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v6.1.0
+        with:
+          distribution: temurin
+          java-version: 25
+      - run: npm ci
+      - run: npm run typecheck -w @nexa/backend
+      - run: npm test -w @nexa/backend
+      - name: Pruebas con emuladores
+        run: npm run test:emulators -w @nexa/backend
+      - run: npm run build -w @nexa/backend
+      - name: Imagen del servicio
+        run: docker build -f backend/Dockerfile .
+      - name: Infraestructura
+        run: |
+          docker run --rm -v "$PWD/infra:/infra:ro" --entrypoint sh hashicorp/terraform:1.17.3 -c \
+            'cp -r /infra /tmp/infra && cd /tmp/infra && terraform fmt -check -recursive && terraform init -backend=false -input=false && terraform validate'
+
+  deploy:
+    needs: check
+    # Apagado hasta que exista Google Cloud: se activa con DEPLOY_TEST / DEPLOY_LIVE (ver infra/README.md).
+    if: >-
+      github.event_name != 'pull_request' &&
+      ((github.ref == 'refs/heads/test' && vars.DEPLOY_TEST == 'true') ||
+       (github.ref == 'refs/heads/main' && vars.DEPLOY_LIVE == 'true'))
+    runs-on: ubuntu-24.04
+    environment: ${{ github.ref == 'refs/heads/main' && 'live' || 'test' }}
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      # Como secretos del entorno para que no aparezcan en los registros públicos.
+      PROJECT_ID: ${{ secrets.GCP_PROJECT_ID }}
+      REGION: us-east1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+        with:
+          project_id: ${{ secrets.GCP_PROJECT_ID }}
+          workload_identity_provider: ${{ secrets.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ secrets.GCP_DEPLOY_SERVICE_ACCOUNT }}
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+      - name: Publicar imagen y servicio
+        run: |
+          IMAGE="$REGION-docker.pkg.dev/$PROJECT_ID/api/nexa-api:$GITHUB_SHA"
+          gcloud auth configure-docker "$REGION-docker.pkg.dev" --quiet
+          docker build -f backend/Dockerfile -t "$IMAGE" .
+          docker push "$IMAGE"
+          gcloud run services update nexa-api --image "$IMAGE" --region "$REGION" --project "$PROJECT_ID" --quiet
