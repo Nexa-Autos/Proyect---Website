@@ -27,8 +27,19 @@ function read(dir) {
   }));
 }
 
+function withoutComments(html) {
+  // Se repite hasta que no quede nada; un comentario sin cerrar anula el resto, como en el navegador.
+  let clean = html;
+  let previous;
+  do {
+    previous = clean;
+    clean = clean.replace(/<!--[\s\S]*?(?:-->|$)/g, '');
+  } while (clean !== previous);
+  return clean;
+}
+
 function metas(html) {
-  const clean = html.replace(/<!--[\s\S]*?-->/g, '');
+  const clean = withoutComments(html);
   return (clean.match(/<meta\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi) ?? []).map((tag) => {
     const attrs = {};
     for (const m of tag.matchAll(/([a-zA-Z-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)) {
