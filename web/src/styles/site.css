@@ -85,3 +85,19 @@ html{scroll-behavior:smooth}
   .nx .mini-img{width:96px;height:84px}
   .nx .round{top:auto;bottom:0}
 }
+
+/* Catálogo y ficha */
+.nx .state{padding-top:96px;padding-bottom:96px;text-align:center}
+.nx .filter-toggle{width:100%;margin-bottom:16px}
+.nx .filter-panel{flex-direction:column;margin-bottom:24px}
+.nx .filter-panel .filters h2{display:none}
+.nx .toolbar .field{min-width:230px}
+.nx .detail{padding-top:28px;padding-bottom:96px}
+.nx .detail h1{margin:6px 0 10px}
+.nx .detail-price{font-size:36px;font-weight:600;line-height:1}
+.nx .inquiry{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.nx .similar{margin-top:72px}.nx .similar h2{margin-bottom:28px}
+.nx .gallery-main:focus-visible{outline:2px solid #2f7de1;outline-offset:3px}
+.nx .gallery-main img{object-fit:contain;user-select:none;-webkit-user-drag:none}
+.nx .no-photo{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:13px;color:#46567a}
+@media (min-width:901px){.nx .filter-toggle.mob,.nx .filter-panel.mob{display:none}}

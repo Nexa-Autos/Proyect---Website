@@ -1,0 +1,79 @@
+import type { Car } from '@nexa/shared';
+
+export const PAGE_SIZE = 12;
+
+export const ORDERS = [
+  ['recientes', 'Más recientes'],
+  ['precio-asc', 'Precio: menor a mayor'],
+  ['precio-desc', 'Precio: mayor a menor'],
+  ['km', 'Menor kilometraje'],
+] as const;
+
+/** Nombres de los filtros en la URL. */
+export const FILTER_KEYS = [
+  'tipo',
+  'marca',
+  'modelo',
+  'precio_min',
+  'precio_max',
+  'anio_min',
+  'anio_max',
+  'km_max',
+  'transmision',
+  'combustible',
+  'traccion',
+] as const;
+
+export type FilterKey = (typeof FILTER_KEYS)[number];
+
+const numberOf = (params: URLSearchParams, key: FilterKey): number | undefined => {
+  const value = params.get(key);
+  return value && /^\d+$/.test(value) ? Number(value) : undefined;
+};
+
+/** Los filtros se combinan con "Y". */
+export function filterCars(cars: Car[], params: URLSearchParams): Car[] {
+  const text = (key: FilterKey) => params.get(key) ?? '';
+  const exact: [string, (car: Car) => string | undefined][] = [
+    [text('tipo'), (car) => car.bodyType],
+    [text('marca'), (car) => car.brand],
+    [text('marca') && text('modelo'), (car) => car.model],
+    [text('transmision'), (car) => car.transmission],
+    [text('combustible'), (car) => car.fuel],
+    [text('traccion'), (car) => car.drivetrain],
+  ];
+  const range = (car: number, min?: number, max?: number) => {
+    // Si el mínimo supera al máximo, se intercambian.
+    const [low, high] = min !== undefined && max !== undefined && min > max ? [max, min] : [min, max];
+    return (low === undefined || car >= low) && (high === undefined || car <= high);
+  };
+  return cars.filter(
+    (car) =>
+      exact.every(([wanted, read]) => !wanted || read(car) === wanted) &&
+      range(car.priceUsd, numberOf(params, 'precio_min'), numberOf(params, 'precio_max')) &&
+      range(car.year, numberOf(params, 'anio_min'), numberOf(params, 'anio_max')) &&
+      range(car.km, undefined, numberOf(params, 'km_max')),
+  );
+}
+
+/** En empate gana el más reciente. */
+export function sortCars(cars: Car[], order: string): Car[] {
+  const recent = (a: Car, b: Car) => b.publishedAt.localeCompare(a.publishedAt);
+  const by: Record<string, (a: Car, b: Car) => number> = {
+    'precio-asc': (a, b) => a.priceUsd - b.priceUsd,
+    'precio-desc': (a, b) => b.priceUsd - a.priceUsd,
+    km: (a, b) => a.km - b.km,
+  };
+  const main = by[order];
+  return [...cars].sort((a, b) => (main ? main(a, b) : 0) || recent(a, b));
+}
+
+/** Hasta 3 disponibles: primero el mismo tipo y luego el precio más cercano. */
+export function similarCars(cars: Car[], car: Car, limit = 3): Car[] {
+  const distance = (other: Car) => Math.abs(other.priceUsd - car.priceUsd);
+  const sameType = (other: Car) => Number(other.bodyType === car.bodyType);
+  return cars
+    .filter((other) => other.code !== car.code && other.status === 'available')
+    .sort((a, b) => sameType(b) - sameType(a) || distance(a) - distance(b))
+    .slice(0, limit);
+}

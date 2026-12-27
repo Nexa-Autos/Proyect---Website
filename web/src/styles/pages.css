@@ -54,7 +54,7 @@
 .nx .gv h2{margin:0 0 16px;font-size:28px}
 .nx .aside{position:sticky;top:110px;display:flex;flex-direction:column;gap:14px;padding:28px;border-radius:24px;background:#edf1f7}
 .nx .aside h2{margin:0;font-size:22px}
-.nx .aside .field input,.nx .aside .field select{background:#fff}
+.nx .aside .field input:not([type=checkbox]):not([type=radio]),.nx .aside .field select{background:#fff;border-color:#d5dce8}
 .nx .gallery-main{position:relative;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:#d9e2ef;touch-action:pan-y}
 .nx .gallery-main img{display:block;width:100%;height:100%;object-fit:cover}
 .nx .gallery-main .round{top:50%;transform:translateY(-50%)}
