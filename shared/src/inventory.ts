@@ -211,7 +211,8 @@ export function carFromRow(row: InventoryRow, publishedAt: string): Converted {
           : undefined,
   );
   const drivenWheels = traction.startsWith('fwd') ? 'fwd' : traction.startsWith('rwd') ? 'rwd' : undefined;
-  const rows = integer(row.FILAS);
+  // La hoja escribe "2 Filas" o solo el número.
+  const rows = integer(clean(row.FILAS).replace(/ ?filas?$/i, ''));
   const seatRows = read('FILAS', rows !== undefined && rows >= 1 && rows <= 4 ? rows : undefined);
   const size = read('MOTOR', /^\d(\.\d+)?$/.test(clean(row.MOTOR)) ? Number(row.MOTOR) : undefined);
   const engine = size

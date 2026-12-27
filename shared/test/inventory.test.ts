@@ -67,6 +67,8 @@ describe('inventario', () => {
 
   it('lee las filas de asientos solo si son de 1 a 4', () => {
     expect(carFromRow({ ...row, FILAS: '3' }, when).car?.seatRows).toBe(3);
+    expect(carFromRow({ ...row, FILAS: ' 2 Filas ' }, when).car?.seatRows).toBe(2);
+    expect(carFromRow({ ...row, FILAS: '1 fila' }, when).car?.seatRows).toBe(1);
     const wrong = carFromRow({ ...row, FILAS: '7' }, when);
     expect(wrong.car).not.toHaveProperty('seatRows');
     expect(wrong.issues).toEqual(['FILAS no se pudo convertir']);
