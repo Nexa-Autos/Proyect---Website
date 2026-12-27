@@ -1,0 +1,17 @@
+# GitHub solo lee este archivo desde main: empieza a funcionar tras el primer GO LIVE.
+# Las propuestas de actualización van a test, nunca directo a main.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: test
+    schedule:
+      interval: weekly
+    groups:
+      menores:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: test
+    schedule:
+      interval: weekly
