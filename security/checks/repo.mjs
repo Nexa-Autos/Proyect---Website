@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { hasDriveReference } from './catalog.mjs';
+import { documentFinding, hasDriveReference, isDocument } from './catalog.mjs';
 import { option, report } from './lib.mjs';
 
 const SENSITIVE = /(^|\/)(\.env(\.(?!example$|sample$)[\w.-]+)?|[\w.-]*service[-_]?account[\w.-]*\.json|client_secret[\w.-]*\.json|id_rsa|id_ed25519|[\w.-]+\.(pem|p12|pfx|key|tfstate|tfstate\.backup))$/i;
@@ -60,7 +60,10 @@ function main() {
   const findings = checkFiles(tracked);
   for (const path of tracked) {
     const file = join(root, path);
-    if (existsSync(file)) findings.push(...checkDrive(path, readFileSync(file, 'utf8')));
+    if (!existsSync(file)) continue;
+    const data = readFileSync(file);
+    if (isDocument(path, data)) findings.push(documentFinding(path, data));
+    findings.push(...checkDrive(path, data.toString('utf8')));
   }
   const dir = join(root, '.github', 'workflows');
   if (existsSync(dir)) {

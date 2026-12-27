@@ -21,7 +21,9 @@ Corre al subir a `test`, en cada PR a `main`, cada semana y a mano.
 - campos de autos fuera del contrato de `shared/`, o columnas internas del inventario;
 - posibles placas o DNI, y celulares que no estén en `web/src/site.config.ts`;
 - enlaces o identificadores de Drive;
-- fotos con metadatos, o con un nombre distinto de `na1591-01-1400.webp` / `-700.webp`.
+- fotos con metadatos, o con un nombre distinto de `na1591-01-1400.webp` / `-700.webp` / `na1591-sin-fondo.webp`;
+- cualquier PDF u otro documento. Los informes solo salen como copia sin datos personales y cuando Flavio
+  apruebe ese archivo: se añade su huella a `exceptions.json`, y si el archivo cambia deja de valer.
 
 `repo.mjs` rechaza además identificadores de Drive en el código.
 

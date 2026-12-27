@@ -1,5 +1,6 @@
 // Privacidad del catálogo: lo que sale del inventario no puede publicar datos internos.
 // Los hallazgos nunca incluyen el valor encontrado, solo dónde está.
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, extname, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -18,6 +19,8 @@ const DRIVE_HOSTS = new Set(['drive.google.com', 'docs.google.com', 'drive.userc
 const DRIVE_ID = /(?<![\w+/=-])1[A-Za-z0-9_-]{32,43}(?![\w+/=-])/g;
 const PHOTO_URL = /^(?:(?:[a-z]+|na\d+)\/)*na\d+-\d{2}-(?:1400|700)\.webp$/;
 const SAMPLE_URL = /^samples\/[\w-]+\.svg$/;
+const CUTOUT_URL = /^(?:(?:[a-z]+|na\d+)\/)*na\d+-sin-fondo\.webp$/;
+const DOCUMENT = /\.(pdf|docx?|odt|rtf|pages)$/i;
 // Campos con formato propio, que se revisan aparte.
 const NOT_FREE_TEXT = new Set(['code', 'slug', 'url', 'publishedAt', 'youtubeId', 'id']);
 
@@ -77,7 +80,19 @@ export function imageMetadata(data) {
 const IMAGE = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const RAW_PHOTO = new Set(['.heic', '.heif', '.tif', '.tiff']);
 
-/** Revisa los archivos publicados (texto, nombres y fotos). */
+export const isDocument = (path, data) => DOCUMENT.test(path) || data.subarray(0, 5).toString('latin1') === '%PDF-';
+
+/**
+ * Los informes originales traen placa y nombre del cliente. Ningún documento sale
+ * sin que Flavio apruebe ese archivo exacto (excepción en exceptions.json): la huella
+ * incluye el contenido, así que cambiarlo anula la aprobación.
+ */
+export function documentFinding(path, data) {
+  const digest = createHash('sha256').update(data).digest('hex').slice(0, 16);
+  return { severity: 'high', check: 'documento-sin-aprobar', key: `${path} ${digest}` };
+}
+
+/** Revisa los archivos publicados (texto, nombres, documentos y fotos). */
 export function checkPublished(files, { phones = new Set() } = {}) {
   const findings = [];
   const add = (severity, check, key) => findings.push({ severity, check, key });
@@ -85,9 +100,11 @@ export function checkPublished(files, { phones = new Set() } = {}) {
     const extension = extname(file.path).toLowerCase();
     if (file.path.includes('#') || hasDriveReference(file.path)) add('high', 'nombre-de-drive', file.path);
     if (RAW_PHOTO.has(extension)) add('high', 'foto-original', file.path);
+    const data = readFileSync(file.full);
+    if (isDocument(file.path, data)) findings.push(documentFinding(file.path, data));
     if (IMAGE.has(extension)) {
       if (PLATE.test(file.path)) add('high', 'placa-en-nombre', file.path);
-      const meta = imageMetadata(readFileSync(file.full));
+      const meta = imageMetadata(data);
       // El logo y el favicon son PNG: sus metadatos informan; los de una foto bloquean.
       const photo = extension !== '.png';
       if (meta === null) add(photo ? 'high' : 'medium', 'imagen-ilegible', file.path);
@@ -142,6 +159,7 @@ export function checkContent(contentDir, { shared, phones = new Set() } = {}) {
         const ok = PHOTO_URL.test(photo.url) || SAMPLE_URL.test(photo.url);
         if (!ok) add('high', 'nombre-de-foto-fuera-de-regla', at);
       }
+      if (car.cutout && !CUTOUT_URL.test(car.cutout.url)) add('high', 'nombre-de-foto-fuera-de-regla', at);
     });
   }
   return findings;

@@ -91,6 +91,14 @@ test('bloquea lo publicado con datos internos', () => {
   assert.deepEqual(checkPublished(asFiles({ 'autos/na1591-01-700.webp': webp('VP8 ') })), []);
 });
 
+test('ningún documento sale sin aprobar ese archivo exacto', () => {
+  const [one] = checkPublished(asFiles({ 'reports/na1591.pdf': Buffer.from('%PDF-1.7 uno') }));
+  const [two] = checkPublished(asFiles({ 'reports/na1591.pdf': Buffer.from('%PDF-1.7 dos') }));
+  assert.equal(one.check, 'documento-sin-aprobar');
+  assert.notEqual(one.key, two.key);
+  assert.deepEqual(names(checkPublished(asFiles({ 'a/disfrazado.bin': Buffer.from('%PDF-1.4') }))), ['documento-sin-aprobar']);
+});
+
 test('revisa el catálogo de origen', () => {
   const car = {
     code: 'NA1591',
@@ -113,6 +121,7 @@ test('revisa el catálogo de origen', () => {
     slug: 'otro',
     description: `Placa ${PLATE}`,
     photos: [{ url: 'inventario/abc.jpg', alt: '' }],
+    cutout: { url: 'inventario/otro.png', alt: '' },
   };
   assert.deepEqual(names(checkContent(folder({ 'cars.json': JSON.stringify([bad]) }), { shared })), [
     'campo-interno',
