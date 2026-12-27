@@ -1,4 +1,41 @@
 {
+  "NA1591": [
+    { "file": "{placa}-3.jpg", "alt": "Suzuki Grand Nomade marrón visto de frente en tres cuartos" },
+    { "file": "{placa}-5.jpg", "alt": "Frente y lado derecho del Suzuki Grand Nomade" },
+    { "file": "{placa}-8.jpg", "alt": "Parte trasera y lado derecho del Suzuki Grand Nomade, con la llanta de repuesto" },
+    { "file": "{placa}-9.jpg", "alt": "Parte trasera y lado izquierdo del Suzuki Grand Nomade" },
+    { "file": "{placa}-21.jpg", "alt": "Volante del Suzuki Grand Nomade" },
+    { "file": "{placa}-12.jpg", "alt": "Asientos delanteros" },
+    { "file": "{placa}-16.jpg", "alt": "Asientos posteriores" },
+    { "file": "{placa}-14.jpg", "alt": "Aro de aleación y neumático" }
+  ],
+  "NA1612": [
+    { "file": "{placa}-9.jpg", "alt": "BMW X5 gris visto de frente en tres cuartos, con barras de techo", "cover": [[0.389, 0.44, 0.033, 0.011], [0.493, 0.403, 0.037, 0.017]] },
+    { "file": "{placa}-2.jpg", "alt": "Frente y lado izquierdo del BMW X5", "cover": [[0.467, 0.419, 0.033, 0.018]] },
+    { "file": "{placa}-11.jpg", "alt": "Parte trasera y lado derecho del BMW X5" },
+    { "file": "{placa}-19.jpg", "alt": "Parte trasera y lado izquierdo del BMW X5" },
+    { "file": "{placa}-27.jpg", "alt": "Asientos delanteros de cuero negro" },
+    { "file": "{placa}-30.jpg", "alt": "Asientos posteriores de cuero negro" },
+    { "file": "{placa}-5.jpg", "alt": "Aro de aleación y neumático" }
+  ],
+  "NA1625": [
+    { "file": "{placa}-2.jpg", "alt": "Suzuki Jimny verde oscuro visto de frente en tres cuartos", "cover": [[0.474, 0.329, 0.037, 0.015]] },
+    { "file": "{placa}-3.jpg", "alt": "Frente y lado izquierdo del Suzuki Jimny", "cover": [[0.459, 0.351, 0.034, 0.015]] },
+    { "file": "{placa}-12.jpg", "alt": "Parte trasera y lado derecho del Suzuki Jimny, con la llanta de repuesto" },
+    { "file": "{placa}-27.jpg", "alt": "Volante del Suzuki Jimny" },
+    { "file": "{placa}-13.jpg", "alt": "Asientos delanteros" },
+    { "file": "{placa}-16.jpg", "alt": "Asientos posteriores" },
+    { "file": "{placa}-6.jpg", "alt": "Aro negro y neumático todo terreno" }
+  ],
+  "NA1627": [
+    { "file": "{placa}-2.jpg", "alt": "Toyota Sequoia plateada vista de frente en tres cuartos" },
+    { "file": "{placa}-3.jpg", "alt": "Frente y lado izquierdo de la Toyota Sequoia" },
+    { "file": "{placa}-14.jpg", "alt": "Parte trasera y lado derecho de la Toyota Sequoia" },
+    { "file": "{placa}-31.jpg", "alt": "Volante y tablero de la Toyota Sequoia" },
+    { "file": "{placa}-15.jpg", "alt": "Asientos delanteros de cuero en dos tonos" },
+    { "file": "{placa}-21.jpg", "alt": "Segunda fila de asientos" },
+    { "file": "{placa}-15 (1).jpg", "alt": "Tercera fila de asientos" }
+  ],
   "NA1629": [
     { "file": "{placa}-2.jpg", "alt": "Toyota Hilux blanca vista de frente en tres cuartos", "cover": [] },
     { "file": "{placa}-9.jpg", "alt": "Toyota Hilux vista desde atrás en tres cuartos", "cover": [] },
@@ -16,15 +53,51 @@
     { "file": "{placa}-11.jpg", "alt": "Asientos posteriores de cuero negro" },
     { "file": "{placa}-33.jpg", "alt": "Aro negro y neumático" }
   ],
+  "NA1634": [
+    { "file": "{placa}-32.jpg", "alt": "Mercedes-Benz GLA 180 gris visto de frente en tres cuartos" },
+    { "file": "{placa}-22.jpg", "alt": "Parte trasera y lado derecho del Mercedes-Benz GLA 180" },
+    { "file": "{placa}-03.jpg", "alt": "Volante y tablero del Mercedes-Benz GLA 180" }
+  ],
+  "NA1635": [
+    { "file": "{placa}-73.jpg", "alt": "Hyundai i10 azul visto de frente en tres cuartos", "cover": [[0.499, 0.362, 0.038, 0.009]] },
+    { "file": "{placa}-58.jpg", "alt": "Parte trasera y lado izquierdo del Hyundai i10" },
+    { "file": "{placa}-40.jpg", "alt": "Volante del Hyundai i10" },
+    { "file": "4.jpg", "alt": "Tablero, pantalla, mandos de las puertas y palanca de cambios del Hyundai i10" }
+  ],
+  "NA1639": [
+    { "file": "{placa}-23.jpg", "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos", "cover": [[0.51, 0.367, 0.034, 0.014]] },
+    { "file": "{placa}-24.jpg", "alt": "Volkswagen Tiguan negra vista de frente", "cover": [[0.492, 0.249, 0.034, 0.017]] },
+    { "file": "{placa}-17.jpg", "alt": "Parte trasera y lado derecho de la Volkswagen Tiguan" },
+    { "file": "{placa}-13.jpg", "alt": "Parte trasera y lado izquierdo de la Volkswagen Tiguan" },
+    { "file": "{placa}-22.jpg", "alt": "Detalle del faro y el frente de la Volkswagen Tiguan" },
+    { "file": "{placa}-06.jpg", "alt": "Palanca de cambios automática y consola central" },
+    { "file": "{placa}-05.jpg", "alt": "Mandos de climatización", "cover": [[0.02, 0.0, 0.86, 0.025]] },
+    { "file": "{placa}-21.jpg", "alt": "Detalle de la parrilla y el emblema" }
+  ],
+  "NA1640": [
+    { "file": "traver-51.jpg", "alt": "Volkswagen Jetta GLI blanco visto de frente en tres cuartos" },
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior del Volkswagen Jetta", "cover": [[0.303, 0.152, 0.036, 0.013]] },
+    { "file": "traver-33.jpg", "alt": "Detalle del volante con el emblema GLI" }
+  ],
+  "NA1641": [
+    { "file": "{placa}-34.jpg", "alt": "Porsche Cayenne plateada vista de frente en tres cuartos" },
+    { "file": "{placa}-23.jpg", "alt": "Parte trasera y lado derecho de la Porsche Cayenne" },
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Porsche Cayenne", "cover": [[0.304, 0.153, 0.033, 0.012]] },
+    { "file": "4.jpg", "alt": "Volante, tablero, consola central y mandos de la Porsche Cayenne" }
+  ],
   "NA1642": [
     { "file": "trave2023-23.jpg", "alt": "Chevrolet Traverse rojo visto de frente en tres cuartos", "cover": [[0.0, 0.536, 0.036, 0.028]] },
     { "file": "trave2023-24.jpg", "alt": "Lado derecho completo del Chevrolet Traverse rojo" },
     { "file": "trave2023-29.jpg", "alt": "Detalle del frente, faro y parrilla del Chevrolet Traverse" },
     { "file": "trave2023-02.jpg", "alt": "Timón con mandos y botón de encendido" },
     { "file": "trave2023-22.jpg", "alt": "Tablero de instrumentos con el kilometraje" },
-    { "file": "trave2023-05.jpg", "alt": "Pantalla central y controles de climatización" },
     { "file": "trave2023-12.jpg", "alt": "Tercera fila de asientos" },
-    { "file": "trave2023-11.jpg", "alt": "Climatizador y conexiones para la segunda fila" }
+    { "file": "trave2023-11.jpg", "alt": "Climatizador y conexiones para la segunda fila", "cover": [[0.25, 0.0, 0.45, 0.105]] }
+  ],
+  "NA1644": [
+    { "file": "H1-32.jpg", "alt": "Hyundai H1 verde mate vista de frente en tres cuartos" },
+    { "file": "Post Instagram Hrzt (22).jpg", "alt": "Vistas de frente y posterior de la Hyundai H1, con parrilla de techo y escalera", "cover": [[0.302, 0.139, 0.034, 0.013]] },
+    { "file": "Post Instagram Hrzt (23).jpg", "alt": "Volante, tablero y palanca de cambios de la Hyundai H1" }
   ],
   "NA1645": [
     { "file": "traver-23.jpg", "alt": "Chevrolet Traverse gris oscuro visto de frente en tres cuartos, en la calle" },
@@ -35,6 +108,33 @@
     { "file": "traver-15.jpg", "alt": "Asientos delanteros de cuero negro y palanca de cambios" },
     { "file": "traver-12.jpg", "alt": "Segunda fila con dos asientos individuales y apoyabrazos" },
     { "file": "traver-11.jpg", "alt": "Tercera fila de asientos" }
+  ],
+  "NA1646": [
+    { "file": "X6-04.jpg", "alt": "BMW X6 gris visto de frente en tres cuartos" },
+    { "file": "X6-27.jpg", "alt": "Parte trasera y lado izquierdo del BMW X6", "cover": [[0.011, 0.491, 0.024, 0.015]] },
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior del BMW X6", "cover": [[0.304, 0.148, 0.034, 0.013]] },
+    { "file": "4.jpg", "alt": "Volante, tablero, consola central y mandos del BMW X6", "cover": [[0.665, 0.104, 0.25, 0.073]] }
+  ],
+  "NA1647": [
+    { "file": "JGL-21.jpg", "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos", "cover": [[0.498, 0.368, 0.027, 0.012]] },
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Jeep Grand Cherokee", "cover": [[0.48, 0.094, 0.03, 0.012]] },
+    { "file": "2.jpg", "alt": "Volante, asiento del conductor y mandos de la Jeep Grand Cherokee" }
+  ],
+  "NA1648": [
+    { "file": "XV-25.jpg", "alt": "Subaru XV gris oscuro visto de frente en tres cuartos", "cover": [[0.442, 0.361, 0.035, 0.012]] },
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior del Subaru XV", "cover": [[0.486, 0.107, 0.032, 0.013]] },
+    { "file": "2.jpg", "alt": "Volante, consola central y mandos del Subaru XV" }
+  ],
+  "NA1649": [
+    { "file": "tiguan-24.jpg", "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos" },
+    { "file": "tiguan-18.jpg", "alt": "Parte trasera y lado izquierdo de la Volkswagen Tiguan" },
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Volkswagen Tiguan", "cover": [[0.473, 0.074, 0.034, 0.012]] },
+    { "file": "2.jpg", "alt": "Volante, mandos y palanca de cambios de la Volkswagen Tiguan" }
+  ],
+  "NA1650": [
+    { "file": "impreza-24.jpg", "alt": "Subaru Impreza negro visto de frente en tres cuartos" },
+    { "file": "impreza-19.jpg", "alt": "Parte trasera y lado izquierdo del Subaru Impreza" },
+    { "file": "2.jpg", "alt": "Volante, palanca de cambios y mandos del Subaru Impreza" }
   ],
   "NA1651": [
     { "file": "Q3-15.jpg", "alt": "Audi Q3 gris visto de frente en tres cuartos, con barras de techo", "cover": [[0.749, 0.438, 0.038, 0.018]] },

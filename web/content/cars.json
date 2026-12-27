@@ -127,7 +127,26 @@
       "Apple CarPlay",
       "Android Auto"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1650/na1650-01-1400.webp",
+        "alt": "Subaru Impreza negro visto de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1650/na1650-02-1400.webp",
+        "alt": "Parte trasera y lado izquierdo del Subaru Impreza",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1650/na1650-03-1400.webp",
+        "alt": "Volante, palanca de cambios y mandos del Subaru Impreza",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -168,7 +187,32 @@
       "Auto Hold",
       "3 filas de asientos"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1649/na1649-01-1400.webp",
+        "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1649/na1649-02-1400.webp",
+        "alt": "Parte trasera y lado izquierdo de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1649/na1649-03-1400.webp",
+        "alt": "Vistas de frente y posterior de la Volkswagen Tiguan",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "url": "autos/na1649/na1649-04-1400.webp",
+        "alt": "Volante, mandos y palanca de cambios de la Volkswagen Tiguan",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -203,7 +247,26 @@
       "Sensores de parqueo posterior",
       "X-Mode"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1648/na1648-01-1400.webp",
+        "alt": "Subaru XV gris oscuro visto de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1648/na1648-02-1400.webp",
+        "alt": "Vistas de frente y posterior del Subaru XV",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "url": "autos/na1648/na1648-03-1400.webp",
+        "alt": "Volante, consola central y mandos del Subaru XV",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -245,7 +308,26 @@
       "Start/Stop",
       "Lunas automáticas"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1647/na1647-01-1400.webp",
+        "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1647/na1647-02-1400.webp",
+        "alt": "Vistas de frente y posterior de la Jeep Grand Cherokee",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "url": "autos/na1647/na1647-03-1400.webp",
+        "alt": "Volante, asiento del conductor y mandos de la Jeep Grand Cherokee",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -289,7 +371,32 @@
       "Alerón fibra",
       "Mica espejos en fibra"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1646/na1646-01-1400.webp",
+        "alt": "BMW X6 gris visto de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1646/na1646-02-1400.webp",
+        "alt": "Parte trasera y lado izquierdo del BMW X6",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1646/na1646-03-1400.webp",
+        "alt": "Vistas de frente y posterior del BMW X6",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "url": "autos/na1646/na1646-04-1400.webp",
+        "alt": "Volante, tablero, consola central y mandos del BMW X6",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -430,7 +537,26 @@
       "Tanque agua 90L",
       "Rack de techo"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1644/na1644-01-1400.webp",
+        "alt": "Hyundai H1 verde mate vista de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1644/na1644-02-1400.webp",
+        "alt": "Vistas de frente y posterior de la Hyundai H1, con parrilla de techo y escalera",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "url": "autos/na1644/na1644-03-1400.webp",
+        "alt": "Volante, tablero y palanca de cambios de la Hyundai H1",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -514,18 +640,12 @@
       },
       {
         "url": "autos/na1642/na1642-06-1400.webp",
-        "alt": "Pantalla central y controles de climatización",
-        "width": 1400,
-        "height": 1750
-      },
-      {
-        "url": "autos/na1642/na1642-07-1400.webp",
         "alt": "Tercera fila de asientos",
         "width": 1400,
         "height": 1750
       },
       {
-        "url": "autos/na1642/na1642-08-1400.webp",
+        "url": "autos/na1642/na1642-07-1400.webp",
         "alt": "Climatizador y conexiones para la segunda fila",
         "width": 1400,
         "height": 1750
@@ -571,7 +691,32 @@
       "Sensores de parqueo posterior",
       "Start/Stop"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1641/na1641-01-1400.webp",
+        "alt": "Porsche Cayenne plateada vista de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1641/na1641-02-1400.webp",
+        "alt": "Parte trasera y lado derecho de la Porsche Cayenne",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1641/na1641-03-1400.webp",
+        "alt": "Vistas de frente y posterior de la Porsche Cayenne",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "url": "autos/na1641/na1641-04-1400.webp",
+        "alt": "Volante, tablero, consola central y mandos de la Porsche Cayenne",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -608,7 +753,26 @@
       "Lunas automáticas",
       "Blowoff"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1640/na1640-01-1400.webp",
+        "alt": "Volkswagen Jetta GLI blanco visto de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1640/na1640-02-1400.webp",
+        "alt": "Vistas de frente y posterior del Volkswagen Jetta",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "url": "autos/na1640/na1640-03-1400.webp",
+        "alt": "Detalle del volante con el emblema GLI",
+        "width": 1400,
+        "height": 1750
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -647,7 +811,56 @@
       "Asistencia frenado emergencia",
       "Auto Hold"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1639/na1639-01-1400.webp",
+        "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1639/na1639-02-1400.webp",
+        "alt": "Volkswagen Tiguan negra vista de frente",
+        "width": 1400,
+        "height": 1120
+      },
+      {
+        "url": "autos/na1639/na1639-03-1400.webp",
+        "alt": "Parte trasera y lado derecho de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1639/na1639-04-1400.webp",
+        "alt": "Parte trasera y lado izquierdo de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1639/na1639-05-1400.webp",
+        "alt": "Detalle del faro y el frente de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1639/na1639-06-1400.webp",
+        "alt": "Palanca de cambios automática y consola central",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1639/na1639-07-1400.webp",
+        "alt": "Mandos de climatización",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1639/na1639-08-1400.webp",
+        "alt": "Detalle de la parrilla y el emblema",
+        "width": 1400,
+        "height": 1750
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -682,7 +895,32 @@
       "Cámara retroceso",
       "GLP de fábrica"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1635/na1635-01-1400.webp",
+        "alt": "Hyundai i10 azul visto de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1635/na1635-02-1400.webp",
+        "alt": "Parte trasera y lado izquierdo del Hyundai i10",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1635/na1635-03-1400.webp",
+        "alt": "Volante del Hyundai i10",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1635/na1635-04-1400.webp",
+        "alt": "Tablero, pantalla, mandos de las puertas y palanca de cambios del Hyundai i10",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -724,7 +962,26 @@
       "Modos Eco/Comfort/Sport",
       "Start/Stop"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1634/na1634-01-1400.webp",
+        "alt": "Mercedes-Benz GLA 180 gris visto de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1634/na1634-02-1400.webp",
+        "alt": "Parte trasera y lado derecho del Mercedes-Benz GLA 180",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1634/na1634-03-1400.webp",
+        "alt": "Volante y tablero del Mercedes-Benz GLA 180",
+        "width": 1400,
+        "height": 1750
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -924,7 +1181,50 @@
       "Llantas Cooper Discoverer ST LT265/70R17",
       "Aros Braid 17"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1627/na1627-01-1400.webp",
+        "alt": "Toyota Sequoia plateada vista de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1627/na1627-02-1400.webp",
+        "alt": "Frente y lado izquierdo de la Toyota Sequoia",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1627/na1627-03-1400.webp",
+        "alt": "Parte trasera y lado derecho de la Toyota Sequoia",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1627/na1627-04-1400.webp",
+        "alt": "Volante y tablero de la Toyota Sequoia",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1627/na1627-05-1400.webp",
+        "alt": "Asientos delanteros de cuero en dos tonos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1627/na1627-06-1400.webp",
+        "alt": "Segunda fila de asientos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1627/na1627-07-1400.webp",
+        "alt": "Tercera fila de asientos",
+        "width": 1400,
+        "height": 1120
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -960,7 +1260,50 @@
       "Selectora 2H, 4H, 4L",
       "Llantas BFGoodrich LT235/75R15"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1625/na1625-01-1400.webp",
+        "alt": "Suzuki Jimny verde oscuro visto de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1625/na1625-02-1400.webp",
+        "alt": "Frente y lado izquierdo del Suzuki Jimny",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1625/na1625-03-1400.webp",
+        "alt": "Parte trasera y lado derecho del Suzuki Jimny, con la llanta de repuesto",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1625/na1625-04-1400.webp",
+        "alt": "Volante del Suzuki Jimny",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1625/na1625-05-1400.webp",
+        "alt": "Asientos delanteros",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1625/na1625-06-1400.webp",
+        "alt": "Asientos posteriores",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1625/na1625-07-1400.webp",
+        "alt": "Aro negro y neumático todo terreno",
+        "width": 1400,
+        "height": 1750
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -1002,7 +1345,50 @@
       "Sensores de parqueo posterior",
       "Sensores de parqueo delanteros"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1612/na1612-01-1400.webp",
+        "alt": "BMW X5 gris visto de frente en tres cuartos, con barras de techo",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1612/na1612-02-1400.webp",
+        "alt": "Frente y lado izquierdo del BMW X5",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1612/na1612-03-1400.webp",
+        "alt": "Parte trasera y lado derecho del BMW X5",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1612/na1612-04-1400.webp",
+        "alt": "Parte trasera y lado izquierdo del BMW X5",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1612/na1612-05-1400.webp",
+        "alt": "Asientos delanteros de cuero negro",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1612/na1612-06-1400.webp",
+        "alt": "Asientos posteriores de cuero negro",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1612/na1612-07-1400.webp",
+        "alt": "Aro de aleación y neumático",
+        "width": 1400,
+        "height": 1750
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -1039,7 +1425,56 @@
       "Sensores de parqueo posterior",
       "Lunas automáticas"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1591/na1591-01-1400.webp",
+        "alt": "Suzuki Grand Nomade marrón visto de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1591/na1591-02-1400.webp",
+        "alt": "Frente y lado derecho del Suzuki Grand Nomade",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1591/na1591-03-1400.webp",
+        "alt": "Parte trasera y lado derecho del Suzuki Grand Nomade, con la llanta de repuesto",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1591/na1591-04-1400.webp",
+        "alt": "Parte trasera y lado izquierdo del Suzuki Grand Nomade",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1591/na1591-05-1400.webp",
+        "alt": "Volante del Suzuki Grand Nomade",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1591/na1591-06-1400.webp",
+        "alt": "Asientos delanteros",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1591/na1591-07-1400.webp",
+        "alt": "Asientos posteriores",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1591/na1591-08-1400.webp",
+        "alt": "Aro de aleación y neumático",
+        "width": 1400,
+        "height": 1750
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   }
