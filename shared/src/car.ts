@@ -37,6 +37,12 @@ export const photoSchema = z.strictObject({
   height: z.int().positive(),
 });
 
+/** Informe de revisión de un auto: solo copias sin datos personales. */
+export const reportSchema = z.strictObject({
+  url: z.string().regex(/^(https:\/\/\S+|reports\/[\w/-]+\.pdf)$/),
+  date: z.iso.date().optional(),
+});
+
 export const carSchema = z.strictObject({
   code: carCodeSchema,
   slug: z.string().min(1),
@@ -57,6 +63,8 @@ export const carSchema = z.strictObject({
   /** Detalle de un 4x2: tracción delantera o posterior. */
   drivenWheels: z.enum(DRIVEN_WHEELS).optional(),
   fuel: z.enum(FUELS),
+  /** Filas de asientos. */
+  seatRows: z.int().min(1).max(4).optional(),
   engine: z.string().optional(),
   powerHp: z.int().positive().optional(),
   colorExterior: z.string().optional(),
@@ -67,6 +75,11 @@ export const carSchema = z.strictObject({
   history: z.array(z.string()).default([]),
   equipment: z.array(z.string()).default([]),
   photos: z.array(photoSchema).default([]),
+  /** El auto sin fondo, para la escena del Inicio. */
+  cutout: photoSchema.optional(),
+  reports: z
+    .strictObject({ inspection: reportSchema.optional(), plateAnalysis: reportSchema.optional() })
+    .optional(),
   publishedAt: z.iso.datetime(),
   sample: z.boolean().default(false),
 });
@@ -78,6 +91,7 @@ export type Drivetrain = (typeof DRIVETRAINS)[number];
 export type Fuel = (typeof FUELS)[number];
 export type CarStatus = (typeof CAR_STATUSES)[number];
 export type Photo = z.infer<typeof photoSchema>;
+export type Report = z.infer<typeof reportSchema>;
 
 const slugPart = (value: string): string =>
   value

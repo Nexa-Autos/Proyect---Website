@@ -211,6 +211,8 @@ export function carFromRow(row: InventoryRow, publishedAt: string): Converted {
           : undefined,
   );
   const drivenWheels = traction.startsWith('fwd') ? 'fwd' : traction.startsWith('rwd') ? 'rwd' : undefined;
+  const rows = integer(row.FILAS);
+  const seatRows = read('FILAS', rows !== undefined && rows >= 1 && rows <= 4 ? rows : undefined);
   const size = read('MOTOR', /^\d(\.\d+)?$/.test(clean(row.MOTOR)) ? Number(row.MOTOR) : undefined);
   const engine = size
     ? [`${size.toFixed(1)} L`, clean(row['# CILINDROS']), INDUCTION[key(row.INDUCCION)]]
@@ -238,6 +240,7 @@ export function carFromRow(row: InventoryRow, publishedAt: string): Converted {
     drivetrain,
     drivenWheels,
     fuel,
+    seatRows,
     engine,
     powerHp: read('HP', integer(row.HP)),
     colorExterior: color(row['COLOR EXTERIOR']),

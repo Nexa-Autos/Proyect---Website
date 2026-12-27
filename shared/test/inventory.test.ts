@@ -65,6 +65,13 @@ describe('inventario', () => {
     expect(partial.issues).toEqual(['HP no se pudo convertir']);
   });
 
+  it('lee las filas de asientos solo si son de 1 a 4', () => {
+    expect(carFromRow({ ...row, FILAS: '3' }, when).car?.seatRows).toBe(3);
+    const wrong = carFromRow({ ...row, FILAS: '7' }, when);
+    expect(wrong.car).not.toHaveProperty('seatRows');
+    expect(wrong.issues).toEqual(['FILAS no se pudo convertir']);
+  });
+
   it('ignora columnas que no están en la lista', () => {
     const extra = { ...row, 'NOMBRE CLIENTE': 'Persona Inventada' } as InventoryRow;
     expect(JSON.stringify(carFromRow(extra, when))).not.toContain('Inventada');
