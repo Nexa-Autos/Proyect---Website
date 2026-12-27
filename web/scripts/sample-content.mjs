@@ -14,13 +14,10 @@ const SHAPES = {
   pickup: 'M90 300h60m140 0h220m140 0h60c14 0 22-8 22-22v-92H548l-12-10-60-58c-10-10-24-14-42-14H300c-20 0-32 8-40 24l-30 62-112 18c-28 6-42 20-42 44v26c0 14 8 22 22 22',
   hatchback: 'M100 300h55m140 0h210m140 0h50c18 0 28-12 28-30v-60l-40-78c-8-16-22-22-40-22H300c-24 0-44 8-62 24l-62 58-60 16c-22 6-32 18-32 38v26c0 18 8 28 26 28',
 };
-const car = (shape, tone, label) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="${label}"><rect width="800" height="600" fill="${tone.bg}"/><g transform="translate(0 60)" fill="none" stroke="${tone.line}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="${SHAPES[shape]}"/><circle cx="220" cy="300" r="62"/><circle cx="580" cy="300" r="62"/><circle cx="220" cy="300" r="26"/><circle cx="580" cy="300" r="26"/><path d="M40 366h720" opacity=".35"/></g></svg>\n`;
+const car = (shape, tone, label) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="${label}"><g transform="translate(0 60)" fill="none" stroke="${tone.line}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="${SHAPES[shape]}"/><circle cx="220" cy="300" r="62"/><circle cx="580" cy="300" r="62"/><circle cx="220" cy="300" r="26"/><circle cx="580" cy="300" r="26"/><path d="M40 366h720" opacity=".35"/></g></svg>\n`;
 
-const TONES = [
-  { bg: '#e3eaf4', line: '#0a3a7a' },
-  { bg: '#d9e2ef', line: '#072a5a' },
-  { bg: '#edf1f7', line: '#3b5c8f' },
-];
+// Sin fondo: se ven sobre claro (catálogo) y sobre azul (portada).
+const TONES = [{ line: '#4a7fc8' }, { line: '#5b93de' }, { line: '#3f6fb4' }];
 for (const shape of Object.keys(SHAPES))
   TONES.forEach((tone, i) => write(`public/samples/${shape}-${i + 1}.svg`, car(shape, tone, 'Imagen de ejemplo')));
 write('public/samples/cover.svg', car('suv', TONES[0], 'Imagen de ejemplo'));

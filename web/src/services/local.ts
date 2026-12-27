@@ -25,7 +25,7 @@ const videos = () => publishable(videoSchema.array().parse(videosJson)).sort(new
 
 /** En TEST valida y simula; en LIVE nunca se simula un envío. */
 const simulate = async (validate: () => unknown): Promise<void> => {
-  if (!IS_TEST) throw new Error('No hay envío disponible.');
+  if (import.meta.env.VITE_ENV === 'live') throw new Error('No hay envío disponible.');
   validate();
   await new Promise((resolve) => setTimeout(resolve, 500));
 };

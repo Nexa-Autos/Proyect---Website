@@ -29,3 +29,59 @@ html{scroll-behavior:smooth}
 .nx .bottom-bar{position:sticky;bottom:0;z-index:15;gap:10px;padding:12px 20px;background:#fff;border-top:1px solid #e1e5ec}
 .nx .bottom-bar .btn{flex:1}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Inicio */
+.nx .showroom{padding-top:28px}
+.nx .headrow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:end;padding-top:36px}
+.nx .finder{display:flex;flex-direction:column;gap:16px}
+.nx .budget{display:flex;flex-direction:column;gap:6px;font-size:14px;color:#cfdcf2}
+.nx .budget>span{display:flex;justify-content:space-between;gap:12px}
+.nx .budget strong{color:#fff}
+.nx .odc{transition:none}
+.nx .stage-photo{width:100%;height:100%;object-fit:contain;padding:0 72px;box-sizing:border-box}
+.nx .shot{display:flex;align-items:center;justify-content:center}
+.nx .spec strong.big{font-size:32px}
+.nx .stage-empty{min-height:455px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
+.nx .on-dark{color:#cfdcf2}
+.nx .muted{color:#566079}.nx .small{font-size:14px}
+.nx .sell-controls{display:flex;flex-direction:column;gap:26px}
+.nx .km .unit{font-size:22px;font-weight:500;color:#9db4d8;padding-bottom:.35em}
+.nx .rec p{margin:0;line-height:1.7;color:#38435c}
+.nx .textlink{min-height:44px;border:0;background:none;color:#0a3a7a;font:600 14px 'Archivo Variable',system-ui,sans-serif;text-decoration:underline;cursor:pointer}
+.nx .section{display:flex;flex-direction:column;gap:40px}
+.nx .section-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px}
+.nx .section-head .lead{margin-top:12px}
+.nx .rows{display:flex;flex-direction:column;gap:4px}
+.nx .peek-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;animation:swap .45s ease both}
+.nx .peek-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;color:#0d1424;font-size:15px}
+.nx .track li h3{margin:0 0 6px;font-size:20px}
+.nx .track li p{margin:0;line-height:1.6;color:#cfdcf2}
+.nx .track li,.nx .track li::after{animation:none}
+.nx .form-title{margin:0;font-size:28px;font-weight:600}
+.nx .form p{margin:0;line-height:1.6}
+.nx .form .field input{height:52px}
+.nx .form-link{font-size:14px;font-weight:600;text-align:center}
+.nx .form-done{min-height:320px;justify-content:center;align-items:flex-start;color:#0a3a7a;animation:swap .45s ease both}
+.nx .form-done p{color:#38435c}
+.nx .story h3{margin:24px 0 10px;font-size:34px;font-weight:600;line-height:1.12;max-width:560px}
+.nx .story p{margin:0;line-height:1.7;color:#566079;max-width:520px}
+.nx .story-img{aspect-ratio:16/10;background:#d6deea}
+.nx .story-img img{display:block;width:100%;height:100%;object-fit:cover}
+.nx .minis{display:flex;flex-direction:column;gap:8px}
+.nx .mini-img{flex:none;width:120px;height:104px;border-radius:14px;object-fit:cover;background:#d6deea}
+.nx .mini h3{margin:0;font-size:19px;line-height:1.3}
+.nx .playlist{display:flex;flex-direction:column;gap:6px}
+.nx .soon{margin:0;padding:72px 0;text-align:center;font-size:34px;font-weight:600}
+.nx .visit-copy{display:flex;flex-direction:column;gap:20px}
+.nx .visit-copy .lead{color:#566079}
+.nx .visit-picker{display:flex;flex-direction:column;gap:22px}
+.nx .slots{display:flex;flex-wrap:wrap;gap:10px}.nx .slots .day{flex:1}
+.nx .big-btn{min-height:60px;font-size:16px}
+@media (max-width:900px){
+  .nx .headrow{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:24px}
+  .nx .stage-photo{padding:0 8px}
+  .nx .stage-empty{min-height:260px}
+  .nx .story h3{font-size:24px}
+  .nx .mini-img{width:96px;height:84px}
+  .nx .round{top:auto;bottom:0}
+}

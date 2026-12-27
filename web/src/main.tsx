@@ -4,6 +4,7 @@ import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router';
 import { App } from './App.tsx';
 import './styles/design.css';
+import './styles/pages.css';
 import './styles/site.css';
 
 // En Pages, una ruta de TEST desconocida cae en el 404 de la raíz, que redirige con ?ruta=.
