@@ -1,0 +1,46 @@
+import {
+  appointmentSchema,
+  articleSchema,
+  carSchema,
+  codeFromSlug,
+  inquirySchema,
+  sellRequestSchema,
+  videoSchema,
+} from '@nexa/shared';
+import articlesJson from '../../content/articles.json';
+import carsJson from '../../content/cars.json';
+import videosJson from '../../content/videos.json';
+import { IS_TEST } from '../env.ts';
+import type { DataService } from './types.ts';
+
+const publishable = <T extends { sample: boolean }>(items: T[]): T[] =>
+  IS_TEST ? items : items.filter((item) => !item.sample);
+
+const newestFirst = <T extends { publishedAt: string }>(a: T, b: T): number =>
+  b.publishedAt.localeCompare(a.publishedAt);
+
+const cars = () => publishable(carSchema.array().parse(carsJson)).sort(newestFirst);
+const articles = () => publishable(articleSchema.array().parse(articlesJson)).sort(newestFirst);
+const videos = () => publishable(videoSchema.array().parse(videosJson)).sort(newestFirst);
+
+/** En TEST valida y simula; en LIVE nunca se simula un envío. */
+const simulate = async (validate: () => unknown): Promise<void> => {
+  if (!IS_TEST) throw new Error('No hay envío disponible.');
+  validate();
+  await new Promise((resolve) => setTimeout(resolve, 500));
+};
+
+export const localService: DataService = {
+  getCars: async () => cars().filter((car) => car.status !== 'sold'),
+  getCar: async (slug) => {
+    const code = codeFromSlug(slug);
+    return cars().find((car) => car.code === code) ?? null;
+  },
+  getArticles: async () => articles(),
+  getArticle: async (slug) => articles().find((article) => article.slug === slug) ?? null,
+  getVideos: async () => videos(),
+  createSellRequest: (request) => simulate(() => sellRequestSchema.parse(request)),
+  createAppointment: (appointment) => simulate(() => appointmentSchema.parse(appointment)),
+  createInquiry: (inquiry) => simulate(() => inquirySchema.parse(inquiry)),
+  uploadPhoto: async (file) => `local-${file.name}`,
+};

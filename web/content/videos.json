@@ -1,0 +1,50 @@
+[
+  {
+    "id": "video-1",
+    "youtubeId": "M7lc1UVf-VE",
+    "title": "Recorrido completo: el auto destacado del mes",
+    "category": "tours",
+    "publishedAt": "2026-12-18T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "id": "video-2",
+    "youtubeId": "M7lc1UVf-VE",
+    "title": "Cómo tasamos un auto",
+    "category": "tips",
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "id": "video-3",
+    "youtubeId": "M7lc1UVf-VE",
+    "title": "Primeras impresiones al volante",
+    "category": "reviews",
+    "publishedAt": "2026-12-16T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "id": "video-4",
+    "youtubeId": "M7lc1UVf-VE",
+    "title": "Consejos para vender mejor",
+    "category": "tips",
+    "publishedAt": "2026-12-15T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "id": "video-5",
+    "youtubeId": "M7lc1UVf-VE",
+    "title": "Sedán ejecutivo, por dentro y por fuera",
+    "category": "tours",
+    "publishedAt": "2026-12-14T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "id": "video-6",
+    "youtubeId": "M7lc1UVf-VE",
+    "title": "SUV híbrida: lo que hay que saber",
+    "category": "reviews",
+    "publishedAt": "2026-12-13T15:00:00.000Z",
+    "sample": true
+  }
+]

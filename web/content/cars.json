@@ -1,0 +1,838 @@
+[
+  {
+    "code": "NX-0001",
+    "slug": "bmw-x5-xdrive40i-2022-nx-0001",
+    "brand": "BMW",
+    "model": "X5",
+    "version": "xDrive40i",
+    "bodyType": "suv",
+    "year": 2022,
+    "km": 28500,
+    "priceUsd": 62900,
+    "transmission": "automatic",
+    "drivetrain": "awd",
+    "fuel": "gasoline",
+    "engine": "3.0 L turbo",
+    "powerHp": 335,
+    "colorExterior": "Negro",
+    "colorInterior": "Cuero negro",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este BMW X5 xDrive40i: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/suv-1.svg",
+        "alt": "BMW X5 xDrive40i, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-2.svg",
+        "alt": "BMW X5 xDrive40i, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-3.svg",
+        "alt": "BMW X5 xDrive40i, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-26T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0002",
+    "slug": "audi-q5-45-tfsi-2021-nx-0002",
+    "brand": "Audi",
+    "model": "Q5",
+    "version": "45 TFSI",
+    "bodyType": "suv",
+    "year": 2021,
+    "km": 34200,
+    "priceUsd": 36500,
+    "transmission": "automatic",
+    "drivetrain": "awd",
+    "fuel": "gasoline",
+    "engine": "2.0 L turbo",
+    "powerHp": 261,
+    "colorExterior": "Blanco",
+    "colorInterior": "Cuero marrón",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Audi Q5 45 TFSI: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/suv-1.svg",
+        "alt": "Audi Q5 45 TFSI, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-2.svg",
+        "alt": "Audi Q5 45 TFSI, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-3.svg",
+        "alt": "Audi Q5 45 TFSI, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-25T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0003",
+    "slug": "toyota-land-cruiser-prado-2022-nx-0003",
+    "brand": "Toyota",
+    "model": "Land Cruiser Prado",
+    "bodyType": "suv",
+    "year": 2022,
+    "km": 41000,
+    "priceUsd": 58000,
+    "transmission": "automatic",
+    "drivetrain": "4x4",
+    "fuel": "diesel",
+    "engine": "2.8 L turbodiésel",
+    "powerHp": 201,
+    "colorExterior": "Gris",
+    "colorInterior": "Cuero beige",
+    "city": "Lima",
+    "status": "reserved",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Toyota Land Cruiser Prado: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/suv-1.svg",
+        "alt": "Toyota Land Cruiser Prado, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-2.svg",
+        "alt": "Toyota Land Cruiser Prado, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-3.svg",
+        "alt": "Toyota Land Cruiser Prado, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-24T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0004",
+    "slug": "mercedes-benz-c-200-2021-nx-0004",
+    "brand": "Mercedes-Benz",
+    "model": "C 200",
+    "bodyType": "sedan",
+    "year": 2021,
+    "km": 30800,
+    "priceUsd": 33900,
+    "transmission": "automatic",
+    "drivetrain": "4x2",
+    "fuel": "gasoline",
+    "engine": "1.5 L turbo",
+    "powerHp": 204,
+    "colorExterior": "Azul",
+    "colorInterior": "Cuero negro",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Mercedes-Benz C 200: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/sedan-1.svg",
+        "alt": "Mercedes-Benz C 200, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/sedan-2.svg",
+        "alt": "Mercedes-Benz C 200, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/sedan-3.svg",
+        "alt": "Mercedes-Benz C 200, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-23T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0005",
+    "slug": "porsche-macan-2020-nx-0005",
+    "brand": "Porsche",
+    "model": "Macan",
+    "bodyType": "suv",
+    "year": 2020,
+    "km": 39600,
+    "priceUsd": 54500,
+    "transmission": "automatic",
+    "drivetrain": "awd",
+    "fuel": "gasoline",
+    "engine": "2.0 L turbo",
+    "powerHp": 248,
+    "colorExterior": "Negro",
+    "colorInterior": "Cuero marrón",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Porsche Macan: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/suv-1.svg",
+        "alt": "Porsche Macan, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-2.svg",
+        "alt": "Porsche Macan, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-3.svg",
+        "alt": "Porsche Macan, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-22T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0006",
+    "slug": "ford-ranger-raptor-2022-nx-0006",
+    "brand": "Ford",
+    "model": "Ranger",
+    "version": "Raptor",
+    "bodyType": "pickup",
+    "year": 2022,
+    "km": 25100,
+    "priceUsd": 47900,
+    "transmission": "automatic",
+    "drivetrain": "4x4",
+    "fuel": "diesel",
+    "engine": "2.0 L biturbo",
+    "powerHp": 213,
+    "colorExterior": "Blanco",
+    "colorInterior": "Cuero beige",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Ford Ranger Raptor: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/pickup-1.svg",
+        "alt": "Ford Ranger Raptor, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/pickup-2.svg",
+        "alt": "Ford Ranger Raptor, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/pickup-3.svg",
+        "alt": "Ford Ranger Raptor, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-21T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0007",
+    "slug": "volvo-xc60-recharge-2022-nx-0007",
+    "brand": "Volvo",
+    "model": "XC60",
+    "version": "Recharge",
+    "bodyType": "suv",
+    "year": 2022,
+    "km": 22300,
+    "priceUsd": 48900,
+    "transmission": "automatic",
+    "drivetrain": "awd",
+    "fuel": "hybrid",
+    "engine": "2.0 L híbrido",
+    "powerHp": 455,
+    "colorExterior": "Gris",
+    "colorInterior": "Cuero negro",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Volvo XC60 Recharge: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/suv-1.svg",
+        "alt": "Volvo XC60 Recharge, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-2.svg",
+        "alt": "Volvo XC60 Recharge, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-3.svg",
+        "alt": "Volvo XC60 Recharge, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-20T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0008",
+    "slug": "bmw-320i-sport-line-2020-nx-0008",
+    "brand": "BMW",
+    "model": "320i",
+    "version": "Sport Line",
+    "bodyType": "sedan",
+    "year": 2020,
+    "km": 45800,
+    "priceUsd": 28900,
+    "transmission": "automatic",
+    "drivetrain": "4x2",
+    "fuel": "gasoline",
+    "engine": "2.0 L turbo",
+    "powerHp": 184,
+    "colorExterior": "Azul",
+    "colorInterior": "Cuero marrón",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este BMW 320i Sport Line: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/sedan-1.svg",
+        "alt": "BMW 320i Sport Line, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/sedan-2.svg",
+        "alt": "BMW 320i Sport Line, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/sedan-3.svg",
+        "alt": "BMW 320i Sport Line, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-19T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0009",
+    "slug": "audi-a4-40-tfsi-2021-nx-0009",
+    "brand": "Audi",
+    "model": "A4",
+    "version": "40 TFSI",
+    "bodyType": "sedan",
+    "year": 2021,
+    "km": 27600,
+    "priceUsd": 31500,
+    "transmission": "automatic",
+    "drivetrain": "4x2",
+    "fuel": "gasoline",
+    "engine": "2.0 L turbo",
+    "powerHp": 190,
+    "colorExterior": "Negro",
+    "colorInterior": "Cuero beige",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Audi A4 40 TFSI: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/sedan-1.svg",
+        "alt": "Audi A4 40 TFSI, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/sedan-2.svg",
+        "alt": "Audi A4 40 TFSI, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/sedan-3.svg",
+        "alt": "Audi A4 40 TFSI, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-18T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0010",
+    "slug": "toyota-hilux-srv-2023-nx-0010",
+    "brand": "Toyota",
+    "model": "Hilux",
+    "version": "SRV",
+    "bodyType": "pickup",
+    "year": 2023,
+    "km": 18900,
+    "priceUsd": 39900,
+    "transmission": "manual",
+    "drivetrain": "4x4",
+    "fuel": "diesel",
+    "engine": "2.8 L turbodiésel",
+    "powerHp": 201,
+    "colorExterior": "Blanco",
+    "colorInterior": "Cuero negro",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Toyota Hilux SRV: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/pickup-1.svg",
+        "alt": "Toyota Hilux SRV, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/pickup-2.svg",
+        "alt": "Toyota Hilux SRV, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/pickup-3.svg",
+        "alt": "Toyota Hilux SRV, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0011",
+    "slug": "mercedes-benz-glc-300-2021-nx-0011",
+    "brand": "Mercedes-Benz",
+    "model": "GLC 300",
+    "bodyType": "suv",
+    "year": 2021,
+    "km": 36700,
+    "priceUsd": 45900,
+    "transmission": "automatic",
+    "drivetrain": "awd",
+    "fuel": "gasoline",
+    "engine": "2.0 L turbo",
+    "powerHp": 258,
+    "colorExterior": "Gris",
+    "colorInterior": "Cuero marrón",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Mercedes-Benz GLC 300: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/suv-1.svg",
+        "alt": "Mercedes-Benz GLC 300, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-2.svg",
+        "alt": "Mercedes-Benz GLC 300, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-3.svg",
+        "alt": "Mercedes-Benz GLC 300, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-16T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0012",
+    "slug": "volkswagen-golf-gti-2021-nx-0012",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "version": "GTI",
+    "bodyType": "hatchback",
+    "year": 2021,
+    "km": 29400,
+    "priceUsd": 29500,
+    "transmission": "manual",
+    "drivetrain": "4x2",
+    "fuel": "gasoline",
+    "engine": "2.0 L turbo",
+    "powerHp": 241,
+    "colorExterior": "Azul",
+    "colorInterior": "Cuero beige",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Volkswagen Golf GTI: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/hatchback-1.svg",
+        "alt": "Volkswagen Golf GTI, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/hatchback-2.svg",
+        "alt": "Volkswagen Golf GTI, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/hatchback-3.svg",
+        "alt": "Volkswagen Golf GTI, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-15T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0013",
+    "slug": "lexus-nx-350h-2023-nx-0013",
+    "brand": "Lexus",
+    "model": "NX",
+    "version": "350h",
+    "bodyType": "suv",
+    "year": 2023,
+    "km": 14200,
+    "priceUsd": 52500,
+    "transmission": "automatic",
+    "drivetrain": "awd",
+    "fuel": "hybrid",
+    "engine": "2.5 L híbrido",
+    "powerHp": 240,
+    "colorExterior": "Negro",
+    "colorInterior": "Cuero negro",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Lexus NX 350h: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/suv-1.svg",
+        "alt": "Lexus NX 350h, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-2.svg",
+        "alt": "Lexus NX 350h, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-3.svg",
+        "alt": "Lexus NX 350h, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-14T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0014",
+    "slug": "land-rover-defender-110-2022-nx-0014",
+    "brand": "Land Rover",
+    "model": "Defender",
+    "version": "110",
+    "bodyType": "suv",
+    "year": 2022,
+    "km": 31900,
+    "priceUsd": 69900,
+    "transmission": "automatic",
+    "drivetrain": "4x4",
+    "fuel": "diesel",
+    "engine": "3.0 L turbodiésel",
+    "powerHp": 249,
+    "colorExterior": "Blanco",
+    "colorInterior": "Cuero marrón",
+    "city": "Lima",
+    "status": "available",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Land Rover Defender 110: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/suv-1.svg",
+        "alt": "Land Rover Defender 110, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-2.svg",
+        "alt": "Land Rover Defender 110, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-3.svg",
+        "alt": "Land Rover Defender 110, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-13T15:00:00.000Z",
+    "sample": true
+  },
+  {
+    "code": "NX-0015",
+    "slug": "mazda-cx-5-signature-2022-nx-0015",
+    "brand": "Mazda",
+    "model": "CX-5",
+    "version": "Signature",
+    "bodyType": "suv",
+    "year": 2022,
+    "km": 26800,
+    "priceUsd": 30900,
+    "transmission": "automatic",
+    "drivetrain": "awd",
+    "fuel": "gasoline",
+    "engine": "2.5 L turbo",
+    "powerHp": 228,
+    "colorExterior": "Gris",
+    "colorInterior": "Cuero beige",
+    "city": "Lima",
+    "status": "sold",
+    "description": "Auto de ejemplo. Aquí irá la descripción de este Mazda CX-5 Signature: estado general, historia y lo que lo hace especial.",
+    "history": [
+      "Un solo dueño",
+      "Mantenimientos en concesionario",
+      "SOAT vigente",
+      "Sin papeletas pendientes"
+    ],
+    "equipment": [
+      "Asientos eléctricos",
+      "Cámara de retroceso",
+      "Apple CarPlay y Android Auto",
+      "Control crucero",
+      "Faros LED"
+    ],
+    "photos": [
+      {
+        "url": "samples/suv-1.svg",
+        "alt": "Mazda CX-5 Signature, imagen de ejemplo 1",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-2.svg",
+        "alt": "Mazda CX-5 Signature, imagen de ejemplo 2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "url": "samples/suv-3.svg",
+        "alt": "Mazda CX-5 Signature, imagen de ejemplo 3",
+        "width": 800,
+        "height": 600
+      }
+    ],
+    "publishedAt": "2026-12-12T15:00:00.000Z",
+    "sample": true
+  }
+]

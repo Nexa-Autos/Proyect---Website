@@ -1,0 +1,31 @@
+/* Ajustes del sitio sobre la base del diseño. */
+html{scroll-behavior:smooth}
+.nx{min-height:100vh;display:flex;flex-direction:column}
+.nx main{flex:1;outline:0}
+.nx section[id],.nx footer[id]{scroll-margin-top:84px}
+.nx img{max-width:100%}
+.nx .skip{position:absolute;left:-9999px;top:0;background:#fff;padding:12px 16px;z-index:40}
+.nx .skip:focus{left:8px;top:8px}
+.nx .test-strip{margin:0;padding:4px 16px;background:#8cc2ff;color:#041230;font-size:12px;font-weight:600;text-align:center}
+.nx .hd-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.nx .brand{display:block;flex:none}.nx .brand img{display:block}
+.nx .menu-toggle{padding:0;width:48px}
+@media (min-width:901px){.nx header.hd .mob{display:none}}
+.nx .menu-panel{flex-direction:column;align-items:flex-start;gap:4px;padding:0 20px 20px}
+.nx .menu-panel .btn{margin-top:8px}
+.nx .stack{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.nx .actions{display:flex;flex-wrap:wrap;gap:10px}
+.nx .pending{font-size:13px;color:inherit;opacity:.75}
+.nx .btn.disabled,.nx .btn:disabled{opacity:.55;cursor:not-allowed}
+.nx .ft{padding:72px 0 40px}
+.nx .ft .stack{align-items:stretch;gap:40px}
+.nx .ft-cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px}
+.nx .ft-col{display:flex;flex-direction:column;gap:8px;font-size:14px;color:#cfdcf2}
+.nx .ft-col p{margin:8px 0 0;max-width:300px;line-height:1.7}
+.nx .ft-col img{display:block;width:70px;height:52px}
+.nx .ft-col strong{color:#fff}
+.nx .ft-col a{color:#cfdcf2;text-decoration:none}.nx .ft-col a:hover{color:#fff;text-decoration:underline}
+.nx .ft-legal{margin:0;border-top:1px solid rgba(255,255,255,.16);padding-top:24px;font-size:13px;color:#9db4d8}
+.nx .bottom-bar{position:sticky;bottom:0;z-index:15;gap:10px;padding:12px 20px;background:#fff;border-top:1px solid #e1e5ec}
+.nx .bottom-bar .btn{flex:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

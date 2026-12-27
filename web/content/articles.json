@@ -1,0 +1,408 @@
+[
+  {
+    "slug": "seminuevos-de-gama-alta-en-peru-que-busca-hoy-el-comprador",
+    "title": "Seminuevos de gama alta en Perú: qué busca hoy el comprador",
+    "summary": "Texto de ejemplo: resumen de dos líneas que explica de qué trata el artículo.",
+    "category": "market",
+    "publishedAt": "2026-12-20T15:00:00.000Z",
+    "featured": true,
+    "cover": {
+      "url": "samples/cover.svg",
+      "alt": "Imagen de ejemplo del artículo",
+      "width": 800,
+      "height": 600
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Este es un texto de ejemplo para ver cómo se lee un artículo. El contenido real lo escribirá el equipo de Nexa Autos."
+      },
+      {
+        "type": "heading",
+        "text": "Historial de mantenimiento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pide las constancias de servicio y confirma que las revisiones se hayan hecho a tiempo. Un historial completo también ayuda cuando decidas vender."
+      },
+      {
+        "type": "heading",
+        "text": "Documentos en regla"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Información registral en SUNARP",
+          "Papeletas pendientes",
+          "SOAT y revisión técnica cuando corresponda"
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "samples/cover.svg",
+          "alt": "Imagen de ejemplo del artículo",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "type": "heading",
+        "text": "Prueba de manejo e inspección"
+      },
+      {
+        "type": "paragraph",
+        "text": "Maneja el auto en distintas condiciones y, si tienes dudas, solicita una inspección mecánica independiente."
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "que-revisar-antes-de-comprar-un-seminuevo",
+    "title": "Qué revisar antes de comprar un seminuevo",
+    "summary": "Texto de ejemplo: resumen de dos líneas que explica de qué trata el artículo.",
+    "category": "buying",
+    "publishedAt": "2026-12-19T15:00:00.000Z",
+    "featured": false,
+    "cover": {
+      "url": "samples/cover.svg",
+      "alt": "Imagen de ejemplo del artículo",
+      "width": 800,
+      "height": 600
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Este es un texto de ejemplo para ver cómo se lee un artículo. El contenido real lo escribirá el equipo de Nexa Autos."
+      },
+      {
+        "type": "heading",
+        "text": "Historial de mantenimiento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pide las constancias de servicio y confirma que las revisiones se hayan hecho a tiempo. Un historial completo también ayuda cuando decidas vender."
+      },
+      {
+        "type": "heading",
+        "text": "Documentos en regla"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Información registral en SUNARP",
+          "Papeletas pendientes",
+          "SOAT y revisión técnica cuando corresponda"
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "samples/cover.svg",
+          "alt": "Imagen de ejemplo del artículo",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "type": "heading",
+        "text": "Prueba de manejo e inspección"
+      },
+      {
+        "type": "paragraph",
+        "text": "Maneja el auto en distintas condiciones y, si tienes dudas, solicita una inspección mecánica independiente."
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "como-preparar-tu-auto-antes-de-venderlo",
+    "title": "Cómo preparar tu auto antes de venderlo",
+    "summary": "Texto de ejemplo: resumen de dos líneas que explica de qué trata el artículo.",
+    "category": "selling",
+    "publishedAt": "2026-12-18T15:00:00.000Z",
+    "featured": false,
+    "cover": {
+      "url": "samples/cover.svg",
+      "alt": "Imagen de ejemplo del artículo",
+      "width": 800,
+      "height": 600
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Este es un texto de ejemplo para ver cómo se lee un artículo. El contenido real lo escribirá el equipo de Nexa Autos."
+      },
+      {
+        "type": "heading",
+        "text": "Historial de mantenimiento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pide las constancias de servicio y confirma que las revisiones se hayan hecho a tiempo. Un historial completo también ayuda cuando decidas vender."
+      },
+      {
+        "type": "heading",
+        "text": "Documentos en regla"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Información registral en SUNARP",
+          "Papeletas pendientes",
+          "SOAT y revisión técnica cuando corresponda"
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "samples/cover.svg",
+          "alt": "Imagen de ejemplo del artículo",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "type": "heading",
+        "text": "Prueba de manejo e inspección"
+      },
+      {
+        "type": "paragraph",
+        "text": "Maneja el auto en distintas condiciones y, si tienes dudas, solicita una inspección mecánica independiente."
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "que-influye-en-el-precio-de-reventa",
+    "title": "Qué influye en el precio de reventa",
+    "summary": "Texto de ejemplo: resumen de dos líneas que explica de qué trata el artículo.",
+    "category": "market",
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "featured": false,
+    "cover": {
+      "url": "samples/cover.svg",
+      "alt": "Imagen de ejemplo del artículo",
+      "width": 800,
+      "height": 600
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Este es un texto de ejemplo para ver cómo se lee un artículo. El contenido real lo escribirá el equipo de Nexa Autos."
+      },
+      {
+        "type": "heading",
+        "text": "Historial de mantenimiento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pide las constancias de servicio y confirma que las revisiones se hayan hecho a tiempo. Un historial completo también ayuda cuando decidas vender."
+      },
+      {
+        "type": "heading",
+        "text": "Documentos en regla"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Información registral en SUNARP",
+          "Papeletas pendientes",
+          "SOAT y revisión técnica cuando corresponda"
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "samples/cover.svg",
+          "alt": "Imagen de ejemplo del artículo",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "type": "heading",
+        "text": "Prueba de manejo e inspección"
+      },
+      {
+        "type": "paragraph",
+        "text": "Maneja el auto en distintas condiciones y, si tienes dudas, solicita una inspección mecánica independiente."
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "transferencia-vehicular-en-peru-paso-a-paso",
+    "title": "Transferencia vehicular en Perú, paso a paso",
+    "summary": "Texto de ejemplo: resumen de dos líneas que explica de qué trata el artículo.",
+    "category": "paperwork",
+    "publishedAt": "2026-12-16T15:00:00.000Z",
+    "featured": false,
+    "cover": {
+      "url": "samples/cover.svg",
+      "alt": "Imagen de ejemplo del artículo",
+      "width": 800,
+      "height": 600
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Este es un texto de ejemplo para ver cómo se lee un artículo. El contenido real lo escribirá el equipo de Nexa Autos."
+      },
+      {
+        "type": "heading",
+        "text": "Historial de mantenimiento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pide las constancias de servicio y confirma que las revisiones se hayan hecho a tiempo. Un historial completo también ayuda cuando decidas vender."
+      },
+      {
+        "type": "heading",
+        "text": "Documentos en regla"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Información registral en SUNARP",
+          "Papeletas pendientes",
+          "SOAT y revisión técnica cuando corresponda"
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "samples/cover.svg",
+          "alt": "Imagen de ejemplo del artículo",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "type": "heading",
+        "text": "Prueba de manejo e inspección"
+      },
+      {
+        "type": "paragraph",
+        "text": "Maneja el auto en distintas condiciones y, si tienes dudas, solicita una inspección mecánica independiente."
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "suv-premium-en-que-fijarse-antes-de-elegir",
+    "title": "SUV premium: en qué fijarse antes de elegir",
+    "summary": "Texto de ejemplo: resumen de dos líneas que explica de qué trata el artículo.",
+    "category": "models",
+    "publishedAt": "2026-12-15T15:00:00.000Z",
+    "featured": false,
+    "cover": {
+      "url": "samples/cover.svg",
+      "alt": "Imagen de ejemplo del artículo",
+      "width": 800,
+      "height": 600
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Este es un texto de ejemplo para ver cómo se lee un artículo. El contenido real lo escribirá el equipo de Nexa Autos."
+      },
+      {
+        "type": "heading",
+        "text": "Historial de mantenimiento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pide las constancias de servicio y confirma que las revisiones se hayan hecho a tiempo. Un historial completo también ayuda cuando decidas vender."
+      },
+      {
+        "type": "heading",
+        "text": "Documentos en regla"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Información registral en SUNARP",
+          "Papeletas pendientes",
+          "SOAT y revisión técnica cuando corresponda"
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "samples/cover.svg",
+          "alt": "Imagen de ejemplo del artículo",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "type": "heading",
+        "text": "Prueba de manejo e inspección"
+      },
+      {
+        "type": "paragraph",
+        "text": "Maneja el auto en distintas condiciones y, si tienes dudas, solicita una inspección mecánica independiente."
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "intermediacion-o-venta-rapida-cual-te-conviene",
+    "title": "Intermediación o venta rápida: cuál te conviene",
+    "summary": "Texto de ejemplo: resumen de dos líneas que explica de qué trata el artículo.",
+    "category": "selling",
+    "publishedAt": "2026-12-14T15:00:00.000Z",
+    "featured": false,
+    "cover": {
+      "url": "samples/cover.svg",
+      "alt": "Imagen de ejemplo del artículo",
+      "width": 800,
+      "height": 600
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Este es un texto de ejemplo para ver cómo se lee un artículo. El contenido real lo escribirá el equipo de Nexa Autos."
+      },
+      {
+        "type": "heading",
+        "text": "Historial de mantenimiento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pide las constancias de servicio y confirma que las revisiones se hayan hecho a tiempo. Un historial completo también ayuda cuando decidas vender."
+      },
+      {
+        "type": "heading",
+        "text": "Documentos en regla"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Información registral en SUNARP",
+          "Papeletas pendientes",
+          "SOAT y revisión técnica cuando corresponda"
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "samples/cover.svg",
+          "alt": "Imagen de ejemplo del artículo",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "type": "heading",
+        "text": "Prueba de manejo e inspección"
+      },
+      {
+        "type": "paragraph",
+        "text": "Maneja el auto en distintas condiciones y, si tienes dudas, solicita una inspección mecánica independiente."
+      }
+    ],
+    "sample": true
+  }
+]
