@@ -1,4 +1,31 @@
 {
+  "NA1629": [
+    { "file": "{placa}-2.jpg", "alt": "Toyota Hilux blanca vista de frente en tres cuartos", "cover": [] },
+    { "file": "{placa}-9.jpg", "alt": "Toyota Hilux vista desde atrás en tres cuartos", "cover": [] },
+    { "file": "{placa}-18.jpg", "alt": "Volante y tablero de la Toyota Hilux", "cover": [] },
+    { "file": "{placa}-14.jpg", "alt": "Asientos delanteros", "cover": [] },
+    { "file": "{placa}-19.jpg", "alt": "Asientos traseros", "cover": [] }
+  ],
+  "NA1633": [
+    { "file": "{placa}-39.jpg", "alt": "Porsche Macan azul oscuro visto de frente en tres cuartos, con aros negros" },
+    { "file": "{placa}-42.jpg", "alt": "Frente y lado derecho del Porsche Macan" },
+    { "file": "{placa}-27.jpg", "alt": "Parte trasera y lado izquierdo del Porsche Macan" },
+    { "file": "{placa}-28.jpg", "alt": "Parte trasera y lado derecho del Porsche Macan" },
+    { "file": "{placa}-02.jpg", "alt": "Timón y tablero de instrumentos" },
+    { "file": "{placa}-17.jpg", "alt": "Asientos delanteros de cuero negro" },
+    { "file": "{placa}-11.jpg", "alt": "Asientos posteriores de cuero negro" },
+    { "file": "{placa}-33.jpg", "alt": "Aro negro y neumático" }
+  ],
+  "NA1642": [
+    { "file": "trave2023-23.jpg", "alt": "Chevrolet Traverse rojo visto de frente en tres cuartos", "cover": [[0.0, 0.536, 0.036, 0.028]] },
+    { "file": "trave2023-24.jpg", "alt": "Lado derecho completo del Chevrolet Traverse rojo" },
+    { "file": "trave2023-29.jpg", "alt": "Detalle del frente, faro y parrilla del Chevrolet Traverse" },
+    { "file": "trave2023-02.jpg", "alt": "Timón con mandos y botón de encendido" },
+    { "file": "trave2023-22.jpg", "alt": "Tablero de instrumentos con el kilometraje" },
+    { "file": "trave2023-05.jpg", "alt": "Pantalla central y controles de climatización" },
+    { "file": "trave2023-12.jpg", "alt": "Tercera fila de asientos" },
+    { "file": "trave2023-11.jpg", "alt": "Climatizador y conexiones para la segunda fila" }
+  ],
   "NA1645": [
     { "file": "traver-23.jpg", "alt": "Chevrolet Traverse gris oscuro visto de frente en tres cuartos, en la calle" },
     { "file": "traver-24.jpg", "alt": "Frente y lado derecho del Chevrolet Traverse" },

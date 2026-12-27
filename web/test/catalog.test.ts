@@ -1,6 +1,7 @@
 import { carSchema, carSlug } from '@nexa/shared';
 import { describe, expect, it } from 'vitest';
 import carsJson from '../content/cars.json';
+import reviewedPhotos from '../scripts/inventory/photos.json';
 import { filterCars, similarCars, sortCars } from '../src/lib/catalog.ts';
 import { recommendedService, sellPath } from '../src/lib/params.ts';
 import { cars } from './fixtures.ts';
@@ -60,5 +61,12 @@ describe('recomendación de venta', () => {
     expect(sellPath('quick_sale', 42000, 'asap')).toBe(
       '/vender/solicitud?servicio=venta-rapida&km=42000&plazo=cuanto-antes',
     );
+  });
+});
+
+describe('fotos revisadas', () => {
+  it('los nombres de archivo no llevan placas', () => {
+    const files = Object.values(reviewedPhotos).flatMap((list) => list.map((photo) => photo.file));
+    expect(files.filter((file) => /(?<![a-z])[a-z][a-z0-9]{2}-?\d{3}(?!\d)/i.test(file))).toEqual([]);
   });
 });

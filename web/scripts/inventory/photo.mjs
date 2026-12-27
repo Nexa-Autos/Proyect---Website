@@ -57,6 +57,10 @@ export async function convertPhoto(file, cover = []) {
   for (let quality = QUALITY - 6; large.data.length > LIMIT && quality >= 60; quality -= 6) {
     large = await encode(1400, quality);
   }
+  // Con mucho detalle (césped, hojas) bajar la calidad no basta: se reduce el ancho.
+  for (let width = 1200; large.data.length > LIMIT && width >= 800; width -= 200) {
+    large = await encode(width, 66);
+  }
   const small = await encode(700, QUALITY);
   return { large: large.data, small: small.data, width: large.info.width, height: large.info.height };
 }

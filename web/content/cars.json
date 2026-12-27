@@ -481,7 +481,56 @@
       "Aire acondicionado asientos posteriores",
       "Sonido Bose"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1642/na1642-01-1400.webp",
+        "alt": "Chevrolet Traverse rojo visto de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1642/na1642-02-1400.webp",
+        "alt": "Lado derecho completo del Chevrolet Traverse rojo",
+        "width": 1400,
+        "height": 1120
+      },
+      {
+        "url": "autos/na1642/na1642-03-1400.webp",
+        "alt": "Detalle del frente, faro y parrilla del Chevrolet Traverse",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1642/na1642-04-1400.webp",
+        "alt": "Timón con mandos y botón de encendido",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1642/na1642-05-1400.webp",
+        "alt": "Tablero de instrumentos con el kilometraje",
+        "width": 1400,
+        "height": 1051
+      },
+      {
+        "url": "autos/na1642/na1642-06-1400.webp",
+        "alt": "Pantalla central y controles de climatización",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1642/na1642-07-1400.webp",
+        "alt": "Tercera fila de asientos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1642/na1642-08-1400.webp",
+        "alt": "Climatizador y conexiones para la segunda fila",
+        "width": 1400,
+        "height": 1750
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -717,7 +766,56 @@
       "Espejos eléctricos",
       "Lunas automáticas"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1633/na1633-01-1400.webp",
+        "alt": "Porsche Macan azul oscuro visto de frente en tres cuartos, con aros negros",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1633/na1633-02-1400.webp",
+        "alt": "Frente y lado derecho del Porsche Macan",
+        "width": 1200,
+        "height": 1500
+      },
+      {
+        "url": "autos/na1633/na1633-03-1400.webp",
+        "alt": "Parte trasera y lado izquierdo del Porsche Macan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1633/na1633-04-1400.webp",
+        "alt": "Parte trasera y lado derecho del Porsche Macan",
+        "width": 1200,
+        "height": 1500
+      },
+      {
+        "url": "autos/na1633/na1633-05-1400.webp",
+        "alt": "Timón y tablero de instrumentos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1633/na1633-06-1400.webp",
+        "alt": "Asientos delanteros de cuero negro",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1633/na1633-07-1400.webp",
+        "alt": "Asientos posteriores de cuero negro",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1633/na1633-08-1400.webp",
+        "alt": "Aro negro y neumático",
+        "width": 1400,
+        "height": 1750
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },
@@ -754,7 +852,38 @@
       "Llantas Cooper Discoverer ST LT265/70R17",
       "Snorkel"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "url": "autos/na1629/na1629-01-1400.webp",
+        "alt": "Toyota Hilux blanca vista de frente en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1629/na1629-02-1400.webp",
+        "alt": "Toyota Hilux vista desde atrás en tres cuartos",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1629/na1629-03-1400.webp",
+        "alt": "Volante y tablero de la Toyota Hilux",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1629/na1629-04-1400.webp",
+        "alt": "Asientos delanteros",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1629/na1629-05-1400.webp",
+        "alt": "Asientos traseros",
+        "width": 1400,
+        "height": 1750
+      }
+    ],
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
   },

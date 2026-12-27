@@ -8,6 +8,7 @@
 //
 // Solo se publican las fotos anotadas en inventory/photos.json, que alguien revisó antes
 // (sin placas legibles, personas ni documentos). La placa solo sirve para emparejar la carpeta.
+// Si el nombre de un archivo lleva la placa, en photos.json se escribe {placa}.
 import { existsSync } from 'node:fs';
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -81,7 +82,7 @@ async function photosFor(code, plate, before) {
     await rm(out, { recursive: true, force: true });
     return [];
   }
-  const list = reviewed[code] ?? [];
+  const list = (reviewed[code] ?? []).map((photo) => ({ ...photo, file: photo.file.replace('{placa}', plate) }));
   const found = await readdir(folder.path);
   const unreviewed = found.filter((file) => !list.some((photo) => photo.file === file));
   if (unreviewed.length) report.push(`${code}: ${unreviewed.length} foto(s) sin revisar, no se publican`);
