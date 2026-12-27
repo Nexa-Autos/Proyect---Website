@@ -17,8 +17,8 @@ const post = (app: App, path: string, payload: object, headers: Record<string, s
 describe('catálogo', () => {
   const cars = [
     car,
-    { ...car, code: 'NX-0002', status: 'sold' },
-    { ...car, code: 'NX-0003', sample: true, publishedAt: '2026-12-02T00:00:00.000Z' },
+    { ...car, code: 'NA1002', status: 'sold' },
+    { ...car, code: 'NA1003', sample: true, publishedAt: '2026-11-01T00:00:00.000Z' },
   ];
 
   async function withCars(env = {}) {
@@ -27,21 +27,21 @@ describe('catálogo', () => {
     return context;
   }
 
-  it('lista sin vendidos y con los más recientes primero', async () => {
+  it('lista sin vendidos, con el item mayor primero', async () => {
     const { app } = await withCars();
     const response = await app.inject('/v1/cars');
-    expect(response.json().map((c: { code: string }) => c.code)).toEqual(['NX-0003', 'NX-0001']);
+    expect(response.json().map((c: { code: string }) => c.code)).toEqual(['NA1003', 'NA1001']);
   });
 
   it('LIVE nunca entrega contenido de ejemplo', async () => {
     const { app } = await withCars(liveEnv);
-    expect((await app.inject('/v1/cars')).json().map((c: { code: string }) => c.code)).toEqual(['NX-0001']);
-    expect((await app.inject('/v1/cars/x-nx-0003')).statusCode).toBe(404);
+    expect((await app.inject('/v1/cars')).json().map((c: { code: string }) => c.code)).toEqual(['NA1001']);
+    expect((await app.inject('/v1/cars/x-na1003')).statusCode).toBe(404);
   });
 
   it('la ficha se encuentra por el código, también si está vendido', async () => {
     const { app } = await withCars();
-    expect((await app.inject('/v1/cars/lo-que-sea-nx-0002')).json().status).toBe('sold');
+    expect((await app.inject('/v1/cars/lo-que-sea-na1002')).json().status).toBe('sold');
     expect((await app.inject('/v1/cars/sin-codigo')).statusCode).toBe(404);
   });
 
@@ -94,7 +94,7 @@ describe('formularios', () => {
 
   it('guarda consultas y la tasación corta', async () => {
     const { app } = await testApp();
-    const inquiry = { requestId, carCode: 'NX-0001', kind: 'interested', contact, consent };
+    const inquiry = { requestId, carCode: 'NA1001', kind: 'interested', contact, consent };
     const short = { requestId, origin: 'short', auto: { brandModel: 'Marca Modelo', year: 2021 }, contact, consent };
     expect((await post(app, 'inquiries', inquiry)).statusCode).toBe(201);
     expect((await post(app, 'sell-requests', short)).statusCode).toBe(201);

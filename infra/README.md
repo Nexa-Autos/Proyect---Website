@@ -74,5 +74,5 @@ El primer `apply` crea el secreto vacío: añade la versión y vuelve a aplicar.
   ```sh
   npm run delete-contact -- --project ID --phone 9XXXXXXXX [--apply]
   ```
-- Contenido de ejemplo en TEST: `npm run seed -w @nexa/backend -- --project ID`.
+- Catálogo y contenido de `web/content` en TEST: `npm run seed -w @nexa/backend -- --project ID`.
 - La Ley 29733 y el plazo de conservación deben revisarlos un profesional.

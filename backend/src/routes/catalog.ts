@@ -1,4 +1,11 @@
-import { API_PREFIX, articleSchema, carSchema, codeFromSlug, videoSchema } from '@nexa/shared';
+import {
+  API_PREFIX,
+  articleSchema,
+  carSchema,
+  codeFromSlug,
+  itemOfCode,
+  videoSchema,
+} from '@nexa/shared';
 import type { FastifyInstance } from 'fastify';
 import type { z } from 'zod';
 import type { Doc, PublicCollection } from '../data/store';
@@ -39,7 +46,8 @@ export function registerCatalog(app: FastifyInstance, { config, store }: Deps): 
 
   app.get(`${API_PREFIX}/cars`, options, async () => {
     const cars = await sendList(carSchema, 'cars');
-    return newestFirst(cars.filter((car) => (car as Doc).status !== 'sold'));
+    // "Más recientes" es el item de inventario mayor.
+    return cars.filter((car) => car.status !== 'sold').sort((a, b) => itemOfCode(b.code) - itemOfCode(a.code));
   });
 
   app.get<{ Params: { slug: string } }>(`${API_PREFIX}/cars/:slug`, options, async (request) => {

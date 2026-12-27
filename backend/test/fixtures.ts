@@ -27,8 +27,8 @@ export const sellRequest = {
 };
 
 export const car = {
-  code: 'NX-0001',
-  slug: 'marca-modelo-2022-nx-0001',
+  code: 'NA1001',
+  slug: 'marca-modelo-2022-na1001',
   brand: 'Marca',
   model: 'Modelo',
   bodyType: 'suv',
