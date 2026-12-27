@@ -183,7 +183,7 @@ export function carFromRow(row: InventoryRow, publishedAt: string): Converted {
   const priceUsd = integer(row['PRECIO ACTUALIZADO']) || integer(row['PRECIO PUBLICACION']);
   const bodyType = BODIES[key(row.CARROCERIA)];
   const transmission = TRANSMISSION[key(row['TRASMISIÓN'])];
-  const fuel = FUEL[key(row.COMBUSTIBLE).replace(/\s*\/\s*/g, '/')];
+  const fuel = FUEL[key(row.COMBUSTIBLE).replace(/\s+/g, ' ').replace(/ ?\/ ?/g, '/')];
 
   const essential = { item: code, ESTATUS: status, MARCA: brand, MODELO: model, KM: km, 'AÑO MODELO': year };
   const missing = Object.entries({
