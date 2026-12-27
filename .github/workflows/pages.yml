@@ -1,0 +1,103 @@
+# Vista previa en GitHub Pages: LIVE (desde main) en la raíz y TEST (desde test) en /test/.
+# Si cualquier paso falla no se publica nada y queda en línea la versión anterior.
+name: Publicar vista previa
+
+on:
+  push:
+    branches: [main, test]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      BASE: /${{ github.event.repository.name }}/
+    steps:
+      - name: Traer test
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: test
+          path: test-src
+          persist-credentials: false
+
+      - name: Traer main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: live-src
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: test-src/.nvmrc
+
+      - name: Compilar TEST
+        working-directory: test-src
+        env:
+          VITE_ENV: test
+          VITE_API_URL: ${{ vars.TEST_API_URL }}
+        run: |
+          npm ci
+          VITE_BASE="${BASE}test/" npm run build -w web
+
+      - name: Compilar LIVE
+        if: ${{ hashFiles('live-src/web/package.json') != '' }}
+        working-directory: live-src
+        env:
+          VITE_ENV: live
+          VITE_API_URL: ${{ vars.LIVE_API_URL }}
+        run: |
+          npm ci
+          VITE_BASE="${BASE}" npm run build -w web
+
+      - name: Revisar TEST
+        working-directory: test-src
+        run: |
+          if [ -f security/checks/site.mjs ]; then
+            node security/checks/site.mjs --test web/dist
+          else
+            echo "::warning::TEST sin security/checks/site.mjs: revisión omitida"
+          fi
+
+      - name: Revisar LIVE
+        working-directory: live-src
+        run: |
+          if [ ! -d web/dist ]; then
+            echo "main aún no tiene web: se publica la página neutra"
+          elif [ -f security/checks/site.mjs ]; then
+            node security/checks/site.mjs --live web/dist --content web/content
+          else
+            echo "::warning::LIVE sin security/checks/site.mjs: revisión omitida"
+          fi
+
+      - name: Unir los dos sitios
+        run: |
+          live_args=()
+          if [ -d live-src/web/dist ]; then live_args=(--live live-src/web/dist); fi
+          node test-src/web/scripts/assemble-pages.mjs \
+            --test test-src/web/dist --out site --base "$BASE" "${live_args[@]}"
+
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
