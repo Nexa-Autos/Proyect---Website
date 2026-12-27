@@ -1,0 +1,10 @@
+**
+!package.json
+!package-lock.json
+!tsconfig.base.json
+!shared
+!backend
+!web/package.json
+**/node_modules
+**/dist
+**/.env*

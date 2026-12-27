@@ -1,0 +1,38 @@
+{
+  "name": "@nexa/backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env.local --import tsx --watch src/main.ts",
+    "build": "esbuild src/main.ts --bundle --platform=node --format=esm --target=node22 --outfile=dist/main.js --external:fastify --external:@fastify/* --external:@google-cloud/* --external:sharp --external:zod --external:google-auth-library",
+    "start": "node dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --exclude test/emulators.test.ts",
+    "emulators": "bash scripts/emulators.sh",
+    "test:emulators": "bash scripts/emulators.sh vitest run test/emulators.test.ts",
+    "seed": "tsx scripts/seed.ts",
+    "delete-contact": "tsx scripts/delete-contact.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/rate-limit": "^11.3.1",
+    "@google-cloud/firestore": "^9.4.1",
+    "@google-cloud/storage": "^9.1.0",
+    "@nexa/shared": "*",
+    "fastify": "^5.12.10",
+    "google-auth-library": "^11.4.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
