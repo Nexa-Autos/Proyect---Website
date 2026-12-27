@@ -1,0 +1,18 @@
+{
+  "name": "nexa-autos",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "web",
+    "backend"
+  ],
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "dev": "npm run build -w @nexa/shared && npm run dev -w web",
+    "build": "npm run build -w @nexa/shared && npm run build -w web",
+    "test": "npm run build -w @nexa/shared && npm test --workspaces --if-present"
+  }
+}
