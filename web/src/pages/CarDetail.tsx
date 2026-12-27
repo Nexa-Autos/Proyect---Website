@@ -7,6 +7,7 @@ import { InquiryForm } from '../components/InquiryForm.tsx';
 import { SellBand } from '../components/SellBand.tsx';
 import { LoadError, Loading } from '../components/Status.tsx';
 import { WhatsAppButton } from '../components/WhatsAppButton.tsx';
+import { IS_TEST } from '../env.ts';
 import { similarCars } from '../lib/catalog.ts';
 import {
   BODY_LABELS,
@@ -141,7 +142,7 @@ export function CarDetail() {
             .filter(Boolean)
             .join(', ')}
         </p>
-        {car.sample && <p className="note">Auto, datos e imágenes de ejemplo.</p>}
+        {IS_TEST && car.sample && <p className="note">Auto, datos e imágenes de ejemplo.</p>}
         <div className="gv">
           <div>
             <Gallery key={car.code} photos={car.photos} />

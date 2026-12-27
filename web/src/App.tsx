@@ -1,16 +1,19 @@
+import { lazy } from 'react';
 import { Route, Routes } from 'react-router';
 import { Layout } from './components/Layout.tsx';
-import { Appointment } from './pages/Appointment.tsx';
-import { Article } from './pages/Article.tsx';
-import { Articles } from './pages/Articles.tsx';
-import { CarDetail } from './pages/CarDetail.tsx';
-import { Catalog } from './pages/Catalog.tsx';
 import { Home } from './pages/Home.tsx';
 import { NotFound } from './pages/NotFound.tsx';
-import { Privacy } from './pages/Privacy.tsx';
-import { Sell } from './pages/Sell.tsx';
-import { SellRequest } from './pages/SellRequest.tsx';
-import { Videos } from './pages/Videos.tsx';
+
+// Las páginas interiores se descargan al visitarlas.
+const Appointment = lazy(async () => ({ default: (await import('./pages/Appointment.tsx')).Appointment }));
+const Article = lazy(async () => ({ default: (await import('./pages/Article.tsx')).Article }));
+const Articles = lazy(async () => ({ default: (await import('./pages/Articles.tsx')).Articles }));
+const CarDetail = lazy(async () => ({ default: (await import('./pages/CarDetail.tsx')).CarDetail }));
+const Catalog = lazy(async () => ({ default: (await import('./pages/Catalog.tsx')).Catalog }));
+const Privacy = lazy(async () => ({ default: (await import('./pages/Privacy.tsx')).Privacy }));
+const Sell = lazy(async () => ({ default: (await import('./pages/Sell.tsx')).Sell }));
+const SellRequest = lazy(async () => ({ default: (await import('./pages/SellRequest.tsx')).SellRequest }));
+const Videos = lazy(async () => ({ default: (await import('./pages/Videos.tsx')).Videos }));
 
 export function App() {
   return (

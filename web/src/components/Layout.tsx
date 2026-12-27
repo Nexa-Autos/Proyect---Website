@@ -1,8 +1,10 @@
+import { Suspense } from 'react';
 import { Link, Outlet, useLocation } from 'react-router';
 import { IS_TEST } from '../env.ts';
 import { Footer } from './Footer.tsx';
 import { Header } from './Header.tsx';
 import { ScrollManager } from './ScrollManager.tsx';
+import { Loading } from './Status.tsx';
 import { WhatsAppButton } from './WhatsAppButton.tsx';
 
 export function Layout() {
@@ -18,7 +20,9 @@ export function Layout() {
       <ScrollManager />
       <Header />
       <main id="contenido" tabIndex={-1}>
-        <Outlet />
+        <Suspense fallback={<Loading />}>
+          <Outlet />
+        </Suspense>
       </main>
       <Footer />
       {showBar && (

@@ -134,3 +134,19 @@ html{scroll-behavior:smooth}
   .nx .choices,.nx .how,.nx .faq{grid-template-columns:minmax(0,1fr);gap:20px}
   .nx .days-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Artículos y videos */
+.nx .listing{padding-top:32px;padding-bottom:96px}
+.nx .tabbar{display:flex;flex-wrap:wrap;margin-bottom:32px}
+.nx .section .tabbar{margin-bottom:0}
+.nx .featured{display:grid;background:none}
+.nx .featured:hover{background:none}
+.nx .featured .ph{border-radius:20px;aspect-ratio:16/10}
+.nx .featured h2{font-size:34px}
+.nx .cover img,.nx .cover .no-photo{display:block;width:100%;max-height:480px;margin-top:32px;object-fit:cover;border-radius:24px;background:#d9e2ef}
+.nx .side .panel{width:100%;box-sizing:border-box}
+.nx .about{background:#fff}
+.nx .about h2{font-size:21px}
+.nx .notify{width:100%;max-width:460px;box-sizing:border-box}
+.nx .feat .stack{gap:16px}
+@media (max-width:900px){.nx .featured h2{font-size:24px}}
