@@ -32,17 +32,19 @@ export function Footer() {
             <Link to="/videos">Videos</Link>
             <Link to="/privacidad">Privacidad</Link>
           </nav>
-          <div className="ft-col">
-            <strong>Contacto</strong>
-            <ContactLine
-              label="WhatsApp"
-              value={whatsapp && `+${whatsapp}`}
-              href={`https://wa.me/${whatsapp}`}
-            />
-            <ContactLine label="Correo" value={email} href={`mailto:${email}`} />
-            <ContactLine label="Dirección" value={address} />
-            <ContactLine label="Horario" value={hours} />
-          </div>
+          {(IS_TEST || whatsapp || email || address || hours) && (
+            <div className="ft-col">
+              <strong>Contacto</strong>
+              <ContactLine
+                label="WhatsApp"
+                value={whatsapp && `+${whatsapp}`}
+                href={`https://wa.me/${whatsapp}`}
+              />
+              <ContactLine label="Correo" value={email} href={`mailto:${email}`} />
+              <ContactLine label="Dirección" value={address} />
+              <ContactLine label="Horario" value={hours} />
+            </div>
+          )}
         </div>
         <p className="ft-legal">
           © {new Date().getFullYear()} Nexa Autos. Precios en dólares americanos (US$).

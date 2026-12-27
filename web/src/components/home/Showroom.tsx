@@ -56,6 +56,17 @@ function Buy({ cars }: { cars: Car[] }) {
     { dependencies: [current?.code], scope: stage },
   );
 
+  if (cars.length === 0)
+    return (
+      <div className="stage-empty">
+        <h1 className="h1">Pronto publicaremos nuevos autos.</h1>
+        <p className="lead">Dinos qué buscas y lo ubicamos.</p>
+        <Link to="/cita?motivo=asesoria" className="btn light">
+          Pedir que lo busquemos
+        </Link>
+      </div>
+    );
+
   return (
     <>
       <div className="headrow">
