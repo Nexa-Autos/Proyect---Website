@@ -35,6 +35,8 @@ export const photoSchema = z.strictObject({
   alt: z.string(),
   width: z.int().positive(),
   height: z.int().positive(),
+  /** Imagen armada con varias fotos o con textos de anuncio. */
+  collage: z.boolean().optional(),
 });
 
 /** Informe de revisión de un auto: solo copias sin datos personales. */
