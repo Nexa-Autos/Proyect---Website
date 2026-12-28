@@ -137,6 +137,7 @@
     { "file": "2.jpg", "alt": "Volante, palanca de cambios y mandos del Subaru Impreza" }
   ],
   "NA1651": [
+    { "file": "Q3-61.jpg", "alt": "Audi Q3 gris visto de frente, con barras de techo", "cover": [[0.756, 0.474, 0.0105, 0.011], [0.886, 0.476, 0.018, 0.012]] },
     { "file": "Q3-16.jpg", "alt": "Audi Q3 gris visto de frente en tres cuartos, lado del piloto, con barras de techo", "cover": [[0.012, 0.535, 0.034, 0.024]] },
     { "file": "Q3-15.jpg", "alt": "Audi Q3 gris visto de frente en tres cuartos, lado del copiloto, con barras de techo", "cover": [[0.749, 0.438, 0.038, 0.018]] },
     { "file": "Q3-06.jpg", "alt": "Parte trasera y lado izquierdo del Audi Q3" },
