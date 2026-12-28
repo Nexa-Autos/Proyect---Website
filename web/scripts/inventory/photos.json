@@ -62,7 +62,7 @@
     { "file": "{placa}-73.jpg", "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del copiloto", "cover": [[0.499, 0.362, 0.038, 0.009]] },
     { "file": "{placa}-58.jpg", "alt": "Parte trasera y lado izquierdo del Hyundai i10" },
     { "file": "{placa}-40.jpg", "alt": "Volante del Hyundai i10" },
-    { "file": "4.jpg", "alt": "Tablero, pantalla, mandos de las puertas y palanca de cambios del Hyundai i10" }
+    { "file": "4.jpg", "alt": "Tablero, pantalla, mandos de las puertas y palanca de cambios del Hyundai i10", "collage": true }
   ],
   "NA1639": [
     { "file": "{placa}-23.jpg", "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto", "cover": [[0.51, 0.367, 0.034, 0.014]] },
@@ -76,14 +76,14 @@
   ],
   "NA1640": [
     { "file": "traver-51.jpg", "alt": "Volkswagen Jetta GLI blanco visto de frente en tres cuartos, lado del piloto" },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior del Volkswagen Jetta", "cover": [[0.303, 0.152, 0.036, 0.013]] },
-    { "file": "traver-33.jpg", "alt": "Detalle del volante con el emblema GLI" }
+    { "file": "traver-33.jpg", "alt": "Detalle del volante con el emblema GLI" },
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior del Volkswagen Jetta", "cover": [[0.303, 0.152, 0.036, 0.013]], "collage": true }
   ],
   "NA1641": [
     { "file": "{placa}-34.jpg", "alt": "Porsche Cayenne plateada vista de frente en tres cuartos, lado del piloto" },
     { "file": "{placa}-23.jpg", "alt": "Parte trasera y lado derecho de la Porsche Cayenne" },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Porsche Cayenne", "cover": [[0.304, 0.153, 0.033, 0.012]] },
-    { "file": "4.jpg", "alt": "Volante, tablero, consola central y mandos de la Porsche Cayenne", "cover": [[0.495, 0.015, 0.02, 0.011]] }
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Porsche Cayenne", "cover": [[0.304, 0.153, 0.033, 0.012]], "collage": true },
+    { "file": "4.jpg", "alt": "Volante, tablero, consola central y mandos de la Porsche Cayenne", "cover": [[0.495, 0.015, 0.02, 0.011]], "collage": true }
   ],
   "NA1642": [
     { "file": "trave2023-23.jpg", "alt": "Chevrolet Traverse rojo visto de frente en tres cuartos, lado del copiloto", "cover": [[0.0, 0.536, 0.036, 0.028]] },
@@ -96,8 +96,8 @@
   ],
   "NA1644": [
     { "file": "H1-32.jpg", "alt": "Hyundai H1 verde mate vista de frente en tres cuartos, lado del piloto" },
-    { "file": "Post Instagram Hrzt (22).jpg", "alt": "Vistas de frente y posterior de la Hyundai H1, con parrilla de techo y escalera", "cover": [[0.302, 0.139, 0.034, 0.013]] },
-    { "file": "Post Instagram Hrzt (23).jpg", "alt": "Volante, tablero y palanca de cambios de la Hyundai H1" }
+    { "file": "Post Instagram Hrzt (22).jpg", "alt": "Vistas de frente y posterior de la Hyundai H1, con parrilla de techo y escalera", "cover": [[0.302, 0.139, 0.034, 0.013]], "collage": true },
+    { "file": "Post Instagram Hrzt (23).jpg", "alt": "Volante, tablero y palanca de cambios de la Hyundai H1", "collage": true }
   ],
   "NA1645": [
     { "file": "traver-23.jpg", "alt": "Chevrolet Traverse gris oscuro visto de frente en tres cuartos, lado del piloto, en la calle" },
@@ -112,29 +112,29 @@
   "NA1646": [
     { "file": "X6-04.jpg", "alt": "BMW X6 gris visto de frente en tres cuartos, lado del piloto" },
     { "file": "X6-27.jpg", "alt": "Parte trasera y lado izquierdo del BMW X6", "cover": [[0.011, 0.491, 0.024, 0.015]] },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior del BMW X6", "cover": [[0.304, 0.148, 0.034, 0.013]] },
-    { "file": "4.jpg", "alt": "Volante, tablero, consola central y mandos del BMW X6", "cover": [[0.665, 0.104, 0.25, 0.073]] }
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior del BMW X6", "cover": [[0.304, 0.148, 0.034, 0.013]], "collage": true },
+    { "file": "4.jpg", "alt": "Volante, tablero, consola central y mandos del BMW X6", "cover": [[0.665, 0.104, 0.25, 0.073]], "collage": true }
   ],
   "NA1647": [
     { "file": "JGL-21.jpg", "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del copiloto", "cover": [[0.498, 0.368, 0.027, 0.012]] },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Jeep Grand Cherokee", "cover": [[0.48, 0.094, 0.03, 0.012]] },
-    { "file": "2.jpg", "alt": "Volante, asiento del conductor y mandos de la Jeep Grand Cherokee" }
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Jeep Grand Cherokee", "cover": [[0.48, 0.094, 0.03, 0.012]], "collage": true },
+    { "file": "2.jpg", "alt": "Volante, asiento del conductor y mandos de la Jeep Grand Cherokee", "collage": true }
   ],
   "NA1648": [
     { "file": "XV-25.jpg", "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del copiloto", "cover": [[0.442, 0.361, 0.035, 0.012]] },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior del Subaru XV", "cover": [[0.486, 0.107, 0.032, 0.013]] },
-    { "file": "2.jpg", "alt": "Volante, consola central y mandos del Subaru XV", "cover": [[0.122, 0.512, 0.045, 0.023], [0.349, 0.503, 0.034, 0.018]] }
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior del Subaru XV", "cover": [[0.486, 0.107, 0.032, 0.013]], "collage": true },
+    { "file": "2.jpg", "alt": "Volante, consola central y mandos del Subaru XV", "cover": [[0.122, 0.512, 0.045, 0.023], [0.349, 0.503, 0.034, 0.018]], "collage": true }
   ],
   "NA1649": [
     { "file": "tiguan-24.jpg", "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto" },
     { "file": "tiguan-18.jpg", "alt": "Parte trasera y lado izquierdo de la Volkswagen Tiguan" },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Volkswagen Tiguan", "cover": [[0.473, 0.074, 0.034, 0.012]] },
-    { "file": "2.jpg", "alt": "Volante, mandos y palanca de cambios de la Volkswagen Tiguan", "cover": [[0.321, 0.001, 0.045, 0.019], [0.05, 0.005, 0.023, 0.013]] }
+    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Volkswagen Tiguan", "cover": [[0.473, 0.074, 0.034, 0.012]], "collage": true },
+    { "file": "2.jpg", "alt": "Volante, mandos y palanca de cambios de la Volkswagen Tiguan", "cover": [[0.321, 0.001, 0.045, 0.019], [0.05, 0.005, 0.023, 0.013]], "collage": true }
   ],
   "NA1650": [
     { "file": "impreza-24.jpg", "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del copiloto" },
     { "file": "impreza-19.jpg", "alt": "Parte trasera y lado izquierdo del Subaru Impreza" },
-    { "file": "2.jpg", "alt": "Volante, palanca de cambios y mandos del Subaru Impreza" }
+    { "file": "2.jpg", "alt": "Volante, palanca de cambios y mandos del Subaru Impreza", "collage": true }
   ],
   "NA1651": [
     { "file": "Q3-61.jpg", "alt": "Audi Q3 gris visto de frente, con barras de techo", "cover": [[0.756, 0.474, 0.0105, 0.011], [0.886, 0.476, 0.018, 0.012]] },

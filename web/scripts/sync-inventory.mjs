@@ -107,7 +107,8 @@ async function photosFor(code, plate, before) {
     const { large, small, width, height } = await convertPhoto(join(folder.path, photo.file), photo.cover);
     await writeFile(join(out, `${base}-1400.webp`), large);
     await writeFile(join(out, `${base}-700.webp`), small);
-    photos.push({ url: `autos/${code.toLowerCase()}/${base}-1400.webp`, alt: photo.alt, width, height });
+    const collage = photo.collage ? { collage: true } : {};
+    photos.push({ url: `autos/${code.toLowerCase()}/${base}-1400.webp`, alt: photo.alt, width, height, ...collage });
   }
   return photos;
 }

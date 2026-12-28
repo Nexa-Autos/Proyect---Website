@@ -158,7 +158,8 @@
         "url": "autos/na1650/na1650-03-1400.webp",
         "alt": "Volante, palanca de cambios y mandos del Subaru Impreza",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       }
     ],
     "cutout": {
@@ -225,13 +226,15 @@
         "url": "autos/na1649/na1649-03-1400.webp",
         "alt": "Vistas de frente y posterior de la Volkswagen Tiguan",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       },
       {
         "url": "autos/na1649/na1649-04-1400.webp",
         "alt": "Volante, mandos y palanca de cambios de la Volkswagen Tiguan",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       }
     ],
     "cutout": {
@@ -286,13 +289,15 @@
         "url": "autos/na1648/na1648-02-1400.webp",
         "alt": "Vistas de frente y posterior del Subaru XV",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       },
       {
         "url": "autos/na1648/na1648-03-1400.webp",
         "alt": "Volante, consola central y mandos del Subaru XV",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       }
     ],
     "cutout": {
@@ -354,13 +359,15 @@
         "url": "autos/na1647/na1647-02-1400.webp",
         "alt": "Vistas de frente y posterior de la Jeep Grand Cherokee",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       },
       {
         "url": "autos/na1647/na1647-03-1400.webp",
         "alt": "Volante, asiento del conductor y mandos de la Jeep Grand Cherokee",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       }
     ],
     "cutout": {
@@ -430,13 +437,15 @@
         "url": "autos/na1646/na1646-03-1400.webp",
         "alt": "Vistas de frente y posterior del BMW X6",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       },
       {
         "url": "autos/na1646/na1646-04-1400.webp",
         "alt": "Volante, tablero, consola central y mandos del BMW X6",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       }
     ],
     "cutout": {
@@ -604,13 +613,15 @@
         "url": "autos/na1644/na1644-02-1400.webp",
         "alt": "Vistas de frente y posterior de la Hyundai H1, con parrilla de techo y escalera",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       },
       {
         "url": "autos/na1644/na1644-03-1400.webp",
         "alt": "Volante, tablero y palanca de cambios de la Hyundai H1",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       }
     ],
     "cutout": {
@@ -778,13 +789,15 @@
         "url": "autos/na1641/na1641-03-1400.webp",
         "alt": "Vistas de frente y posterior de la Porsche Cayenne",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       },
       {
         "url": "autos/na1641/na1641-04-1400.webp",
         "alt": "Volante, tablero, consola central y mandos de la Porsche Cayenne",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       }
     ],
     "cutout": {
@@ -839,15 +852,16 @@
       },
       {
         "url": "autos/na1640/na1640-02-1400.webp",
-        "alt": "Vistas de frente y posterior del Volkswagen Jetta",
-        "width": 1080,
-        "height": 1350
-      },
-      {
-        "url": "autos/na1640/na1640-03-1400.webp",
         "alt": "Detalle del volante con el emblema GLI",
         "width": 1400,
         "height": 1750
+      },
+      {
+        "url": "autos/na1640/na1640-03-1400.webp",
+        "alt": "Vistas de frente y posterior del Volkswagen Jetta",
+        "width": 1080,
+        "height": 1350,
+        "collage": true
       }
     ],
     "cutout": {
@@ -1009,7 +1023,8 @@
         "url": "autos/na1635/na1635-04-1400.webp",
         "alt": "Tablero, pantalla, mandos de las puertas y palanca de cambios del Hyundai i10",
         "width": 1080,
-        "height": 1350
+        "height": 1350,
+        "collage": true
       }
     ],
     "cutout": {
