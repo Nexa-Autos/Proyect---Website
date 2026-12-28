@@ -53,7 +53,6 @@ a:hover{color:#041230}
 .nx .odc span{display:block;height:1.1em;text-align:center;min-width:.6em}
 .nx .ods{display:block;height:1.1em}
 .nx .floor{position:absolute;left:50%;bottom:6px;width:980px;max-width:110%;transform:translateX(-50%);color:rgba(140,194,255,.22)}
-.nx .giant{position:absolute;left:0;right:0;top:6px;text-align:center;font-size:clamp(72px,17vw,250px);font-weight:800;font-stretch:125%;letter-spacing:-.04em;line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(140,194,255,.28);user-select:none}
 .nx .stagebox{position:relative;height:430px;margin-top:8px}
 .nx .shot{position:absolute;inset:0}
 .nx .car{position:absolute;left:50%;bottom:22px;width:860px;max-width:94%;transform:translateX(-50%);color:#dce9ff}
@@ -127,7 +126,6 @@ a:hover{color:#041230}
   .nx .h2{font-size:31px}
   .nx .headrow,.nx .idx,.nx .two,.nx .mag,.nx .theater,.nx .sellgrid{grid-template-columns:minmax(0,1fr)!important;gap:32px}
   .nx .stagebox{height:230px}
-  .nx .giant{font-size:21vw}
   .nx .car{width:100%;max-width:100%;bottom:14px}
   .nx .specbar{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
   .nx .specbar .full{grid-column:1/-1}

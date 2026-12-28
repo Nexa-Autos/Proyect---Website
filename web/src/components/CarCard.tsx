@@ -1,5 +1,6 @@
 import type { Car } from '@nexa/shared';
 import { Link } from 'react-router';
+import { coverPhoto } from '../lib/catalog.ts';
 import { BODY_LABELS, TRANSMISSION_LABELS, carName, km, usd } from '../lib/format.ts';
 import { CarImage } from './CarImage.tsx';
 
@@ -7,7 +8,7 @@ export function CarCard({ car, level: Heading = 'h2' }: { car: Car; level?: 'h2'
   return (
     <Link to={`/autos/${car.slug}`} className="card">
       <span className="ph">
-        <CarImage photo={car.photos[0]} sizes="(max-width: 700px) 100vw, 420px" />
+        <CarImage photo={coverPhoto(car)} sizes="(max-width: 700px) 100vw, 420px" />
       </span>
       <span className="card-body">
         <span className="eyebrow">{BODY_LABELS[car.bodyType]}</span>

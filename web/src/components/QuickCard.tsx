@@ -1,6 +1,7 @@
 import type { Car } from '@nexa/shared';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import { Link } from 'react-router';
+import { quickPhotos } from '../lib/catalog.ts';
 import {
   FUEL_LABELS,
   km,
@@ -22,7 +23,7 @@ const hasMouse = (event: PointerEvent) =>
 function QuickView({ car, anchor }: { car: Car; anchor: DOMRect }) {
   const ref = useRef<HTMLAnchorElement>(null);
   const [shown, setShown] = useState(0);
-  const photos = car.photos.slice(0, 4);
+  const photos = quickPhotos(car);
 
   // Centrada en la tarjeta, sin salir de la pantalla ni tapar la cabecera.
   useLayoutEffect(() => {
@@ -58,7 +59,7 @@ function QuickView({ car, anchor }: { car: Car; anchor: DOMRect }) {
       <span className="quick-photo" onPointerMove={scrub}>
         {photos.length === 0 && <CarImage photo={undefined} />}
         {photos.map((photo, index) => (
-          <span key={photo.url} hidden={index !== shown}>
+          <span key={photo.url} hidden={index !== shown} data-cutout={photo === car.cutout || undefined}>
             <CarImage photo={photo} lazy={false} sizes="520px" />
           </span>
         ))}
@@ -106,6 +107,8 @@ export function QuickCard({ car }: { car: Car }) {
   }, []);
 
   const wait = (event: PointerEvent) => {
+    // Un auto que solo tiene collages y no tiene recorte no abre la vista rápida.
+    if (car.photos.length > 0 && quickPhotos(car).length === 0) return;
     if (anchor || timer.current || dismissed.current || !hasMouse(event)) return;
     timer.current = window.setTimeout(() => {
       timer.current = 0;

@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Link } from 'react-router';
 import { BODY_LABELS, TRANSMISSION_LABELS, carName, km, usd } from '../../lib/format.ts';
 import { CarImage } from '../CarImage.tsx';
+import { coverPhoto } from '../../lib/catalog.ts';
 
 export function Inventory({ cars }: { cars: Car[] }) {
   const list = cars.slice(0, 6);
@@ -41,7 +42,7 @@ export function Inventory({ cars }: { cars: Car[] }) {
             </div>
             <div className="peek">
               <div className="frame">
-                <CarImage key={current.code} photo={current.photos[0]} className="peek-photo" sizes="(max-width: 800px) 100vw, 520px" />
+                <CarImage key={current.code} photo={coverPhoto(current)} className="peek-photo" sizes="(max-width: 800px) 100vw, 520px" />
               </div>
               <div className="peek-foot">
                 <span>

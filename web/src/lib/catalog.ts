@@ -1,4 +1,4 @@
-import { itemOfCode, type Car } from '@nexa/shared';
+import { itemOfCode, type Car, type Photo } from '@nexa/shared';
 
 export const PAGE_SIZE = 12;
 
@@ -30,6 +30,20 @@ export type FilterKey = (typeof FILTER_KEYS)[number];
 const numberOf = (params: URLSearchParams, key: FilterKey): number | undefined => {
   const value = params.get(key);
   return value && /^\d+$/.test(value) ? Number(value) : undefined;
+};
+
+/** Las fotos sueltas primero: los collages quedan al final. */
+export const collagesLast = (photos: Photo[]): Photo[] =>
+  [...photos].sort((a, b) => Number(Boolean(a.collage)) - Number(Boolean(b.collage)));
+
+/** La portada no es un collage si hay otra foto. */
+export const coverPhoto = (car: Car): Photo | undefined => collagesLast(car.photos)[0];
+
+/** Fotos de la vista rápida: sin collages; si solo hay collages, el auto sin fondo. */
+export const quickPhotos = (car: Car): Photo[] => {
+  const single = car.photos.filter((photo) => !photo.collage).slice(0, 4);
+  if (single.length > 0) return single;
+  return car.cutout ? [car.cutout] : [];
 };
 
 /** Los filtros se combinan con "Y". */

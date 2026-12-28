@@ -3,6 +3,7 @@ import { useRef, useState, type PointerEvent } from 'react';
 import { Link } from 'react-router';
 import { copy } from '../../content.copy.ts';
 import { asset } from '../../env.ts';
+import { coverPhoto } from '../../lib/catalog.ts';
 import { gsap, useGSAP } from '../../lib/gsap.ts';
 import { BODY_LABELS, carName, km as formatKm, number, usd } from '../../lib/format.ts';
 import { reducedMotion } from '../../lib/motion.ts';
@@ -120,9 +121,6 @@ function Buy({ cars }: { cars: Car[] }) {
       {current ? (
         <>
           <div className="stagebox" ref={stage}>
-            <div className="giant" aria-hidden="true">
-              {current.model.split(' ').slice(-1)[0]?.toUpperCase()}
-            </div>
             <div className="shot" key={current.code}>
               {current.cutout ? (
                 <span className="cutout">
@@ -134,7 +132,7 @@ function Buy({ cars }: { cars: Car[] }) {
                   />
                 </span>
               ) : (
-                <CarImage photo={current.photos[0]} lazy={false} className="stage-photo" sizes="(max-width: 800px) 100vw, 760px" />
+                <CarImage photo={coverPhoto(current)} lazy={false} className="stage-photo" sizes="(max-width: 800px) 100vw, 760px" />
               )}
             </div>
             {count > 1 && (

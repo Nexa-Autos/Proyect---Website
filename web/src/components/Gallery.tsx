@@ -1,14 +1,17 @@
 import type { Photo } from '@nexa/shared';
 import { useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
+import { asset } from '../env.ts';
+import { collagesLast } from '../lib/catalog.ts';
 import { CarImage } from './CarImage.tsx';
 import { NextIcon, PrevIcon } from './icons.tsx';
 
 /** Galería con flechas, teclado y deslizamiento. */
-export function Gallery({ photos }: { photos: Photo[] }) {
+export function Gallery({ photos: all }: { photos: Photo[] }) {
+  const photos = collagesLast(all);
   const [index, setIndex] = useState(0);
   const start = useRef<number | null>(null);
   const count = photos.length;
-  const tall = photos.some((photo) => photo.height > photo.width);
+  const current = photos[index];
   const go = (step: number) => setIndex((value) => (value + step + count) % count);
 
   const onKey = (event: KeyboardEvent) => {
@@ -27,12 +30,19 @@ export function Gallery({ photos }: { photos: Photo[] }) {
   return (
     <div role="group" aria-label="Fotos del auto" onKeyDown={onKey}>
       <div
-        className={tall ? 'gallery-main tall' : 'gallery-main'}
+        className="gallery-main"
         tabIndex={0}
         onPointerDown={(event) => (start.current = event.clientX)}
         onPointerUp={onUp}
       >
-        <CarImage photo={photos[index]} lazy={false} sizes="(max-width: 900px) 100vw, 760px" />
+        {/* Un collage se ve entero; lo que sobra se llena con la misma foto desenfocada. */}
+        {current?.collage && <img className="backdrop" src={asset(current.url)} alt="" />}
+        <CarImage
+          photo={current}
+          lazy={false}
+          className={current?.collage ? 'whole' : undefined}
+          sizes="(max-width: 900px) 100vw, 760px"
+        />
         {count > 1 && (
           <>
             <button type="button" className="round prev" onClick={() => go(-1)} aria-label="Foto anterior">

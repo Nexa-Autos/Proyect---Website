@@ -23,7 +23,7 @@ export function CarImage({
 }: {
   photo: Photo | undefined;
   lazy?: boolean;
-  className?: string;
+  className?: string | undefined;
   sizes?: string;
 }) {
   if (!photo) return <NoPhoto className={className ?? ''} />;

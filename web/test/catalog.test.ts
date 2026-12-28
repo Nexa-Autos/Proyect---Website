@@ -2,7 +2,7 @@ import { carSchema, carSlug } from '@nexa/shared';
 import { describe, expect, it } from 'vitest';
 import carsJson from '../content/cars.json';
 import reviewedPhotos from '../scripts/inventory/photos.json';
-import { filterCars, similarCars, sortCars } from '../src/lib/catalog.ts';
+import { collagesLast, coverPhoto, filterCars, quickPhotos, similarCars, sortCars } from '../src/lib/catalog.ts';
 import { recommendedService, sellPath } from '../src/lib/params.ts';
 import { cars } from './fixtures.ts';
 
@@ -74,5 +74,23 @@ describe('fotos revisadas', () => {
   it('los nombres de archivo no llevan placas', () => {
     const files = Object.values(reviewedPhotos).flatMap((list) => list.map((photo) => photo.file));
     expect(files.filter((file) => /(?<![a-z])[a-z][a-z0-9]{2}-?\d{3}(?!\d)/i.test(file))).toEqual([]);
+  });
+});
+
+describe('collages', () => {
+  const photo = (name: string, collage?: true) => ({ url: name, alt: name, width: 4, height: 3, ...(collage && { collage }) });
+  const mixed = { ...cars[0]!, photos: [photo('c1', true), photo('a'), photo('b'), photo('c2', true), photo('d'), photo('e'), photo('f')] };
+  const only = { ...cars[0]!, photos: [photo('c1', true)] };
+
+  it('van al final y nunca son portada si hay otra foto', () => {
+    expect(collagesLast(mixed.photos).map((p) => p.url)).toEqual(['a', 'b', 'd', 'e', 'f', 'c1', 'c2']);
+    expect(coverPhoto(mixed)?.url).toBe('a');
+    expect(coverPhoto(only)?.url).toBe('c1');
+  });
+
+  it('la vista rápida usa las 4 primeras fotos sueltas o el recorte', () => {
+    expect(quickPhotos(mixed).map((p) => p.url)).toEqual(['a', 'b', 'd', 'e']);
+    expect(quickPhotos({ ...only, cutout: photo('sin-fondo') }).map((p) => p.url)).toEqual(['sin-fondo']);
+    expect(quickPhotos(only)).toEqual([]);
   });
 });
