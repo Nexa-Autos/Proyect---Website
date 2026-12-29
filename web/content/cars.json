@@ -144,29 +144,58 @@
     "photos": [
       {
         "url": "autos/na1650/na1650-01-1400.webp",
-        "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del copiloto",
+        "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1650/na1650-02-1400.webp",
-        "alt": "Parte trasera y lado izquierdo del Subaru Impreza",
+        "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1650/na1650-03-1400.webp",
-        "alt": "Volante, palanca de cambios y mandos del Subaru Impreza",
-        "width": 1080,
-        "height": 1350,
-        "collage": true
+        "alt": "Parte trasera y lado izquierdo del Subaru Impreza",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1650/na1650-04-1400.webp",
+        "alt": "Parte trasera y lado derecho del Subaru Impreza",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1650/na1650-05-1400.webp",
+        "alt": "Volante y tablero de instrumentos del Subaru Impreza",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1650/na1650-06-1400.webp",
+        "alt": "Pantalla y radio en la consola central del Subaru Impreza",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1650/na1650-07-1400.webp",
+        "alt": "Asientos delanteros de tela del Subaru Impreza",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1650/na1650-08-1400.webp",
+        "alt": "Asientos posteriores del Subaru Impreza",
+        "width": 1400,
+        "height": 1750
       }
     ],
     "cutout": {
       "url": "autos/na1650/na1650-sin-fondo.webp",
-      "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del copiloto",
-      "width": 1309,
-      "height": 641
+      "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del piloto",
+      "width": 1289,
+      "height": 634
     },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
@@ -212,25 +241,54 @@
     "photos": [
       {
         "url": "autos/na1649/na1649-01-1400.webp",
-        "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto",
+        "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1649/na1649-02-1400.webp",
-        "alt": "Parte trasera y lado izquierdo de la Volkswagen Tiguan",
+        "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1649/na1649-03-1400.webp",
-        "alt": "Vistas de frente y posterior de la Volkswagen Tiguan",
-        "width": 1080,
-        "height": 1350,
-        "collage": true
+        "alt": "Parte trasera y lado izquierdo de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
       },
       {
         "url": "autos/na1649/na1649-04-1400.webp",
+        "alt": "Parte trasera y lado derecho de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1649/na1649-05-1400.webp",
+        "alt": "Pantalla y mandos de climatización de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1649/na1649-06-1400.webp",
+        "alt": "Asientos delanteros de tela de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1649/na1649-07-1400.webp",
+        "alt": "Segunda fila de asientos de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1649/na1649-08-1400.webp",
+        "alt": "Tercera fila de asientos de la Volkswagen Tiguan",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1649/na1649-09-1400.webp",
         "alt": "Volante, mandos y palanca de cambios de la Volkswagen Tiguan",
         "width": 1080,
         "height": 1350,
@@ -239,9 +297,9 @@
     ],
     "cutout": {
       "url": "autos/na1649/na1649-sin-fondo.webp",
-      "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto",
-      "width": 1303,
-      "height": 725
+      "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del piloto",
+      "width": 1286,
+      "height": 694
     },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
@@ -281,19 +339,54 @@
     "photos": [
       {
         "url": "autos/na1648/na1648-01-1400.webp",
-        "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del copiloto",
+        "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1648/na1648-02-1400.webp",
-        "alt": "Vistas de frente y posterior del Subaru XV",
-        "width": 1080,
-        "height": 1350,
-        "collage": true
+        "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del copiloto",
+        "width": 1400,
+        "height": 1750
       },
       {
         "url": "autos/na1648/na1648-03-1400.webp",
+        "alt": "Parte trasera y lado izquierdo del Subaru XV",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1648/na1648-04-1400.webp",
+        "alt": "Parte trasera y lado derecho del Subaru XV",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1648/na1648-05-1400.webp",
+        "alt": "Consola central del Subaru XV con pantalla táctil y climatización",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1648/na1648-06-1400.webp",
+        "alt": "Asientos delanteros del Subaru XV con costuras naranjas",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1648/na1648-07-1400.webp",
+        "alt": "Asientos posteriores del Subaru XV",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1648/na1648-08-1400.webp",
+        "alt": "Faro delantero y parrilla del Subaru XV",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1648/na1648-09-1400.webp",
         "alt": "Volante, consola central y mandos del Subaru XV",
         "width": 1080,
         "height": 1350,
@@ -302,9 +395,9 @@
     ],
     "cutout": {
       "url": "autos/na1648/na1648-sin-fondo.webp",
-      "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del copiloto",
-      "width": 1275,
-      "height": 707
+      "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del piloto",
+      "width": 1293,
+      "height": 689
     },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
@@ -351,19 +444,54 @@
     "photos": [
       {
         "url": "autos/na1647/na1647-01-1400.webp",
-        "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del copiloto",
+        "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1647/na1647-02-1400.webp",
-        "alt": "Vistas de frente y posterior de la Jeep Grand Cherokee",
-        "width": 1080,
-        "height": 1350,
-        "collage": true
+        "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del copiloto",
+        "width": 1400,
+        "height": 1750
       },
       {
         "url": "autos/na1647/na1647-03-1400.webp",
+        "alt": "Parte trasera y lado izquierdo de la Jeep Grand Cherokee",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1647/na1647-04-1400.webp",
+        "alt": "Parte trasera y lado derecho de la Jeep Grand Cherokee",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1647/na1647-05-1400.webp",
+        "alt": "Consola central de la Jeep Grand Cherokee con pantalla y climatización",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1647/na1647-06-1400.webp",
+        "alt": "Asientos delanteros de cuero negro de la Jeep Grand Cherokee",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1647/na1647-07-1400.webp",
+        "alt": "Asientos posteriores de cuero negro de la Jeep Grand Cherokee",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1647/na1647-08-1400.webp",
+        "alt": "Faro delantero y parrilla de la Jeep Grand Cherokee",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1647/na1647-09-1400.webp",
         "alt": "Volante, asiento del conductor y mandos de la Jeep Grand Cherokee",
         "width": 1080,
         "height": 1350,
@@ -372,9 +500,9 @@
     ],
     "cutout": {
       "url": "autos/na1647/na1647-sin-fondo.webp",
-      "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del copiloto",
-      "width": 1246,
-      "height": 656
+      "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del piloto",
+      "width": 1283,
+      "height": 653
     },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
@@ -429,23 +557,45 @@
       },
       {
         "url": "autos/na1646/na1646-02-1400.webp",
-        "alt": "Parte trasera y lado izquierdo del BMW X6",
+        "alt": "BMW X6 gris visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1646/na1646-03-1400.webp",
-        "alt": "Vistas de frente y posterior del BMW X6",
-        "width": 1080,
-        "height": 1350,
-        "collage": true
+        "alt": "Parte trasera y lado izquierdo del BMW X6",
+        "width": 1400,
+        "height": 1750
       },
       {
         "url": "autos/na1646/na1646-04-1400.webp",
-        "alt": "Volante, tablero, consola central y mandos del BMW X6",
-        "width": 1080,
-        "height": 1350,
-        "collage": true
+        "alt": "Parte trasera y lado derecho del BMW X6",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1646/na1646-05-1400.webp",
+        "alt": "Volante y tablero de instrumentos del BMW X6",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1646/na1646-06-1400.webp",
+        "alt": "Consola central del BMW X6 con mandos de climatización y radio",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1646/na1646-07-1400.webp",
+        "alt": "Asientos delanteros de cuero negro del BMW X6",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1646/na1646-08-1400.webp",
+        "alt": "Asientos posteriores de cuero negro del BMW X6",
+        "width": 1400,
+        "height": 1750
       }
     ],
     "cutout": {

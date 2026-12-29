@@ -137,30 +137,56 @@
   ],
   "NA1646": [
     { "file": "X6-04.jpg", "alt": "BMW X6 gris visto de frente en tres cuartos, lado del piloto" },
+    { "file": "X6-03.jpg", "alt": "BMW X6 gris visto de frente en tres cuartos, lado del copiloto", "cover": [[0.4308, 0.4122, 0.035, 0.0132]] },
     { "file": "X6-27.jpg", "alt": "Parte trasera y lado izquierdo del BMW X6", "cover": [[0.011, 0.491, 0.024, 0.015]] },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior del BMW X6", "cover": [[0.304, 0.148, 0.034, 0.013]], "collage": true },
-    { "file": "4.jpg", "alt": "Volante, tablero, consola central y mandos del BMW X6", "cover": [[0.665, 0.104, 0.25, 0.073]], "collage": true }
+    { "file": "X6-26.jpg", "alt": "Parte trasera y lado derecho del BMW X6" },
+    { "file": "X6-07.jpg", "alt": "Volante y tablero de instrumentos del BMW X6" },
+    { "file": "X6-10.jpg", "alt": "Consola central del BMW X6 con mandos de climatización y radio" },
+    { "file": "X6-20.jpg", "alt": "Asientos delanteros de cuero negro del BMW X6", "cover": [[0.0232, 0.2515, 0.0268, 0.0592]] },
+    { "file": "X6-18.jpg", "alt": "Asientos posteriores de cuero negro del BMW X6" }
   ],
   "NA1647": [
+    { "file": "JGL-19.jpg", "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del piloto", "cover": [[0.4596, 0.3518, 0.0378, 0.0142]] },
     { "file": "JGL-21.jpg", "alt": "Jeep Grand Cherokee gris vista de frente en tres cuartos, lado del copiloto", "cover": [[0.498, 0.368, 0.027, 0.012]] },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Jeep Grand Cherokee", "cover": [[0.48, 0.094, 0.03, 0.012]], "collage": true },
+    { "file": "JGL-15.jpg", "alt": "Parte trasera y lado izquierdo de la Jeep Grand Cherokee" },
+    { "file": "JGL-17.jpg", "alt": "Parte trasera y lado derecho de la Jeep Grand Cherokee" },
+    { "file": "JGL-06.jpg", "alt": "Consola central de la Jeep Grand Cherokee con pantalla y climatización" },
+    { "file": "JGL-11.jpg", "alt": "Asientos delanteros de cuero negro de la Jeep Grand Cherokee" },
+    { "file": "JGL-08.jpg", "alt": "Asientos posteriores de cuero negro de la Jeep Grand Cherokee" },
+    { "file": "JGL-20.jpg", "alt": "Faro delantero y parrilla de la Jeep Grand Cherokee", "cover": [[0.3235, 0.1694, 0.1109, 0.0336], [0.5374, 0.1358, 0.0649, 0.0132]] },
     { "file": "2.jpg", "alt": "Volante, asiento del conductor y mandos de la Jeep Grand Cherokee", "collage": true }
   ],
   "NA1648": [
+    { "file": "XV-24.jpg", "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del piloto", "cover": [[0.503, 0.3703, 0.038, 0.0125]] },
     { "file": "XV-25.jpg", "alt": "Subaru XV gris oscuro visto de frente en tres cuartos, lado del copiloto", "cover": [[0.442, 0.361, 0.035, 0.012]] },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior del Subaru XV", "cover": [[0.486, 0.107, 0.032, 0.013]], "collage": true },
+    { "file": "XV-20.jpg", "alt": "Parte trasera y lado izquierdo del Subaru XV" },
+    { "file": "XV-19.jpg", "alt": "Parte trasera y lado derecho del Subaru XV" },
+    { "file": "XV-10.jpg", "alt": "Consola central del Subaru XV con pantalla táctil y climatización", "cover": [[0.123, 0.0823, 0.0908, 0.0483], [0.609, 0.0887, 0.0632, 0.035]] },
+    { "file": "XV-14.jpg", "alt": "Asientos delanteros del Subaru XV con costuras naranjas" },
+    { "file": "XV-12.jpg", "alt": "Asientos posteriores del Subaru XV" },
+    { "file": "XV-22.jpg", "alt": "Faro delantero y parrilla del Subaru XV", "cover": [[0.0403, 0.1766, 0.087, 0.0225]] },
     { "file": "2.jpg", "alt": "Volante, consola central y mandos del Subaru XV", "cover": [[0.122, 0.512, 0.045, 0.023], [0.349, 0.503, 0.034, 0.018]], "collage": true }
   ],
   "NA1649": [
+    { "file": "tiguan-23.jpg", "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del piloto", "cover": [[0.9556, 0.4921, 0.0444, 0.0255], [0.4584, 0.3562, 0.0343, 0.0133]] },
     { "file": "tiguan-24.jpg", "alt": "Volkswagen Tiguan negra vista de frente en tres cuartos, lado del copiloto" },
     { "file": "tiguan-18.jpg", "alt": "Parte trasera y lado izquierdo de la Volkswagen Tiguan" },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Volkswagen Tiguan", "cover": [[0.473, 0.074, 0.034, 0.012]], "collage": true },
+    { "file": "tiguan-17.jpg", "alt": "Parte trasera y lado derecho de la Volkswagen Tiguan" },
+    { "file": "tiguan-05.jpg", "alt": "Pantalla y mandos de climatización de la Volkswagen Tiguan" },
+    { "file": "tiguan-08.jpg", "alt": "Asientos delanteros de tela de la Volkswagen Tiguan" },
+    { "file": "tiguan-13.jpg", "alt": "Segunda fila de asientos de la Volkswagen Tiguan" },
+    { "file": "tiguan-12.jpg", "alt": "Tercera fila de asientos de la Volkswagen Tiguan", "cover": [[0.0244, 0.0649, 0.048, 0.0744]] },
     { "file": "2.jpg", "alt": "Volante, mandos y palanca de cambios de la Volkswagen Tiguan", "cover": [[0.321, 0.001, 0.045, 0.019], [0.05, 0.005, 0.023, 0.013]], "collage": true }
   ],
   "NA1650": [
+    { "file": "impreza-23.jpg", "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del piloto" },
     { "file": "impreza-24.jpg", "alt": "Subaru Impreza negro visto de frente en tres cuartos, lado del copiloto" },
     { "file": "impreza-19.jpg", "alt": "Parte trasera y lado izquierdo del Subaru Impreza" },
-    { "file": "2.jpg", "alt": "Volante, palanca de cambios y mandos del Subaru Impreza", "collage": true }
+    { "file": "impreza-18.jpg", "alt": "Parte trasera y lado derecho del Subaru Impreza" },
+    { "file": "impreza-01.jpg", "alt": "Volante y tablero de instrumentos del Subaru Impreza" },
+    { "file": "impreza-04.jpg", "alt": "Pantalla y radio en la consola central del Subaru Impreza" },
+    { "file": "impreza-10.jpg", "alt": "Asientos delanteros de tela del Subaru Impreza", "cover": [[0.962, 0.7923, 0.038, 0.0675]] },
+    { "file": "impreza-08.jpg", "alt": "Asientos posteriores del Subaru Impreza" }
   ],
   "NA1651": [
     { "file": "Q3-61.jpg", "alt": "Audi Q3 gris visto de frente, con barras de techo", "cover": [[0.756, 0.474, 0.0105, 0.011], [0.886, 0.476, 0.018, 0.012]] },
