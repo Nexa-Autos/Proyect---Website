@@ -14,7 +14,7 @@ export const CATEGORY_LABELS: Record<ArticleCategory, string> = {
 export function ArticleCard({ article, level: Heading = 'h2' }: { article: Article; level?: 'h2' | 'h3' }) {
   return (
     <Link to={`/articulos/${article.slug}`} className="card">
-      <span className="ph">
+      <span className="ph story-ph">
         <CarImage photo={article.cover} />
       </span>
       <span className="card-body">

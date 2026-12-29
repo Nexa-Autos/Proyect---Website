@@ -16,14 +16,17 @@ if (!project?.endsWith('-test')) {
 
 const db = createFirestore(project);
 const sets = [
-  { name: 'cars', schema: carSchema, key: 'code' },
-  { name: 'articles', schema: articleSchema, key: 'slug' },
-  { name: 'videos', schema: videoSchema, key: 'id' },
+  { name: 'cars', schema: carSchema, key: 'code', files: ['cars'] },
+  { name: 'articles', schema: articleSchema, key: 'slug', files: ['articles-nexa', 'articles'] },
+  { name: 'videos', schema: videoSchema, key: 'id', files: ['videos'] },
 ] as const;
 
-for (const { name, schema, key } of sets) {
-  const file = new URL(`../../web/content/${name}.json`, import.meta.url);
-  const items = JSON.parse(await readFile(file, 'utf8')) as unknown[];
+for (const { name, schema, key, files } of sets) {
+  const items: unknown[] = [];
+  for (const source of files) {
+    const file = new URL(`../../web/content/${source}.json`, import.meta.url);
+    items.push(...(JSON.parse(await readFile(file, 'utf8')) as unknown[]));
+  }
   const docs = items.map((item) => schema.parse(item) as Record<string, unknown>);
   const ids = new Set(docs.map((data) => String(data[key])));
   for (const data of docs) await db.collection(name).doc(String(data[key])).set(data);

@@ -1,4 +1,5 @@
 // Genera artículos y videos de ejemplo. Uso: node web/scripts/sample-content.mjs
+// Los artículos reales están en content/articles-nexa.json y este script no los toca.
 // Los autos salen del inventario: ver sync-inventory.mjs.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -21,22 +22,22 @@ const slug = (...parts) =>
   parts.join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
 const ARTICLES = [
-  ['Seminuevos de gama alta en Perú: qué busca hoy el comprador', 'market', true],
-  ['Qué revisar antes de comprar un seminuevo', 'buying', false],
-  ['Cómo preparar tu auto antes de venderlo', 'selling', false],
-  ['Qué influye en el precio de reventa', 'market', false],
-  ['Transferencia vehicular en Perú, paso a paso', 'paperwork', false],
-  ['SUV premium: en qué fijarse antes de elegir', 'models', false],
-  ['Intermediación o venta rápida: cuál te conviene', 'selling', false],
+  ['Seminuevos de gama alta en Perú: qué busca hoy el comprador', 'market'],
+  ['Qué revisar antes de comprar un seminuevo', 'buying'],
+  ['Cómo preparar tu auto antes de venderlo', 'selling'],
+  ['Qué influye en el precio de reventa', 'market'],
+  ['Transferencia vehicular en Perú, paso a paso', 'paperwork'],
+  ['SUV premium: en qué fijarse antes de elegir', 'models'],
+  ['Intermediación o venta rápida: cuál te conviene', 'selling'],
 ];
 const cover = { url: 'samples/cover.svg', alt: 'Imagen de ejemplo del artículo', width: 800, height: 600 };
-const articles = ARTICLES.map(([title, category, featured], i) => ({
+const articles = ARTICLES.map(([title, category], i) => ({
   slug: slug(title),
   title,
   summary: 'Texto de ejemplo: resumen de dos líneas que explica de qué trata el artículo.',
   category,
   publishedAt: new Date(Date.UTC(2026, 11, 20 - i, 15)).toISOString(),
-  featured,
+  featured: false,
   cover,
   blocks: [
     { type: 'paragraph', text: 'Este es un texto de ejemplo para ver cómo se lee un artículo. El contenido real lo escribirá el equipo de Nexa Autos.' },

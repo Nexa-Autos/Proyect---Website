@@ -98,7 +98,7 @@ export function nexaPlugin({ environment, apiUrl, indexable }: Options): Plugin 
       const routes = [
         ...STATIC_ROUTES,
         ...read('cars.json').map((car) => `autos/${car.slug}`),
-        ...read('articles.json').map((article) => `articulos/${article.slug}`),
+        ...[...read('articles-nexa.json'), ...read('articles.json')].map((article) => `articulos/${article.slug}`),
       ];
       const html = readFileSync(path.join(out, 'index.html'), 'utf8');
       for (const route of routes) {

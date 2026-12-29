@@ -8,7 +8,8 @@ import {
   sellRequestSchema,
   videoSchema,
 } from '@nexa/shared';
-import articlesJson from '../../content/articles.json';
+import realArticlesJson from '../../content/articles-nexa.json';
+import sampleArticlesJson from '../../content/articles.json';
 import carsJson from '../../content/cars.json';
 import videosJson from '../../content/videos.json';
 import { IS_TEST } from '../env.ts';
@@ -22,7 +23,11 @@ const newestFirst = <T extends { publishedAt: string }>(a: T, b: T): number =>
 
 const cars = () =>
   publishable(carSchema.array().parse(carsJson)).sort((a, b) => itemOfCode(b.code) - itemOfCode(a.code));
-const articles = () => publishable(articleSchema.array().parse(articlesJson)).sort(newestFirst);
+/** Los artículos reales van antes que los de ejemplo, que tienen su propio archivo. */
+const articles = () =>
+  publishable(articleSchema.array().parse([...realArticlesJson, ...sampleArticlesJson])).sort(
+    (a, b) => Number(a.sample) - Number(b.sample) || newestFirst(a, b),
+  );
 const videos = () => publishable(videoSchema.array().parse(videosJson)).sort(newestFirst);
 
 /** En TEST valida y simula; en LIVE nunca se simula un envío. */
