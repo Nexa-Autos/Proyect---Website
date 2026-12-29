@@ -8,6 +8,7 @@ import {
   phoneSchema,
   plateSchema,
   sellRequestSchema,
+  videoSchema,
 } from '../src/index.js';
 
 const requestId = '3f0f2b0e-6c1a-4b1e-9a55-0d3c6f1b2a10';
@@ -80,6 +81,24 @@ describe('solicitud de venta', () => {
       consent,
     };
     expect(sellRequestSchema.safeParse(short).success).toBe(true);
+  });
+});
+
+describe('videos', () => {
+  const base = {
+    id: 'v',
+    title: 'Recorrido',
+    category: 'tours',
+    publishedAt: '2026-12-28T15:00:00.000Z',
+  };
+  it('acepta exactamente una fuente', () => {
+    const youtubeId = 'M7lc1UVf-VE';
+    const file = 'videos/recorrido.mp4';
+    expect(videoSchema.safeParse({ ...base, youtubeId }).success).toBe(true);
+    expect(videoSchema.safeParse({ ...base, file }).success).toBe(true);
+    expect(videoSchema.safeParse({ ...base, youtubeId, file }).success).toBe(false);
+    expect(videoSchema.safeParse(base).success).toBe(false);
+    expect(videoSchema.safeParse({ ...base, file: 'https://x.test/a.mp4' }).success).toBe(false);
   });
 });
 

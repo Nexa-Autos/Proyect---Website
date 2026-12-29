@@ -11,7 +11,8 @@ import {
 import realArticlesJson from '../../content/articles-nexa.json';
 import sampleArticlesJson from '../../content/articles.json';
 import carsJson from '../../content/cars.json';
-import videosJson from '../../content/videos.json';
+import realVideosJson from '../../content/videos-nexa.json';
+import sampleVideosJson from '../../content/videos.json';
 import { IS_TEST } from '../env.ts';
 import type { DataService } from './types.ts';
 
@@ -28,7 +29,12 @@ const articles = () =>
   publishable(articleSchema.array().parse([...realArticlesJson, ...sampleArticlesJson])).sort(
     (a, b) => Number(a.sample) - Number(b.sample) || newestFirst(a, b),
   );
-const videos = () => publishable(videoSchema.array().parse(videosJson)).sort(newestFirst);
+/** Con al menos un video real, los de ejemplo se retiran. */
+const videos = () => {
+  const all = publishable(videoSchema.array().parse([...realVideosJson, ...sampleVideosJson]));
+  const real = all.filter((video) => !video.sample);
+  return (real.length > 0 ? real : all).sort(newestFirst);
+};
 
 /** En TEST valida y simula; en LIVE nunca se simula un envío. */
 const simulate = async (validate: () => unknown): Promise<void> => {

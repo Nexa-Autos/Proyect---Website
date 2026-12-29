@@ -35,6 +35,7 @@ const contentSecurityPolicy = (apiUrl: string): string => {
     `img-src 'self' data: blob:${api}${storage}`,
     "font-src 'self'",
     `connect-src 'self'${api}${storage}`,
+    "media-src 'self'",
     // 'self': el visor de informes muestra PDF propios.
     "frame-src 'self' https://www.youtube-nocookie.com",
     "object-src 'none'",

@@ -1,20 +1,39 @@
 import type { Video } from '@nexa/shared';
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
+import { asset } from '../env.ts';
 import { PlayIcon } from './icons.tsx';
 
-/** El reproductor de YouTube carga solo al pulsar. */
+/** Nada se carga hasta pulsar: ni el marco de YouTube ni el archivo de video. */
 export function VideoPlayer({ video }: { video: Video }) {
   const [playing, setPlaying] = useState(false);
+  const focus = useCallback((node: HTMLVideoElement | null) => node?.focus(), []);
+  const portrait = video.orientation === 'portrait';
+
+  const playback = video.file ? (
+    <video
+      ref={focus}
+      src={asset(video.file)}
+      poster={video.poster && asset(video.poster.url)}
+      aria-label={video.title}
+      controls
+      autoPlay
+      playsInline
+      preload="metadata"
+    />
+  ) : (
+    <iframe
+      src={`https://www.youtube-nocookie.com/embed/${video.youtubeId}?autoplay=1&rel=0`}
+      title={video.title}
+      allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+      allowFullScreen
+      referrerPolicy="strict-origin-when-cross-origin"
+    />
+  );
+
   return (
     <div className="player">
       {playing ? (
-        <iframe
-          src={`https://www.youtube-nocookie.com/embed/${video.youtubeId}?autoplay=1&rel=0`}
-          title={video.title}
-          allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
-          allowFullScreen
-          referrerPolicy="strict-origin-when-cross-origin"
-        />
+        playback
       ) : (
         <button
           type="button"
@@ -22,6 +41,16 @@ export function VideoPlayer({ video }: { video: Video }) {
           onClick={() => setPlaying(true)}
           aria-label={`Reproducir: ${video.title}`}
         >
+          {video.poster && (
+            <img
+              className={portrait ? 'portrait' : undefined}
+              src={asset(video.poster.url)}
+              alt=""
+              width={video.poster.width}
+              height={video.poster.height}
+              loading="lazy"
+            />
+          )}
           <span>{video.title}</span>
           <span className="play">
             <PlayIcon size={30} />
