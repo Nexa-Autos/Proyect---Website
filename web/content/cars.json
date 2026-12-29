@@ -611,13 +611,48 @@
       },
       {
         "url": "autos/na1644/na1644-02-1400.webp",
-        "alt": "Vistas de frente y posterior de la Hyundai H1, con parrilla de techo y escalera",
-        "width": 1080,
-        "height": 1350,
-        "collage": true
+        "alt": "Hyundai H1 verde mate vista de frente en tres cuartos, lado del copiloto",
+        "width": 1400,
+        "height": 1750
       },
       {
         "url": "autos/na1644/na1644-03-1400.webp",
+        "alt": "Parte trasera y lado izquierdo de la Hyundai H1, con parrilla de techo y escalera",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1644/na1644-04-1400.webp",
+        "alt": "Parte trasera y lado derecho de la Hyundai H1",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1644/na1644-05-1400.webp",
+        "alt": "Volante y tablero de instrumentos de la Hyundai H1",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1644/na1644-06-1400.webp",
+        "alt": "Asientos delanteros tapizados en tela gris",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1644/na1644-07-1400.webp",
+        "alt": "Asiento posterior doble en el habitáculo acondicionado de la Hyundai H1",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1644/na1644-08-1400.webp",
+        "alt": "Aro negro y neumático",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1644/na1644-09-1400.webp",
         "alt": "Volante, tablero y palanca de cambios de la Hyundai H1",
         "width": 1080,
         "height": 1350,
@@ -781,19 +816,48 @@
       },
       {
         "url": "autos/na1641/na1641-02-1400.webp",
-        "alt": "Parte trasera y lado derecho de la Porsche Cayenne",
+        "alt": "Porsche Cayenne plateada vista de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1641/na1641-03-1400.webp",
-        "alt": "Vistas de frente y posterior de la Porsche Cayenne",
-        "width": 1080,
-        "height": 1350,
-        "collage": true
+        "alt": "Parte trasera y lado derecho de la Porsche Cayenne",
+        "width": 1400,
+        "height": 1750
       },
       {
         "url": "autos/na1641/na1641-04-1400.webp",
+        "alt": "Parte trasera y lado izquierdo de la Porsche Cayenne",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1641/na1641-05-1400.webp",
+        "alt": "Volante y tablero de instrumentos de la Porsche Cayenne",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1641/na1641-06-1400.webp",
+        "alt": "Asientos delanteros de cuero negro",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1641/na1641-07-1400.webp",
+        "alt": "Aro negro con pinza de freno roja",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1641/na1641-08-1400.webp",
+        "alt": "Detalle del volante con el emblema de Porsche",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1641/na1641-09-1400.webp",
         "alt": "Volante, tablero, consola central y mandos de la Porsche Cayenne",
         "width": 1080,
         "height": 1350,
@@ -852,16 +916,45 @@
       },
       {
         "url": "autos/na1640/na1640-02-1400.webp",
-        "alt": "Detalle del volante con el emblema GLI",
+        "alt": "Volkswagen Jetta GLI blanco visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1640/na1640-03-1400.webp",
-        "alt": "Vistas de frente y posterior del Volkswagen Jetta",
-        "width": 1080,
-        "height": 1350,
-        "collage": true
+        "alt": "Parte trasera y lado izquierdo del Volkswagen Jetta",
+        "width": 1000,
+        "height": 1250
+      },
+      {
+        "url": "autos/na1640/na1640-04-1400.webp",
+        "alt": "Parte trasera y lado derecho del Volkswagen Jetta",
+        "width": 1200,
+        "height": 1500
+      },
+      {
+        "url": "autos/na1640/na1640-05-1400.webp",
+        "alt": "Volante deportivo y tablero del Volkswagen Jetta GLI",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1640/na1640-06-1400.webp",
+        "alt": "Asientos delanteros de cuero negro con costuras rojas",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1640/na1640-07-1400.webp",
+        "alt": "Asientos posteriores de cuero negro con costuras rojas",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1640/na1640-08-1400.webp",
+        "alt": "Detalle del volante con el emblema GLI",
+        "width": 1400,
+        "height": 1750
       }
     ],
     "cutout": {
@@ -1003,24 +1096,54 @@
     "photos": [
       {
         "url": "autos/na1635/na1635-01-1400.webp",
-        "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del copiloto",
+        "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del piloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1635/na1635-02-1400.webp",
-        "alt": "Parte trasera y lado izquierdo del Hyundai i10",
+        "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1635/na1635-03-1400.webp",
-        "alt": "Volante del Hyundai i10",
+        "alt": "Parte trasera y lado derecho del Hyundai i10",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1635/na1635-04-1400.webp",
+        "alt": "Parte trasera y lado izquierdo del Hyundai i10",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1635/na1635-05-1400.webp",
+        "alt": "Volante del Hyundai i10",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1635/na1635-06-1400.webp",
+        "alt": "Asientos delanteros tapizados en gris claro",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1635/na1635-07-1400.webp",
+        "alt": "Asientos posteriores tapizados en gris claro",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1635/na1635-08-1400.webp",
+        "alt": "Aro de aleación y neumático",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1635/na1635-09-1400.webp",
         "alt": "Tablero, pantalla, mandos de las puertas y palanca de cambios del Hyundai i10",
         "width": 1080,
         "height": 1350,
@@ -1029,9 +1152,9 @@
     ],
     "cutout": {
       "url": "autos/na1635/na1635-sin-fondo.webp",
-      "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del copiloto",
-      "width": 1308,
-      "height": 721
+      "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del piloto, sin fondo",
+      "width": 1306,
+      "height": 712
     },
     "publishedAt": "2026-12-27T20:42:50.334Z",
     "sample": false
@@ -1084,13 +1207,43 @@
       },
       {
         "url": "autos/na1634/na1634-02-1400.webp",
-        "alt": "Parte trasera y lado derecho del Mercedes-Benz GLA 180",
+        "alt": "Mercedes-Benz GLA 180 gris visto de frente en tres cuartos, lado del copiloto",
         "width": 1400,
         "height": 1750
       },
       {
         "url": "autos/na1634/na1634-03-1400.webp",
+        "alt": "Parte trasera y lado derecho del Mercedes-Benz GLA 180",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1634/na1634-04-1400.webp",
+        "alt": "Parte trasera y lado izquierdo del Mercedes-Benz GLA 180",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1634/na1634-05-1400.webp",
         "alt": "Volante y tablero del Mercedes-Benz GLA 180",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1634/na1634-06-1400.webp",
+        "alt": "Asientos delanteros de cuero negro",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1634/na1634-07-1400.webp",
+        "alt": "Asientos posteriores de cuero negro",
+        "width": 1400,
+        "height": 1750
+      },
+      {
+        "url": "autos/na1634/na1634-08-1400.webp",
+        "alt": "Aro de aleación y neumático",
         "width": 1400,
         "height": 1750
       }

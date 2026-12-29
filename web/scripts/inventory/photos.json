@@ -55,13 +55,23 @@
   ],
   "NA1634": [
     { "file": "{placa}-32.jpg", "alt": "Mercedes-Benz GLA 180 gris visto de frente en tres cuartos, lado del piloto" },
-    { "file": "{placa}-22.jpg", "alt": "Parte trasera y lado derecho del Mercedes-Benz GLA 180" },
-    { "file": "{placa}-03.jpg", "alt": "Volante y tablero del Mercedes-Benz GLA 180" }
+    { "file": "{placa}-31.jpg", "alt": "Mercedes-Benz GLA 180 gris visto de frente en tres cuartos, lado del copiloto" },
+    { "file": "{placa}-22.jpg", "alt": "Parte trasera y lado derecho del Mercedes-Benz GLA 180", "cover": [[0.152, 0.397, 0.05, 0.018], [0.13, 0.408, 0.052, 0.023]] },
+    { "file": "{placa}-23.jpg", "alt": "Parte trasera y lado izquierdo del Mercedes-Benz GLA 180", "cover": [[0.603, 0.355, 0.115, 0.04]] },
+    { "file": "{placa}-03.jpg", "alt": "Volante y tablero del Mercedes-Benz GLA 180" },
+    { "file": "{placa}-14.jpg", "alt": "Asientos delanteros de cuero negro" },
+    { "file": "{placa}-10.jpg", "alt": "Asientos posteriores de cuero negro" },
+    { "file": "{placa}-25.jpg", "alt": "Aro de aleación y neumático" }
   ],
   "NA1635": [
+    { "file": "{placa}-71.jpg", "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del piloto", "cover": [[0.458, 0.354, 0.04, 0.014]] },
     { "file": "{placa}-73.jpg", "alt": "Hyundai i10 azul visto de frente en tres cuartos, lado del copiloto", "cover": [[0.499, 0.362, 0.038, 0.009]] },
+    { "file": "{placa}-61.jpg", "alt": "Parte trasera y lado derecho del Hyundai i10" },
     { "file": "{placa}-58.jpg", "alt": "Parte trasera y lado izquierdo del Hyundai i10" },
     { "file": "{placa}-40.jpg", "alt": "Volante del Hyundai i10" },
+    { "file": "{placa}-51.jpg", "alt": "Asientos delanteros tapizados en gris claro", "cover": [[0.912, 0.75, 0.088, 0.145], [0.845, 0.88, 0.11, 0.12]] },
+    { "file": "{placa}-47.jpg", "alt": "Asientos posteriores tapizados en gris claro" },
+    { "file": "{placa}-66.jpg", "alt": "Aro de aleación y neumático" },
     { "file": "4.jpg", "alt": "Tablero, pantalla, mandos de las puertas y palanca de cambios del Hyundai i10", "collage": true }
   ],
   "NA1639": [
@@ -76,13 +86,23 @@
   ],
   "NA1640": [
     { "file": "traver-51.jpg", "alt": "Volkswagen Jetta GLI blanco visto de frente en tres cuartos, lado del piloto" },
-    { "file": "traver-33.jpg", "alt": "Detalle del volante con el emblema GLI" },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior del Volkswagen Jetta", "cover": [[0.303, 0.152, 0.036, 0.013]], "collage": true }
+    { "file": "traver-50.jpg", "alt": "Volkswagen Jetta GLI blanco visto de frente en tres cuartos, lado del copiloto", "cover": [[0.412, 0.416, 0.042, 0.015]] },
+    { "file": "traver-47.jpg", "alt": "Parte trasera y lado izquierdo del Volkswagen Jetta" },
+    { "file": "traver-46.jpg", "alt": "Parte trasera y lado derecho del Volkswagen Jetta" },
+    { "file": "traver-32.jpg", "alt": "Volante deportivo y tablero del Volkswagen Jetta GLI" },
+    { "file": "traver-41.jpg", "alt": "Asientos delanteros de cuero negro con costuras rojas" },
+    { "file": "traver-38.jpg", "alt": "Asientos posteriores de cuero negro con costuras rojas" },
+    { "file": "traver-33.jpg", "alt": "Detalle del volante con el emblema GLI" }
   ],
   "NA1641": [
     { "file": "{placa}-34.jpg", "alt": "Porsche Cayenne plateada vista de frente en tres cuartos, lado del piloto" },
+    { "file": "{placa}-32.jpg", "alt": "Porsche Cayenne plateada vista de frente en tres cuartos, lado del copiloto", "cover": [[0.463, 0.427, 0.036, 0.015], [0.014, 0.544, 0.026, 0.018]] },
     { "file": "{placa}-23.jpg", "alt": "Parte trasera y lado derecho de la Porsche Cayenne" },
-    { "file": "5.jpg", "alt": "Vistas de frente y posterior de la Porsche Cayenne", "cover": [[0.304, 0.153, 0.033, 0.012]], "collage": true },
+    { "file": "{placa}-24.jpg", "alt": "Parte trasera y lado izquierdo de la Porsche Cayenne" },
+    { "file": "{placa}-04.jpg", "alt": "Volante y tablero de instrumentos de la Porsche Cayenne" },
+    { "file": "{placa}-18.jpg", "alt": "Asientos delanteros de cuero negro" },
+    { "file": "{placa}-27.jpg", "alt": "Aro negro con pinza de freno roja" },
+    { "file": "{placa}-05.jpg", "alt": "Detalle del volante con el emblema de Porsche" },
     { "file": "4.jpg", "alt": "Volante, tablero, consola central y mandos de la Porsche Cayenne", "cover": [[0.495, 0.015, 0.02, 0.011]], "collage": true }
   ],
   "NA1642": [
@@ -96,7 +116,13 @@
   ],
   "NA1644": [
     { "file": "H1-32.jpg", "alt": "Hyundai H1 verde mate vista de frente en tres cuartos, lado del piloto" },
-    { "file": "Post Instagram Hrzt (22).jpg", "alt": "Vistas de frente y posterior de la Hyundai H1, con parrilla de techo y escalera", "cover": [[0.302, 0.139, 0.034, 0.013]], "collage": true },
+    { "file": "H1-30.jpg", "alt": "Hyundai H1 verde mate vista de frente en tres cuartos, lado del copiloto", "cover": [[0.45, 0.413, 0.04, 0.016]] },
+    { "file": "H1-24.jpg", "alt": "Parte trasera y lado izquierdo de la Hyundai H1, con parrilla de techo y escalera" },
+    { "file": "H1-23.jpg", "alt": "Parte trasera y lado derecho de la Hyundai H1" },
+    { "file": "H1-07.jpg", "alt": "Volante y tablero de instrumentos de la Hyundai H1" },
+    { "file": "H1-18.jpg", "alt": "Asientos delanteros tapizados en tela gris" },
+    { "file": "H1-16.jpg", "alt": "Asiento posterior doble en el habitáculo acondicionado de la Hyundai H1" },
+    { "file": "H1-26.jpg", "alt": "Aro negro y neumático" },
     { "file": "Post Instagram Hrzt (23).jpg", "alt": "Volante, tablero y palanca de cambios de la Hyundai H1", "collage": true }
   ],
   "NA1645": [
