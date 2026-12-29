@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "subaru-wrx",
+    "file": "videos/subaru-wrx.mp4",
+    "poster": { "url": "videos/subaru-wrx.webp", "alt": "Parte trasera de un Subaru WRX gris", "width": 1280, "height": 720 },
+    "orientation": "landscape",
+    "title": "Subaru WRX en movimiento",
+    "category": "tours",
+    "publishedAt": "2026-10-04T20:54:28.000Z"
+  },
+  {
+    "id": "porsche-gt3-rs-musica",
+    "file": "videos/porsche-gt3-rs-musica.mp4",
+    "poster": { "url": "videos/porsche-gt3-rs-musica.webp", "alt": "Porsche 911 GT3 RS rojo estacionado", "width": 720, "height": 1280 },
+    "orientation": "portrait",
+    "title": "Porsche 911 GT3 RS en detalle",
+    "category": "tours",
+    "publishedAt": "2026-04-14T22:24:08.000Z"
+  },
+  {
+    "id": "porsche-gt3-rs-resena",
+    "file": "videos/porsche-gt3-rs-resena.mp4",
+    "poster": { "url": "videos/porsche-gt3-rs-resena.webp", "alt": "Porsche 911 GT3 RS rojo en un estacionamiento", "width": 720, "height": 1280 },
+    "orientation": "portrait",
+    "title": "Porsche 911 GT3 RS 2025: reseña",
+    "category": "reviews",
+    "publishedAt": "2026-04-14T19:21:52.000Z"
+  },
+  {
+    "id": "bmw-x3-2022",
+    "file": "videos/bmw-x3-2022.mp4",
+    "poster": { "url": "videos/bmw-x3-2022.webp", "alt": "BMW X3 azul estacionado en la calle", "width": 720, "height": 1280 },
+    "orientation": "portrait",
+    "title": "BMW X3 sDrive20i 2022: recorrido",
+    "category": "tours",
+    "publishedAt": "2026-03-14T01:21:26.000Z"
+  }
+]
