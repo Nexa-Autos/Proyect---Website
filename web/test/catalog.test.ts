@@ -2,8 +2,8 @@ import { carSchema, carSlug } from '@nexa/shared';
 import { describe, expect, it } from 'vitest';
 import carsJson from '../content/cars.json';
 import reviewedPhotos from '../scripts/inventory/photos.json';
-import { collagesLast, coverPhoto, filterCars, quickPhotos, similarCars, sortCars } from '../src/lib/catalog.ts';
-import { recommendedService, sellPath } from '../src/lib/params.ts';
+import { collagesLast, coverPhoto, filterCars, heroCars, quickPhotos, similarCars, sortCars } from '../src/lib/catalog.ts';
+import { sellPath } from '../src/lib/params.ts';
 import { cars } from './fixtures.ts';
 
 const filter = (query: string) => filterCars(cars, new URLSearchParams(query));
@@ -56,13 +56,7 @@ describe('catálogo publicado', () => {
   });
 });
 
-describe('recomendación de venta', () => {
-  it('depende del plazo', () => {
-    expect(recommendedService('no_rush')).toBe('brokerage');
-    expect(recommendedService('month')).toBe('brokerage');
-    expect(recommendedService('asap')).toBe('quick_sale');
-  });
-
+describe('solicitud desde un enlace', () => {
   it('arma la ruta de la solicitud', () => {
     expect(sellPath('quick_sale', 42000, 'asap')).toBe(
       '/vender/solicitud?servicio=venta-rapida&km=42000&plazo=cuanto-antes',
@@ -92,5 +86,22 @@ describe('collages', () => {
     expect(quickPhotos(mixed).map((p) => p.url)).toEqual(['a', 'b', 'd', 'e']);
     expect(quickPhotos({ ...only, cutout: photo('sin-fondo') }).map((p) => p.url)).toEqual(['sin-fondo']);
     expect(quickPhotos(only)).toEqual([]);
+  });
+});
+
+describe('portada', () => {
+  const cutout = { url: 'autos/na1/na1-sin-fondo.webp', alt: 'Auto', width: 100, height: 50 };
+  const ready = cars.slice(0, 4).map((car) => ({ ...car, status: 'available' as const, cutout }));
+  const codes = (list: typeof cars) => list.map((car) => car.code);
+
+  it('muestra los autos pedidos, en ese orden', () => {
+    const wanted = [ready[2]!.code, ready[0]!.code];
+    expect(codes(heroCars(ready, wanted))).toEqual(wanted);
+  });
+
+  it('cambia el que no está disponible o no tiene recorte por el más reciente que sí', () => {
+    const list = [ready[0]!, { ...ready[1]!, status: 'reserved' as const }, { ...ready[2]!, cutout: undefined }, ready[3]!];
+    const wanted = [ready[3]!.code, ready[1]!.code, ready[2]!.code];
+    expect(codes(heroCars(list, wanted))).toEqual([ready[3]!.code, ready[0]!.code]);
   });
 });

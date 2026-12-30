@@ -22,15 +22,6 @@ export const fromParam = <K extends string>(
   value: string | null,
 ): K | undefined => (Object.keys(map) as K[]).find((key) => map[key] === value);
 
-export const TERM_LABELS: Record<Term, string> = {
-  no_rush: 'Sin apuro',
-  month: 'En este mes',
-  asap: 'Cuanto antes',
-};
-
-export const recommendedService = (term: Term): Service =>
-  term === 'asap' ? 'quick_sale' : 'brokerage';
-
 export const sellPath = (service: Service, km?: number, term?: Term): string => {
   const params = new URLSearchParams({ servicio: SERVICE_PARAM[service] });
   if (km !== undefined) params.set('km', String(km));

@@ -4,36 +4,30 @@ import { featuredFirst } from '../../lib/articles.ts';
 import { CarImage } from '../CarImage.tsx';
 
 export function Magazine({ articles }: { articles: Article[] }) {
-  const [main, ...rest] = featuredFirst(articles);
+  const shown = featuredFirst(articles).slice(0, 2);
   return (
-    <section id="articulos" className="sec weave">
-      <div className="wrap section">
-        <div className="section-head">
-          <h2 className="h2">Novedades del mercado</h2>
-          <Link to="/articulos" className="btn line">
-            Ver todos los artículos
+    <section id="articulos" className="pv-band">
+      <div className="pv-wrap">
+        <div className="pv-head">
+          <h2>Novedades del mercado</h2>
+          <Link to="/articulos" className="pv-btn navy">
+            Ver artículos
           </Link>
         </div>
-        {main ? (
-          <div className="mag">
-            <Link to={`/articulos/${main.slug}`} className="story">
-              <div className="img story-img">
-                <CarImage photo={main.cover} />
-              </div>
-              <h3>{main.title}</h3>
-              {main.summary && <p>{main.summary}</p>}
-            </Link>
-            <div className="minis">
-              {rest.slice(0, 3).map((article) => (
-                <Link key={article.slug} to={`/articulos/${article.slug}`} className="mini">
-                  <CarImage photo={article.cover} className="mini-img" />
-                  <h3>{article.title}</h3>
-                </Link>
-              ))}
-            </div>
+        {shown.length > 0 ? (
+          <div className="pv-mag">
+            {shown.map((article) => (
+              <Link key={article.slug} to={`/articulos/${article.slug}`} className="pv-story">
+                <span className="img">
+                  <CarImage photo={article.cover} sizes="(max-width: 900px) 100vw, 740px" />
+                </span>
+                <h3>{article.title}</h3>
+                {article.summary && <span className="d">{article.summary}</span>}
+              </Link>
+            ))}
           </div>
         ) : (
-          <p className="lead">Muy pronto publicaremos artículos.</p>
+          <p>Muy pronto publicaremos artículos.</p>
         )}
       </div>
     </section>

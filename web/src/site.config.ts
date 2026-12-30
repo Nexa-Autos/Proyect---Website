@@ -13,6 +13,8 @@ export const siteConfig = {
   /** URL del canal de YouTube. */
   youtubeChannel: null as string | null,
   apiUrl: API_URL,
+  /** Autos del selector de la portada. El que ya no esté disponible se sustituye solo. */
+  heroCars: ['NA1633', 'NA1641', 'NA1646'],
   appointment: {
     /** Días hacia adelante que se pueden pedir (sin domingos ni hoy). Por confirmar. */
     spanDays: 14,

@@ -93,3 +93,14 @@ export function similarCars(cars: Car[], car: Car, limit = 3): Car[] {
     .sort((a, b) => sameType(b) - sameType(a) || distance(a) - distance(b))
     .slice(0, limit);
 }
+
+/**
+ * Autos del selector de la portada, en el orden pedido. El que no esté disponible o no tenga
+ * recorte se cambia por el disponible más reciente que sí lo tenga. `cars` viene del más reciente.
+ */
+export const heroCars = (cars: Car[], codes: string[]): Car[] => {
+  const ready = cars.filter((car) => car.status === 'available' && car.cutout);
+  const chosen = codes.map((code) => ready.find((car) => car.code === code));
+  const spare = ready.filter((car) => !chosen.includes(car));
+  return chosen.map((car) => car ?? spare.shift()).filter((car) => car !== undefined);
+};

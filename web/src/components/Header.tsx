@@ -5,7 +5,7 @@ import { CloseIcon, MenuIcon } from './icons.tsx';
 
 const LINKS = [
   { to: '/autos', label: 'Autos' },
-  { to: '/vender', label: 'Vender' },
+  { to: '/vender', label: 'Vende tu auto' },
   { to: '/articulos', label: 'Artículos' },
   { to: '/videos', label: 'Videos' },
 ];
@@ -18,16 +18,26 @@ function NavLinks() {
           {link.label}
         </NavLink>
       ))}
-      <Link to="/#contacto">Contacto</Link>
     </>
   );
 }
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  const { key } = useLocation();
+  const { key, pathname } = useLocation();
+  // En el Inicio el menú va sobre la portada y se vuelve sólido al bajar.
+  const over = pathname === '/';
+  const [scrolled, setScrolled] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!over) return undefined;
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [over]);
 
   // Se cierra al navegar.
   useEffect(() => setOpen(false), [key]);
@@ -70,7 +80,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="hd" ref={headerRef}>
+    <header className={over ? `hd over${scrolled || open ? ' solid' : ''}` : 'hd'} ref={headerRef}>
       <div className="wrap hd-row">
         <Link to="/" className="brand">
           <img src={logo} alt="Nexa Autos, inicio" width={70} height={52} />
@@ -78,8 +88,8 @@ export function Header() {
         <nav className="desk top" aria-label="Secciones">
           <NavLinks />
         </nav>
-        <Link to="/cita" className="btn primary desk">
-          Agendar cita
+        <Link to="/#contacto" className="btn primary desk">
+          Contáctanos
         </Link>
         <button
           ref={toggleRef}
@@ -96,8 +106,8 @@ export function Header() {
       {open && (
         <nav id="menu-movil" className="mob menu-panel" aria-label="Menú móvil">
           <NavLinks />
-          <Link to="/cita" className="btn primary">
-            Agendar cita
+          <Link to="/#contacto" className="btn primary">
+            Contáctanos
           </Link>
         </nav>
       )}

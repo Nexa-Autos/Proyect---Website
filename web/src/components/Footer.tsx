@@ -27,7 +27,7 @@ export function Footer() {
           <nav className="ft-col" aria-label="Pie de página">
             <strong>Secciones</strong>
             <Link to="/autos">Autos</Link>
-            <Link to="/vender">Vender</Link>
+            <Link to="/vender">Vende tu auto</Link>
             <Link to="/articulos">Artículos</Link>
             <Link to="/videos">Videos</Link>
             <Link to="/privacidad">Privacidad</Link>

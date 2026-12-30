@@ -4,14 +4,15 @@ import { asset } from '../env.ts';
 import { PlayIcon } from './icons.tsx';
 
 /** Nada se carga hasta pulsar: ni el marco de YouTube ni el archivo de video. */
-export function VideoPlayer({ video }: { video: Video }) {
-  const [playing, setPlaying] = useState(false);
+export function VideoPlayer({ video, autoStart = false }: { video: Video; autoStart?: boolean }) {
+  const [playing, setPlaying] = useState(autoStart);
   const focus = useCallback((node: HTMLVideoElement | null) => node?.focus(), []);
   const portrait = video.orientation === 'portrait';
 
   const playback = video.file ? (
     <video
-      ref={focus}
+      // En la ventana del Inicio el foco lo pone el diálogo, que luego lo devuelve a la tarjeta.
+      ref={autoStart ? undefined : focus}
       src={asset(video.file)}
       poster={video.poster && asset(video.poster.url)}
       aria-label={video.title}

@@ -22,7 +22,7 @@
 .nx .ph{display:block;overflow:hidden;aspect-ratio:4/3;background:#d9e2ef}
 .nx .ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .nx .ph.story-ph{aspect-ratio:16/10}
-.nx .card:hover .ph img,.nx .vid:hover .ph img,.nx .story:hover .img img{transform:scale(1.03)}
+.nx .card:hover .ph img,.nx .vid:hover .ph img{transform:scale(1.03)}
 .nx .card-body{display:flex;flex-direction:column;gap:8px;padding:22px}
 .nx .card-body h2,.nx .card-body h3{margin:0;font-size:21px;line-height:1.25}
 .nx .card-body p{margin:0;font-size:14px;color:#566079}
