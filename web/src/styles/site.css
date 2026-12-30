@@ -127,7 +127,6 @@ body:has(dialog:modal){overflow:hidden}
 .nx .report-ask{display:block;margin-top:6px;color:#0a3a7a;font-weight:600}
 /* Vista rápida de una tarjeta del catálogo. */
 .nx .card-wrap{display:flex;flex-direction:column}
-.nx .card-wrap>.card{flex:1}
 .nx .quick{position:fixed;left:0;top:0;z-index:18;display:flex;flex-direction:column;overflow:hidden;border-radius:22px;background:#fff;color:#0d1424;text-decoration:none;box-shadow:0 24px 64px rgba(4,18,48,.34);animation:quick .18s ease both}
 @keyframes quick{from{opacity:0;transform:scale(.95)}}
 .nx .quick-photo{position:relative;flex:0 1 auto;min-height:0;aspect-ratio:4/3;background:#d6deea}
@@ -216,3 +215,26 @@ body:has(dialog:modal){overflow:hidden}
   .nx .stage-photo.real{width:100%}
   .nx .thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
+
+/* Tarjeta de auto: la foto ocupa toda la tarjeta y la información va encima. */
+.nx .car-shot{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;border-radius:16px;background:#0b1730;color:#fff;text-decoration:none;animation:rise .45s ease both}
+.nx .car-shot:hover{color:#fff}
+.nx .car-shot>img,.nx .car-shot>.no-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.nx .car-shot>.no-photo{color:#c7d6ef}
+.nx .car-shot:hover>img{transform:scale(1.04)}
+.nx .car-shot>.tag{position:absolute;top:16px;left:16px;z-index:1}
+/* El degradado va con el texto: se lee igual si el nombre ocupa dos líneas o la foto es clara. */
+.nx .shot-info{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;gap:3px;padding:56px 76px 18px 20px;line-height:1.3;background:linear-gradient(180deg,rgba(4,10,24,0),rgba(4,10,24,.74) 56px,rgba(4,10,24,.92))}
+.nx .shot-price{font-size:16px;font-weight:500;color:#dbe6f8;font-variant-numeric:tabular-nums}
+.nx .shot-info .shot-name{margin:0;font-size:21px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.nx .shot-meta{font-size:13px;color:#c3d0e8}
+.nx .go{flex:none;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid rgba(255,255,255,.5);border-radius:50%;color:#fff;transition:background .25s,color .25s,border-color .25s}
+.nx .go svg{transition:transform .25s}
+.nx .car-shot>.go{position:absolute;right:16px;bottom:16px;z-index:1}
+.nx a.go:hover,.nx .car-shot:hover>.go{background:#fff;border-color:#fff;color:#0a3a7a}
+.nx a.go:hover svg,.nx .car-shot:hover>.go svg{transform:translateX(2px)}
+.nx .specbar>.go{justify-self:end}
+.nx .peek-foot .go{border-color:#0a3a7a;color:#0a3a7a}
+.nx .peek-foot a.go:hover{background:#0a3a7a;border-color:#0a3a7a;color:#fff}
+@keyframes rise{from{opacity:.2;transform:translateY(10px)}}
+@media (max-width:620px){.nx .shot-info{padding-top:40px;background:linear-gradient(180deg,rgba(4,10,24,0),rgba(4,10,24,.74) 40px,rgba(4,10,24,.92))}.nx .shot-info .shot-name{font-size:19px}}

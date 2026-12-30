@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Link } from 'react-router';
 import { BODY_LABELS, TRANSMISSION_LABELS, carName, km, usd } from '../../lib/format.ts';
 import { CarImage } from '../CarImage.tsx';
+import { GoArrow } from '../GoArrow.tsx';
 import { coverPhoto } from '../../lib/catalog.ts';
 
 export function Inventory({ cars }: { cars: Car[] }) {
@@ -49,8 +50,12 @@ export function Inventory({ cars }: { cars: Car[] }) {
                   {BODY_LABELS[current.bodyType]},{' '}
                   {TRANSMISSION_LABELS[current.transmission].toLowerCase()}, {km(current.km)}
                 </span>
-                <Link to={`/autos/${current.slug}`} className="btn primary">
-                  Ver ficha
+                <Link
+                  to={`/autos/${current.slug}`}
+                  className="go"
+                  aria-label={`Ver ficha completa: ${carName(current)}, ${current.year}`}
+                >
+                  <GoArrow />
                 </Link>
               </div>
             </div>

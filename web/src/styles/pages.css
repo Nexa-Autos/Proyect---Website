@@ -26,7 +26,6 @@
 .nx .card-body{display:flex;flex-direction:column;gap:8px;padding:22px}
 .nx .card-body h2,.nx .card-body h3{margin:0;font-size:21px;line-height:1.25}
 .nx .card-body p{margin:0;font-size:14px;color:#566079}
-.nx .card-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:6px}
 .nx .price{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;color:#0d1424}
 .nx .tag{align-self:flex-start;padding:4px 12px;border-radius:999px;background:#041230;color:#fff;font-size:12px;font-weight:600}
 .nx .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
@@ -34,7 +33,8 @@
 .nx .filters{display:flex;flex-direction:column;gap:14px}
 .nx .filters h2{margin:0;font-size:24px}
 .nx .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.nx .cars{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px}
+.nx .cars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media (max-width:620px){.nx .cars{grid-template-columns:minmax(0,1fr);gap:16px}}
 .nx .toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:28px}
 .nx .center{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-top:40px}
 .nx .field label{font-size:13px;font-weight:700;color:#3d4759}

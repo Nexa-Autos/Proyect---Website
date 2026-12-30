@@ -9,6 +9,7 @@ import { BODY_LABELS, carName, km as formatKm, number, usd } from '../../lib/for
 import { reducedMotion } from '../../lib/motion.ts';
 import { TERM_LABELS, sellPath } from '../../lib/params.ts';
 import { CarImage } from '../CarImage.tsx';
+import { GoArrow } from '../GoArrow.tsx';
 import { NextIcon, PrevIcon } from '../icons.tsx';
 import { Odometer } from '../Odometer.tsx';
 
@@ -182,8 +183,12 @@ function Buy({ cars }: { cars: Car[] }) {
                 />
               </strong>
             </div>
-            <Link to={`/autos/${current.slug}`} className="btn light full">
-              Ver ficha
+            <Link
+              to={`/autos/${current.slug}`}
+              className="go full"
+              aria-label={`Ver ficha completa: ${carName(current)}, ${current.year}`}
+            >
+              <GoArrow />
             </Link>
           </div>
         </>
